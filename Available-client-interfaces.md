@@ -29,12 +29,20 @@ There are multiple client interfaces available that you can use to access AI Hor
   </thead>
   <tbody>
     <tr>
-      <td>Example feature</td>
-      <td>+</td>
-      <td>+</td>
-      <td></td>
-      <td></td>
-      <td>+</td>
+      <td>Available in browser</td>
+      <td align="center">+</td>
+      <td align="center">+</td>
+      <td align="center">+</td>
+      <td align="center">+</td>
+      <td align="center"></td>
+    </tr>
+    <tr>
+      <td>Works on mobile</td>
+      <td align="center"></td>
+      <td align="center">+</td>
+      <td align="center">+</td>
+      <td align="center">+</td>
+      <td align="center">+</td>
     </tr>
   </tbody>
 </table>
