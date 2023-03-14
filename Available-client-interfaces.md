@@ -9,7 +9,7 @@ There are multiple client interfaces available that you can use to access AI Hor
 ### Web Interfaces
 * [Stable UI](https://aqualxx.github.io/stable-ui/)
 * [Art Bot](https://tinybots.net/artbot/)
-* [AAAA UI](https://artificial-art.eu/)
+* [AAAI UI](https://artificial-art.eu/)
 
 ### Mobile Interfaces
 * Stable Horde Flutter ([Android](https://play.google.com/store/apps/details?id=com.nicd.stable_horde_flutter), [iOS](https://apps.apple.com/us/app/stable-horde/id1661019639))
