@@ -14,73 +14,91 @@ There are multiple client interfaces available that you can use to access AI Hor
 ### Mobile App
 * Stable Horde Flutter ([Android](https://play.google.com/store/apps/details?id=com.nicd.stable_horde_flutter), [iOS](https://apps.apple.com/us/app/stable-horde/id1661019639))
 
-<details>
-  <summary>
-    <h3>Feature comparison</h3>
-  </summary>
-  <table>
-    <thead>
-      <tr>
-        <th>Feature</th>
-        <th>Lucid Creations</th>
-        <th>Stable UI</th>
-        <th>Art Bot</th>
-        <th>AAAI UI</th>
-        <th>Stable Horde Flutter</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>Available in browser</td>
-        <td align="center">+</td>
-        <td align="center">+</td>
-        <td align="center">+</td>
-        <td align="center">+</td>
-        <td align="center"></td>
-      </tr>
-      <tr>
-        <td>Works on mobile</td>
-        <td align="center"></td>
-        <td align="center">+</td>
-        <td align="center">+</td>
-        <td align="center">+</td>
-        <td align="center">+</td>
-      </tr>
-      <tr>
-        <td>Img2Img</td>
-        <td align="center">?</td>
-        <td align="center">?</td>
-        <td align="center">?</td>
-        <td align="center">?</td>
-        <td align="center">?</td>
-      </tr>
-      <tr>
-        <td>ControlNet</td>
-        <td align="center">?</td>
-        <td align="center">?</td>
-        <td align="center">?</td>
-        <td align="center">?</td>
-        <td align="center">?</td>
-      </tr>
-      <tr>
-        <td>NSFW switch</td>
-        <td align="center">?</td>
-        <td align="center">?</td>
-        <td align="center">?</td>
-        <td align="center">?</td>
-        <td align="center">?</td>
-      </tr>
-      <tr>
-        <td>Size selection</td>
-        <td align="center">?</td>
-        <td align="center">?</td>
-        <td align="center">?</td>
-        <td align="center">?</td>
-        <td align="center">?</td>
-      </tr>
-    </tbody>
-  </table>
-</details>
+
+### Feature Comparison
+* Device Accessibility
+
+<table>
+  <thead>
+    <tr>
+      <th>Feature</th>
+      <th>Lucid Creations</th>
+      <th>Stable UI</th>
+      <th>Art Bot</th>
+      <th>AAAI UI</th>
+      <th>Stable Horde Flutter</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Available in browser</td>
+      <td align="center">+</td>
+      <td align="center">+</td>
+      <td align="center">+</td>
+      <td align="center">+</td>
+      <td align="center"></td>
+    </tr>
+    <tr>
+      <td>Works on mobile</td>
+      <td align="center"></td>
+      <td align="center">+</td>
+      <td align="center">+</td>
+      <td align="center">+</td>
+      <td align="center">+</td>
+    </tr>
+  </tbody>
+</table>
+
+* Basic features
+
+<table>
+  <thead>
+    <tr>
+      <th>Feature</th>
+      <th>Lucid Creations</th>
+      <th>Stable UI</th>
+      <th>Art Bot</th>
+      <th>AAAI UI</th>
+      <th>Stable Horde Flutter</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Img2Img</td>
+      <td align="center">?</td>
+      <td align="center">?</td>
+      <td align="center">?</td>
+      <td align="center">?</td>
+      <td align="center">?</td>
+    </tr>
+    <tr>
+      <td>ControlNet</td>
+      <td align="center">?</td>
+      <td align="center">?</td>
+      <td align="center">?</td>
+      <td align="center">?</td>
+      <td align="center">?</td>
+    </tr>
+    <tr>
+      <td>NSFW switch</td>
+      <td align="center">?</td>
+      <td align="center">?</td>
+      <td align="center">?</td>
+      <td align="center">?</td>
+      <td align="center">?</td>
+    </tr>
+    <tr>
+      <td>Size selection</td>
+      <td align="center">?</td>
+      <td align="center">?</td>
+      <td align="center">?</td>
+      <td align="center">?</td>
+      <td align="center">?</td>
+    </tr>
+  </tbody>
+</table>
+
+<a href="https://github.com/db0/AI-Horde/blob/main/horde/bridge_reference.py">Relevant Code</a>
 
 ## Text Generation
 
