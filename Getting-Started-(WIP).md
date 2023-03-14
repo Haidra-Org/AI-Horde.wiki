@@ -28,7 +28,7 @@ to get started, just pick a client from [client interfaces page](https://github.
 
 ### Registration
 
-To get more priority, you need to [register](https://stablehorde.net/register) (it does *not* require an email) and get an API key, this will also enable you to make images of higher resolution.
+To get more priority, you need to [register](https://stablehorde.net/register) (it does *not* require an email) and get an API key (don't forget to login with the key in tue client you're using), this will also enable you to make images of higher resolution.
 
 ### Running your own Worker
 
