@@ -30,7 +30,7 @@ to get started, just pick a client from [client interfaces page](https://github.
 
 To get more priority, you need to [register](https://stablehorde.net/register) (it does *not* require an email) and get an API key, this will also enable you to make images of higher resolution.
 
-# Running your own Worker
+### Running your own Worker
 
 You can also run your own worker and earn kudos! 
 `TODO: explain how to run your own worker`
