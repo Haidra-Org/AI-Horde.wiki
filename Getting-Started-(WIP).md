@@ -20,15 +20,15 @@ some of the main parameters of Stable Diffusion are explained below:
 `TODO: expand this section and write about karras, tiling etc. also write about img2img and controlnet`
 
 
-## Stable Horde  
+## AI Horde  
 
-Stable Horde is a platform on which people can share their GPU and earn kudos in return (which give higher priority) more info in [faq](https://github.com/db0/AI-Horde/blob/main/FAQ.md), it is completely free!  
+AI Horde is a platform on which people can share their GPU and earn kudos in return (which give higher priority) more info in [faq](https://github.com/db0/AI-Horde/blob/main/FAQ.md), it is completely free!  
 
 to get started, just pick a client from [client interfaces page](https://github.com/db0/AI-Horde/wiki/Available-client-interfaces), visit/download it and you can just start generating images.
 
 ### Registration
 
-To get more priority, you need to [register](https://stablehorde.net/register) (it does *not* require an email) and get an API key (don't forget to login with the key in tue client you're using), this will also enable you to make images of higher resolution.
+To get more priority, you need to [register](https://aihorde.net/register) (it does *not* require an email) and get an API key (don't forget to login with the key in tue client you're using), this will also enable you to make images of higher resolution.
 
 ### Running your own Worker
 
