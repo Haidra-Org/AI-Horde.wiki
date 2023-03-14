@@ -14,6 +14,31 @@ There are multiple client interfaces available that you can use to access AI Hor
 ### Mobile App
 * Stable Horde Flutter ([Android](https://play.google.com/store/apps/details?id=com.nicd.stable_horde_flutter), [iOS](https://apps.apple.com/us/app/stable-horde/id1661019639))
 
+### Feature comparison
+
+<table>
+  <thead>
+    <tr>
+      <th>Feature</th>
+      <th>Lucid Creations</th>
+      <th>Stable UI</th>
+      <th>Art Bot</th>
+      <th>AAAI UI</th>
+      <th>Stable Horde Flutter</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Example feature</td>
+      <td>+</td>
+      <td>+</td>
+      <td></td>
+      <td></td>
+      <td>+</td>
+    </tr>
+  </tbody>
+</table>
+
 ## Text Generation
 
 ### Local Executable
