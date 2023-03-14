@@ -73,42 +73,42 @@ There are multiple client interfaces available that you can use to access AI Hor
     <tr>
       <td>Img2Img</td>
       <td align="center">?</td>
-      <td align="center">?</td>
       <td align="center">+</td>
       <td align="center">+</td>
-      <td align="center">?</td>
+      <td align="center">+</td>
+      <td align="center">+</td>
     </tr>
     <tr>
       <td>ControlNet</td>
       <td align="center">?</td>
-      <td align="center">?</td>
       <td align="center">+</td>
-      <td align="center">?</td>
-      <td align="center">?</td>
+      <td align="center">+</td>
+      <td align="center">+</td>
+      <td align="center">+</td>
     </tr>
     <tr>
       <td>Inpainting</td>
       <td align="center">?</td>
-      <td align="center">?</td>
       <td align="center">+</td>
-      <td align="center">?</td>
-      <td align="center">?</td>
+      <td align="center">+</td>
+      <td align="center">+</td>
+      <td align="center"></td>
     </tr>
     <tr>
       <td>Model Selection</td>
       <td align="center">?</td>
-      <td align="center">?</td>
       <td align="center">+</td>
       <td align="center">+</td>
-      <td align="center">?</td>
+      <td align="center">+</td>
+      <td align="center">+</td>
     </tr>
     <tr>
       <td>Sampler Selection</td>
       <td align="center">?</td>
-      <td align="center">?</td>
       <td align="center">+</td>
-      <td align="center">?</td>
-      <td align="center">?</td>
+      <td align="center">+</td>
+      <td align="center">+</td>
+      <td align="center"></td>
     </tr>
     <tr>
       <td>NSFW</td>
@@ -140,12 +140,12 @@ There are multiple client interfaces available that you can use to access AI Hor
       <td align="center">+</td>
       <td align="center">+</td>
       <td align="center">+</td>
-      <td align="center">?</td>
+      <td align="center">+</td>
     </tr>
     <tr>
       <td>Ratings</td>
       <td align="center">?</td>
-      <td align="center">?</td>
+      <td align="center">+</td>
       <td align="center">+</td>
       <td align="center">+</td>
       <td align="center"></td>
@@ -153,10 +153,18 @@ There are multiple client interfaces available that you can use to access AI Hor
     <tr>
       <td>Image Interrogation</td>
       <td align="center">?</td>
-      <td align="center">?</td>
       <td align="center">+</td>
-      <td align="center">?</td>
+      <td align="center">+</td>
       <td align="center"></td>
+      <td align="center"></td>
+    </tr>
+    <tr>
+    <td>Sharing links</td>
+    <td align="center">?</td>
+    <td align="center">+</td>
+    <td align="center">+</td>
+    <td align="center">+</td>
+    <td align="center"></td>
     </tr>
   </tbody>
 </table>
