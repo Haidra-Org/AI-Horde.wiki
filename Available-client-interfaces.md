@@ -49,7 +49,7 @@ There are multiple client interfaces available that you can use to access AI Hor
   </tbody>
 </table>
 
-* Basic features
+* Main features
 
 <table>
   <thead>
@@ -80,7 +80,7 @@ There are multiple client interfaces available that you can use to access AI Hor
       <td align="center">?</td>
     </tr>
     <tr>
-      <td>NSFW switch</td>
+      <td>Inpainting</td>
       <td align="center">?</td>
       <td align="center">?</td>
       <td align="center">?</td>
@@ -88,15 +88,65 @@ There are multiple client interfaces available that you can use to access AI Hor
       <td align="center">?</td>
     </tr>
     <tr>
-      <td>Size selection</td>
+      <td>Model Selection</td>
       <td align="center">?</td>
       <td align="center">?</td>
       <td align="center">?</td>
       <td align="center">?</td>
       <td align="center">?</td>
     </tr>
+    <tr>
+      <td>Sampler Selection</td>
+      <td align="center">?</td>
+      <td align="center">?</td>
+      <td align="center">?</td>
+      <td align="center">?</td>
+      <td align="center">?</td>
+    </tr>
+    <tr>
+      <td>NSFW</td>
+      <td align="center">?</td>
+      <td align="center">?</td>
+      <td align="center">+</td>
+      <td align="center">?</td>
+      <td align="center">+*</td>
+    </tr>
+    <tr>
+      <td>Size Customization</td>
+      <td align="center">?</td>
+      <td align="center">+</td>
+      <td align="center">+</td>
+      <td align="center">+</td>
+      <td align="center"></td>
+    </tr>
+    <tr>
+      <td>Post-Processor Selection</td>
+      <td align="center">?</td>
+      <td align="center">?</td>
+      <td align="center">?</td>
+      <td align="center">?</td>
+      <td align="center">?</td>
+    </tr>
+    <tr>
+      <td>Storing Images</td>
+      <td align="center">?</td>
+      <td align="center">?</td>
+      <td align="center">?</td>
+      <td align="center">?</td>
+      <td align="center">?</td>
+    </tr>
+    <tr>
+      <td>Ratings</td>
+      <td align="center">?</td>
+      <td align="center">?</td>
+      <td align="center">+</td>
+      <td align="center">+</td>
+      <td align="center"></td>
+    </tr>
   </tbody>
 </table>
+
+<span>* - can't be disabled</span>
 
 <a href="https://github.com/db0/AI-Horde/blob/main/horde/bridge_reference.py">Relevant Code</a>
 
