@@ -80,7 +80,7 @@ There are multiple client interfaces available that you can use to access AI Hor
       </tr>
     </tbody>
   </table>
-[Relevant Code](https://github.com/db0/AI-Horde/blob/main/horde/bridge_reference.py)
+<a href="https://github.com/db0/AI-Horde/blob/main/horde/bridge_reference.py">Relevant Code</a>
 </details>
 
 ## Text Generation
