@@ -53,5 +53,17 @@ You can also run your own worker and earn kudos!
 Instructions for running your own worker can be found in [AI Horde Worker repo](https://github.com/db0/AI-Horde-Worker#readme).
 don't have a GPU powerful enough to run a worker ? don't worry, you can still contribute by using Google colab ([notebook link](bit.ly/SimpleHordeColab)), make sure to put the worker into maintenance before stopping.
 
+### Earning kudos
+
+This is a list of ways you can earn kudos:
+* Rating images
+* Sharing in the Discord server
+* Running a Worker
+* Improving this wiki or
+* Just asking for kudos in the Discord server
+
+
+
+
 
 
