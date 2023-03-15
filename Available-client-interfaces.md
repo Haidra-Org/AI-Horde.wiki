@@ -25,36 +25,11 @@ There are multiple client interfaces available that you can use to access AI Hor
 ### Feature Comparison
 * Device Accessibility
 
-<table>
-  <thead>
-    <tr>
-      <th>Feature</th>
-      <th>Lucid Creations</th>
-      <th>Stable UI</th>
-      <th>Art Bot</th>
-      <th>AAAI UI</th>
-      <th>Stable Horde Flutter</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Available in browser</td>
-      <td align="center">✅</td>
-      <td align="center">✅</td>
-      <td align="center">✅</td>
-      <td align="center">✅</td>
-      <td align="center"></td>
-    </tr>
-    <tr>
-      <td>Works on mobile</td>
-      <td align="center"></td>
-      <td align="center">✅</td>
-      <td align="center">✅</td>
-      <td align="center">✅</td>
-      <td align="center">✅</td>
-    </tr>
-  </tbody>
-</table>
+| Feature               | Lucid Creations | Stable UI | Art Bot | AAAI UI | Stable Horde Flutter |
+|-----------------------|:---------------:|:---------:|:-------:|:--------:|:---------------------:|
+| Available in browser  |       ✅        |     ✅     |    ✅    |    ✅     |                     | 
+| Works on mobile       |                 |     ✅     |    ✅    |    ✅     |           ✅        |
+
 
 * Main features
 
