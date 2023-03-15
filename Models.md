@@ -22,6 +22,7 @@ Anything v3 is an anime-focused model finetuned from leaked NovelAI model, Stabl
 
 `TODO: write about different available in Stable Horde like deliberate, anything diffusion etc.`
 
+# Models currently available in Stable Horde
 
 | Name | NSFW | Baseline | Style | Trigger | Description |
 |---|---|---|---|---|---|
