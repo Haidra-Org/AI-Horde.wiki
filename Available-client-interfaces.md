@@ -28,8 +28,8 @@
 
 | Feature                  | Lucid Creations | Stable UI  | Art Bot  | AAAI UI  | Stable Horde Flutter  |
 |--------------------------|:---------------:|:----------:|:--------:|:--------:|:---------------------:|
-| Available in browser     |       ✔️        |     ✔️     |    ✔️    |    ✔️    |           ✖️          |
-| Works on mobile          |       ✖️        |     ✔️     |    ✔️    |    ✔️    |           ✔️          |
+| Available in browser     |       ✔️        |     ✔️     |    ✔️    |    ✔️    |           ❌          |
+| Works on mobile          |       ❌        |     ✔️     |    ✔️    |    ✔️    |           ✔️          |
 
 * Main features
 
@@ -37,17 +37,18 @@
 |--------------------------|:---------------:|:----------:|:--------:|:--------:|:---------------------:|
 | Img2Img                  |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️           |
 | ControlNet               |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️           |
-| Inpainting               |       ✖️        |     ✔️     |    ✔️    |    ✔️    |          ✖️           |
+| Inpainting               |       ❌        |     ✔️     |    ✔️    |    ✔️    |          ❌           |
 | Model Selection          |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️           |
-| Sampler Selection        |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✖️           |
+| Sampler Selection        |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ❌           |
 | NSFW                     |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️*          |
-| Size Customization       |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✖️           |
+| Size Customization       |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ❌           |
 | Post-Processor Selection |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️           |
 | Storing Images           |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️           |
-| Ratings                  |       ✔️**      |     ✔️     |    ✔️    |    ✔️    |          ✖️           |
-| Image Interrogation      |       ✖️        |     ✔️     |    ✔️    |    ✖️    |          ✖️           |
-| Sharing links            |       ✖️        |     ✔️     |    ✔️    |    ✔️    |          ✖️           |
-| Storing to disk          |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✖️           |
+| Ratings                  |       ✔️**      |     ✔️     |    ✔️    |    ✔️    |          ❌           |
+| Image Interrogation      |       ❌        |     ✔️     |    ✔️    |    ❌    |          ❌           |
+| Sharing links            |       ❌        |     ✔️     |    ✔️    |    ✔️    |          ❌           |
+| Storing to disk          |       ✔️        |     ❓      |    ❓    |    ❓     |           ❓           |
+
 
 \* - can't be disabled
 
