@@ -65,6 +65,10 @@ This is a list of ways you can earn kudos:
 * Improving this wiki or
 * Just asking for kudos in the Discord server
 
+## Resources
+
+**[Stable Diffusion Art](https://stable-diffusion-art.com/)** - A website with tutorials for Stable Diffusion.
+**[Stable Diffusion cheatsheet](https://moritz.pm/posts/parameters)**
 
 
 
