@@ -29,9 +29,13 @@
 | Feature                  | Lucid Creations | Stable UI  | Art Bot  | AAAI UI  | Stable Horde Flutter  | A1111 Client |
 |--------------------------|:---------------:|:----------:|:--------:|:--------:|:---------------------:|:---------------:|
 | Local Executable         |       ✔️        |     ❌     |    ❌    |    ❌    |           ❌          |        ✔️    |
-| Available in browser     |       ✔️        |     ✔️     |    ✔️    |    ✔️    |           ❌          |        ❌🔻  |
+| Available in browser     |       ✔️📼     |     ✔️     |    ✔️    |    ✔️    |           ❌          |        ❌🔻  |
 | Works on mobile          |       ❌        |     ✔️     |    ✔️    |    ✔️    |           ✔️          |        ❌️    |
+| Free                     |       ✔️        |     ✔️     |    ✔️    |    ✔️    |           ✔️          |        ✔️    |
+| Non-Intrusive Ads        |       ❌        |     ❌     |    ✔️    |    ❌    |           ❌          |        ❌    |
+| Open Sourced             |       ✔️        |     ✔️     |    ✔️    |    ✔️    |           ✔️          |        ✔️    |
 
+📼Demo version: Cannot save to disk when run in browser
 🔻Technically runs in browser, but practically you run it on your own PC, thus requiring installation
 
 #### Main features                                                                                          
