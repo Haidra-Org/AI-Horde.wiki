@@ -1,5 +1,3 @@
-There are multiple client interfaces available that you can use to access AI Horde.
-
 ## Image Generation (Stable Diffusion)
 
 ### Local Executable
@@ -7,29 +5,31 @@ There are multiple client interfaces available that you can use to access AI Hor
 * [Lucid Creations](https://dbzer0.itch.io/lucid-creations/)
 
 ### Web Browser
+
 * [Stable UI](https://aqualxx.github.io/stable-ui/)
 * [Art Bot](https://tinybots.net/artbot/)
 * [AAAI UI](https://artificial-art.eu/)
 
 ### Mobile App
+
 * Stable Horde Flutter ([Android](https://play.google.com/store/apps/details?id=com.nicd.stable_horde_flutter), [iOS](https://apps.apple.com/us/app/stable-horde/id1661019639))
 
 ### Other
+
 * [Discord bot](https://discord.com/api/oauth2/authorize?client_id=1019572037360025650&permissions=8192&scope=bot) (link for adding to your own server.)
 * [Godot addon](https://github.com/db0/Stable-Horde-Client-Addon)
 * [Krita plugin](https://github.com/blueturtleai/krita-stable-diffusion)
 * [GIMP plugin](https://github.com/blueturtleai/gimp-stable-diffusion/tree/main/stablehorde)
 * [Reddit bot](https://www.reddit.com/user/stablehorde)
 
-
 ### Feature Comparison
+
 * Device Accessibility
 
 | Feature               | Lucid Creations | Stable UI | Art Bot | AAAI UI | Stable Horde Flutter |
 |-----------------------|:---------------:|:---------:|:-------:|:--------:|:---------------------:|
-| Available in browser  |       ✅        |     ✅     |    ✅    |    ✅     |                     | 
+| Available in browser  |       ✅        |     ✅     |    ✅    |    ✅     |                     |
 | Works on mobile       |                 |     ✅     |    ✅    |    ✅     |           ✅        |
-
 
 * Main features
 
@@ -40,24 +40,26 @@ There are multiple client interfaces available that you can use to access AI Hor
 | Inpainting             |                |     ✅     |    ✅    |    ✅    |                      |
 | Model Selection        |       ✅       |     ✅     |    ✅    |    ✅    |          ✅           |
 | Sampler Selection      |       ✅       |     ✅     |    ✅    |    ✅    |                      |
-| NSFW                   |       ✅       |     ?     |    ✅    |    ✅    |          ✅*          |
+| NSFW                   |       ✅       |     ✅     |    ✅    |    ✅    |          ✅*          |
 | Size Customization     |       ✅       |     ✅     |    ✅    |    ✅    |                      |
-| Post-Processor Selection |       ✅       |     ✅     |    ✅    |    ✅    |          ?           |
+| Post-Processor Selection |       ✅       |     ✅     |    ✅    |    ✅    |          ✅           |
 | Storing Images         |       ✅       |     ✅     |    ✅    |    ✅    |          ✅           |
-| Ratings                |      ✅&       |     ✅     |    ✅    |    ✅    |                      |
+| Ratings                |      ✅**       |     ✅     |    ✅    |    ✅    |                      |
 | Image Interrogation    |                |     ✅     |    ✅    |          |                      |
 | Sharing links          |                |     ✅     |    ✅    |    ✅    |                      |
 
+\* - can't be disabled
 
-<span>* - can't be disabled</span>
-<span>& - Only post-generation ratings</span>
+\*\* - only post-generation ratings
 
 ## Text Generation
 
 ### Local Executable
+
 * [KoboldAI Client](https://koboldai.org)
 
 ### Web Browser
+
 * [KoboldAI Lite](https://lite.koboldai.net)
 
 Be careful to only input your access token into clients that you trust!
