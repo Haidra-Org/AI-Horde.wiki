@@ -22,7 +22,7 @@ Some of the main parameters of Stable Diffusion are explained below:
 **Steps**: how many times you want to denoise the image.  
 **CFG**: how much closer should the image be to the prompt, lower values give more creativity to Stable Diffusion and higher values make the image closer to the prompt but may lead to noisy images.  
 **Seed**: A number that Stable Diffusion uses to generate the noise, if you want to make a small change without affecting the image too much you should use the same seed (note: some samplers such as those with _a (ancestral) at the end generate different images even with the same seed)  
-**Highres. Fix**: it's useful for generating larger images, if you've tried generating images of higher resolution you probably noticed there multiple of the same thing often merged together, this is because SD was trained on images of size 512×512 and it doesn't generate bigger images well, that's where Highres fix comes in, by generating an image at a lower resolution and then using img2img to upscale it, the composition remains the same as that of the smaller image while the resolution is bigger.
+**Highres. Fix**: it's useful for generating larger images, if you've tried generating images of higher resolution you probably noticed there being multiple of the same thing often merged together, this is because SD was trained on images of size 512×512 and it doesn't generate bigger images well, that's where Highres fix comes in, by generating an image at a lower resolution and then using img2img to upscale it, the composition remains the same as that of the smaller image while the resolution is bigger.
   
 `TODO: expand this section and write about karras, tiling etc. also write about img2img and controlnet`
 
