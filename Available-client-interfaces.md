@@ -56,7 +56,7 @@
 | Ratings                  |       ✔️🔸      |     ✔️     |    ✔️    |    ✔️    |          ❌           |           ❓           | 
 | Image Interrogation      |       ❌        |     ✔️     |    ✔️    |    ❌    |          ❌           |          ❓            |
 | Sharing links            |       ❌        |     ✔️     |    ✔️    |    ✔️    |          ❌           |          ❓            |
-| Storing metadata to disk |       ✔️        |     ❓      |    ❓    |    ❓     |          ❓            |           ❓           |
+| Storing metadata to disk |       ✔️        |     ❓      |    ❓    | ✔️        |          ❓            |           ❓           |
 | Filetype                 |      webp       |     ❓      |    ❓    |    ❓     |          ❓            |           ❓           |
 | Multi-Post-Processors    |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ❓            |          ❓            |
 | Sorting Images           |       ❌        |     ❓      |    ❓    |    ❓     |          ❓            |          ❓            |
