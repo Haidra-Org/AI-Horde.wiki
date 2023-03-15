@@ -34,7 +34,7 @@
                                                                                                          
 * Main features                                                                                          
                                                                                                          
-| Feature                  | Lucid Creations | Stable UI  | Art Bot  | AAAI UI  | Stable Horde Flutter  | Stable Horde Flutter  |
+| Feature                  | Lucid Creations | Stable UI  | Art Bot  | AAAI UI  | Stable Horde Flutter  | A1111 Client  |
 |--------------------------|:---------------:|:----------:|:--------:|:--------:|:---------------------:|:---------------------:|
 | Img2Img                  |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️           |          ✔️           |
 | ControlNet               |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️           |          ✔️           |
