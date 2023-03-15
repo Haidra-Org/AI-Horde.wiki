@@ -26,32 +26,34 @@
 
 * Device Accessibility
 
-| Feature                  | Lucid Creations | Stable UI  | Art Bot  | AAAI UI  | Stable Horde Flutter  |
-|--------------------------|:---------------:|:----------:|:--------:|:--------:|:---------------------:|
-| Available in browser     |       ✔️        |     ✔️     |    ✔️    |    ✔️    |           ❌          |
-| Works on mobile          |       ❌        |     ✔️     |    ✔️    |    ✔️    |           ✔️          |
-
-* Main features
-
-| Feature                  | Lucid Creations | Stable UI  | Art Bot  | AAAI UI  | Stable Horde Flutter  |
-|--------------------------|:---------------:|:----------:|:--------:|:--------:|:---------------------:|
-| Img2Img                  |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️           |
-| ControlNet               |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️           |
-| Inpainting               |       ❌        |     ✔️     |    ✔️    |    ✔️    |          ❌           |
-| Model Selection          |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️           |
-| Sampler Selection        |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ❌           |
-| NSFW                     |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️🔹         |
-| Size Customization       |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ❌           |
-| Post-Processor Selection |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️           |
-| Storing Images to disk   |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️           |
-| Ratings                  |       ✔️🔸      |     ✔️     |    ✔️    |    ✔️    |          ❌           |
-| Image Interrogation      |       ❌        |     ✔️     |    ✔️    |    ❌    |          ❌           |
-| Sharing links            |       ❌        |     ✔️     |    ✔️    |    ✔️    |          ❌           |
-| Storing metadata to disk |       ✔️        |     ❓      |    ❓    |    ❓     |           ❓           |
-| Filetype                 |      webp       |     ❓      |    ❓    |    ❓     |           ❓           |
-| Multi-Post-Processors    |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ❓            |
-| Sorting Images           |       ❌        |     ❓      |    ❓     |    ❓    |          ❓            |
-| Multiple ControlNet      |       ⭕️        |     ⭕️     |    ⭕️    |    ⭕️    |          ⭕️           |
+| Feature                  | Lucid Creations | Stable UI  | Art Bot  | AAAI UI  | Stable Horde Flutter  | A1111 Client |
+|--------------------------|:---------------:|:----------:|:--------:|:--------:|:---------------------:|:---------------:|
+| Local Executable         |       ✔️        |     ❌     |    ❌    |    ❌    |           ❌          |        ✔️    |
+| Available in browser     |       ✔️        |     ✔️     |    ✔️    |    ✔️    |           ❌          |        ❌    |
+| Works on mobile          |       ❌        |     ✔️     |    ✔️    |    ✔️    |           ✔️          |        ❌️    |
+                                                                                                         
+* Main features                                                                                          
+                                                                                                         
+| Feature                  | Lucid Creations | Stable UI  | Art Bot  | AAAI UI  | Stable Horde Flutter  | Stable Horde Flutter  |
+|--------------------------|:---------------:|:----------:|:--------:|:--------:|:---------------------:|:---------------------:|
+| Img2Img                  |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️           |          ✔️           |
+| ControlNet               |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️           |          ✔️           |
+| Inpainting               |       ❌        |     ✔️     |    ✔️    |    ✔️    |          ❌           |          ✔️           |
+| Model Selection          |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️           |          ✔️           |
+| Sampler Selection        |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ❌           |          ✔️           |
+| NSFW                     |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️🔹         |          ❓            | 
+| Size Customization       |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ❌           |          ✔️           |
+| Post-Processor Selection |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️           |          ✔️           |
+| Storing Images to disk   |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️           |          ✔️           |
+| Ratings                  |       ✔️🔸      |     ✔️     |    ✔️    |    ✔️    |          ❌           |           ❓           | 
+| Image Interrogation      |       ❌        |     ✔️     |    ✔️    |    ❌    |          ❌           |          ❓            |
+| Sharing links            |       ❌        |     ✔️     |    ✔️    |    ✔️    |          ❌           |          ❓            |
+| Storing metadata to disk |       ✔️        |     ❓      |    ❓    |    ❓     |          ❓            |           ❓           |
+| Filetype                 |      webp       |     ❓      |    ❓    |    ❓     |          ❓            |           ❓           |
+| Multi-Post-Processors    |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ❓            |          ❓            |
+| Sorting Images           |       ❌        |     ❓      |    ❓    |    ❓     |          ❓            |          ❓            |
+| Multiple ControlNet      |       ⭕️         |     ⭕️      |    ⭕️    |    ⭕️     |          ⭕️            |          ⭕️            |
+| Image History            |       ❌        |     ✔️     |    ✔️    |    ✔️    |          ✔️           |          ❓            |
    
 ⭕️ Unsupported by the AI Horde
 
