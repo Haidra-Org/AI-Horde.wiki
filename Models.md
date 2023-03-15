@@ -21,3 +21,2523 @@ One of the best models for realistic images, works best at 7-10 CFG.
 Anything v3 is an anime-focused model finetuned from leaked NovelAI model, Stable Horde also has Anything V4.5 which is a merged model that includes anything and several others. you can use both normal prompts and [danbooru tags](https://danbooru.donmai.us/tags?commit=Search&search%5Bhide_empty%5D=yes&search%5Border%5D=count) in it, note that you need to use the tags exactly, along with the underscores.
 
 `TODO: write about different available in Stable Horde like deliberate, anything diffusion etc.`
+
+
+| Name | NSFW | Baseline | Style | Trigger | Description |
+|---|---|---|---|---|---|
+| [3DKX](#3dkx) |  | SD 1 | artistic |  | SFW model with limited nsfw capabilities (suggestive nsfw) that is highly versatile for 3D renders.|
+| [A to Zovya RPG](#a-to-zovya-rpg) |  | SD 2 | artistic |  | encompass all things RPG Fantasy Art generation related. From landscapes, ruins, castles to characters and monster concepts|
+| [ACertainThing](#acertainthing) |  | SD 1 | anime |  | An improved version of Anything v3 made with ACertainThing, focusing on scenes rather than characters|
+| [AIO Pixel Art](#aio-pixel-art) |  | SD 1 | other | pixelsprite, 16bitscene | Stable Diffusion fine tuned on pixel art sprites and scenes|
+| [Abyss OrangeMix](#abyss-orangemix) |  | SD 1 | anime |  | A model trained to create CG anime characters|
+| [AbyssOrangeMix-AfterDark](#abyssorangemix-afterdark) | ✅ | SD 1 | anime |  | AbyssOrangeMix trained for creating NSFW images|
+| [Analog Diffusion](#analog-diffusion) |  | SD 1 | generalist | analog style | A dreambooth model trained on a diverse set of analog photographs|
+| [Anime Pencil Diffusion](#anime-pencil-diffusion) |  | SD 1 | anime | anime pencil concept style | A dreambooth finetune of stable diffusion 1.5 model that will output stuff in anime pencil concept drawing style.|
+| [Anygen](#anygen) |  | SD 1 | realistic |  | A best of both worlds - merging the anime of Anything v3 with Protogens photorealism - VAE is included|
+| [Anything Diffusion](#anything-diffusion) |  | SD 1 | anime |  | Highly detailed Anime styled generations|
+| [Anything v3](#anything-v3) |  | SD 1 | anime |  | The original horde Anything model with the VAE built in|
+| [App Icon Diffusion](#app-icon-diffusion) |  | SD 1 | other | IconsMi | Dreambooth model fine tuned on mobile app icons|
+| [Arcane Diffusion](#arcane-diffusion) |  | SD 1 | artistic | arcane style | Based on the Arcane TV show|
+| [Archer Diffusion](#archer-diffusion) |  | SD 1 | artistic | archer style | Based on the Archer's TV show animation style|
+| [Asim Simpsons](#asim-simpsons) |  | SD 1 | artistic | asim style | The Simpsons dreambooth model|
+| [BPModel](#bpmodel) |  | SD 1 | anime |  | Anime model similar to A Certain Thing, but custom trained on 1024x1024 resolution images|
+| [Balloon Art](#balloon-art) |  | SD 1 | other | BalloonArt | This is the fine-tuned Stable Diffusion model trained on Twisted Balloon images|
+| [Borderlands](#borderlands) |  | SD 1 | artistic | borderlands | Based on Borderlands video game style, trained on characters and scenes|
+| [BubblyDubbly](#bubblydubbly) |  | SD 1 | artistic | art by bubblydubbly | Dreamy sketched/painted portraits|
+| [CharHelper](#charhelper) |  | SD 2 | artistic | CHV3CZombie, CHV3CAlien, CHV3CBird, CHV3SLighthouse, CHV3SCute, CHV3SMacro | This model was trained on a digital painting style mainly with characters and portraits. The main objective is to train a model to be a tool to help with character design ideas|
+| [Cheese Daddys Landscape Mix](#cheese-daddys-landscape-mix) |  | SD 1 | realistic |  | This model is tweak and more merges mainly intended for landscapes, but works decent for people|
+| [ChilloutMix](#chilloutmix) | ✅ | SD 1 | realistic |  | For creating images of nude solo women|
+| [ChromaV5](#chromav5) |  | SD 1 | generalist | ChromaV5 | generates metalic/chrome looking images|
+| [Classic Animation Diffusion](#classic-animation-diffusion) |  | SD 1 | artistic | classic disney style | Popular animation studio classic style generations.|
+| [Clazy](#clazy) |  | SD 1 | other | clazy style | Generates clay-like figures|
+| [Colorful](#colorful) |  | SD 1 | artistic |  | Realistic fantasy portraits, landscapes with vibrant colors, slightly photorealistic|
+| [Comic-Diffusion](#comic-diffusion) |  | SD 1 | artistic | charliebo artstyle, holliemengert artstyle, pepelarraz artstyle, andreasrocha artstyle, jamesdaly artstyle | Western Comic book style|
+| [Concept Sheet](#concept-sheet) |  | SD 2 | artistic | concept-art | This model is just the first dreambooth iteration for concept-sheet/old-books style. Based on SD 2.1|
+| [Counterfeit](#counterfeit) |  | SD 1 | anime |  | Counterfeit is anime style Stable Diffusion model|
+| [Cyberpunk Anime Diffusion](#cyberpunk-anime-diffusion) |  | SD 1 | anime | dgs, illustration style | Cyberpunk anime characters|
+| [CyriousMix](#cyriousmix) |  | SD 1 | anime |  | Mostly NSFW, semi-realistic anime characters|
+| [DGSpitzer Art Diffusion](#dgspitzer-art-diffusion) |  | SD 1 | artistic | painting, arts, dgspitzer, outline, anime, whiteshape, sketch, landscape | Dreambooth model based on Vintedois, trained on a dataset of DGSpitzer art. Styles included are outline, sketch, anime, painting and landscape|
+| [Dan Mumford Style](#dan-mumford-style) |  | SD 1 | artistic |  | Model trained with a dataset of DanMumford Style images, courtesy of Flonix|
+| [Dark Victorian Diffusion](#dark-victorian-diffusion) |  | SD 1 | artistic | darkvictorian artstyle | finetuned on dark, moody, victorian imagery|
+| [Darkest Diffusion](#darkest-diffusion) |  | SD 1 | artistic | in the artstyle of dd | A free and open source Stable Diffusion model created by AI-Characters, trained on the artstyle of the game 'Darkest Dungeon'|
+| [Deliberate](#deliberate) | ✅ | SD 1 | generalist |  | This model provides you the ability to create anything you want. The more power of prompt knowledges you have, the better results you'll get. It basically means that you'll never get a perfect result with just a few words. You have to fill out your prompt line extremely detailed|
+| [Disco Elysium](#disco-elysium) |  | SD 1 | artistic | discoelysium style | Trained on the character portraits from the game Disco Elysium. Can also do great backgrounds, able to be used without a trigger|
+| [DnD Item](#dnd-item) |  | SD 1 | other | dnditem | This is a model (dnditem) for creating magic items, for the game Dungeons and Dragons! It was trained to be very similar to the official results that are available here: https://www.dndbeyond.com/magic-items|
+| [Double Exposure Diffusion](#double-exposure-diffusion) |  | SD 1 | artistic | dublex style, dublex | The Double Exposure Diffusion model, trained specifically on images of people and a few animals|
+| [DreamLikeSamKuvshinov](#dreamlikesamkuvshinov) |  | SD 1 | artistic | dreamlikeart, samdoesart, kuvshinov | A mixture of Dreamlike Diffusion 1.0, SamDoesArt V3 and Kuvshinov style models.  Created mostly for exploring different character concepts with a focus on drawings, but the mix happened to be pretty good at realistic-ish images, all thanks to wonderful models that it uses.|
+| [Dreamlike Diffusion](#dreamlike-diffusion) |  | SD 1 | generalist | dreamlikeart | Dreamlike Diffusion 1.0 is SD 1.5 fine tuned on high quality art, made by dreamlike.art|
+| [Dreamlike Photoreal](#dreamlike-photoreal) |  | SD 1 | realistic |  | Dreamlike Photoreal 1.0 is a photorealistic Stable Diffusion 1.5 model fine tuned on high quality photos, made by dreamlike.art.|
+| [Dreamshaper](#dreamshaper) |  | SD 1 | artistic |  | Merged model mix of Midnight mixer, roboEtics, f222, elldrethSLucidMix, Seek.ART Mega, rpg, hassanBlend, modelshoot and roboDiffusion|
+| [DucHaiten](#duchaiten) |  | SD 1 | anime |  | DucHaiten's character generation model|
+| [DucHaiten Classic Anime](#duchaiten-classic-anime) |  | SD 1 | anime |  | DucHaiten's classic anime charecter model, similar to 80's/90's artwork|
+| [Dungeons and Diffusion](#dungeons-and-diffusion) |  | SD 1 | artistic |  | Generates D&D styled characters, trained on art commissions|
+| [Dungeons n Waifus](#dungeons-n-waifus) |  | SD 1 | artistic |  | A handpicked and curated merge of the best of the best in fantasy world, character & creature design. Should serve as a bit of a swiss army knife / multi-tool to create any and all fantasy art, character concepts, portraits, designs, locations, & even a bit of n00ds|
+| [Eimis Anime Diffusion](#eimis-anime-diffusion) |  | SD 1 | anime |  | This model is trained with high quality and detailed anime images|
+| [Elden Ring Diffusion](#elden-ring-diffusion) |  | SD 1 | artistic | elden ring style | Based on the Elden Ring video game style|
+| [Elldreth's Lucid Mix](#elldreth's-lucid-mix) |  | SD 1 | generalist |  | It's an all-around easy-to-prompt general purpose semi-realistic to realistic model that cranks out some really nice images. No trigger words required|
+| [Elldreths Retro Mix](#elldreths-retro-mix) |  | SD 1 | generalist | glen orbik, eagle bergey, robert maguire, gil elvgren | A retro twist on Elldreths other models|
+| [Epic Diffusion](#epic-diffusion) |  | SD 1 | generalist |  | Epic Diffusion is a general purpose model based on Stable Diffusion 1.x intended to replace the official SD releases as your default model. It is focused on providing high quality output in a wide range of different styles, with support for NFSW content.|
+| [Eternos](#eternos) |  | SD 1 | artistic | romerorzeternos | A surrealist / Minimalist model|
+| [ExpMix Line](#expmix-line) |  | SD 1 | artistic |  | Realistic anime styled drawings with extra emphasis on outlines|
+| [Experience](#experience) |  | SD 1 | generalist |  | A generalist model with a slight leaning towards science-fiction and 3d renders|
+| [FKing SciFi](#fking-scifi) |  | SD 2 | artistic | fking_scifi_v2 | Trained on 666 images, hand captioned, general, but limited sci-fi model. It has been trained on armour concepts, futuristic backgrounds, androids and robots, as well as some fantasy stuff, like werecreatures.|
+| [FaeTastic](#faetastic) |  | SD 1 | generalist |  | A beautiful mixed model (22 mixes) including Noise Offset to create a wide-range of images|
+| [Fantasy Card Diffusion](#fantasy-card-diffusion) |  | SD 1 | other | mtg card art | fantasy trading card style art, trained on all currently available Magic: the Gathering card art|
+| [Funko Diffusion](#funko-diffusion) |  | SD 1 | artistic | funko style | Stable Diffusion fine tuned on Funko Pop, by PromptHero.|
+| [Furry Epoch](#furry-epoch) |  | SD 1 | furry |  | Furry styled generations.|
+| [Future Diffusion](#future-diffusion) |  | SD 2 512 | artistic | future style | This creates high quality 3D images with a futuristic Sci-Fi theme|
+| [GTA5 Artwork Diffusion](#gta5-artwork-diffusion) |  | SD 1 | artistic | gtav style | This model was trained on the loading screens, gta storymode, and gta online DLCs artworks. Which includes characters, background, chop, and some objects. The model can do people and portrait pretty easily, as well as cars, and houses. For some reasons, the model stills automatically include in some game footage, so landscapes tend to look a bit more game-like.|
+| [Ghibli Diffusion](#ghibli-diffusion) |  | SD 1 | anime | ghibli style | fine-tuned Stable Diffusion model trained on images from Studio Ghibli feature films|
+| [GorynichMix](#gorynichmix) |  | SD 1 | artistic |  | Model mix based on any4.5, Elysium, Dreamlike and few more models|
+| [Grapefruit Hentai](#grapefruit-hentai) | ✅ | SD 1 | anime |  | Grapefruit aims to be a hentai model with a bright and more softer anime style.|
+| [Graphic-Art](#graphic-art) |  | SD 2 | other |  | Style model for Stable Diffusion. Mainly focusing on graphic design.|
+| [GuoFeng](#guofeng) |  | SD 1 | artistic |  | This is a Chinese gorgeous antique style model, which can also be said to be an antique game character model with a 2.5D texture|
+| [Guohua Diffusion](#guohua-diffusion) |  | SD 1 | artistic | guohua style | fine-tuned Stable Diffusion model trained on traditional Chinese paintings|
+| [HASDX](#hasdx) |  | SD 1 | generalist |  | He merged a few checkpoints and got something buttery and amazing. Does great with things other then people too. It can do anything really. It doesn't need crazy prompts either. Keep it simple. No need for all the artist names and trending on whatever.|
+| [HRL](#hrl) | ✅ | SD 1 | realistic |  | Hyper Realistic Looking|
+| [Hassanblend](#hassanblend) | ✅ | SD 1 | realistic |  | This model was for creating people|
+| [Healy's Anime Blend](#healy's-anime-blend) |  | SD 1 | anime |  | This is a blend of some anime models mixed with 'realistic' stuff|
+| [Hentai Diffusion](#hentai-diffusion) | ✅ | SD 1 | anime | anime, 1girl, 1boy | Anime focused model with better hands, obscure poses/camera angles and consistent style|
+| [Illuminati Diffusion](#illuminati-diffusion) |  | SD 2 | generalist |  | Illuminati Diffusion is a latent text-to-image diffusion model that has been conditioned on high aesthetic synthetic images through fine-tuning. It was trained on 82,000 images locally with a single 3090ti, taking over 100 hours.|
+| [Inkpunk Diffusion](#inkpunk-diffusion) |  | SD 1 | artistic | nvinkpunk | inspired by Gorillaz art, FLCL and Yoji Shinkawa. Trained on images generated from Midjourney|
+| [JWST Deep Space Diffusion](#jwst-deep-space-diffusion) |  | SD 1 | other | jwst | Stable Diffusion fine tuned on JWST imagery|
+| [Jim Eidomode](#jim-eidomode) |  | SD 1 | artistic |  | I have created something amazing that creates very stylized images, especially digital art. The model is good at creating animals, women, men, fantastic landscapes and much more.|
+| [Kenshi](#kenshi) |  | SD 1 | anime |  | An anime-style model merge that included Nixeu, WLOP, Guweiz, BoChen, and many others|
+| [Knollingcase](#knollingcase) |  | SD 1 | other | knollingcase | generates a glass display case with objects inside, inspired by Sean Preston. Trained on Midjourney images|
+| [Laolei New Berry Protogen Mix](#laolei-new-berry-protogen-mix) |  | SD 1 | artistic |  | Awesome anime character/realism mix|
+| [Lawlas's yiff mix](#lawlas's-yiff-mix) |  | SD 1 | furry |  | Based on yiffy-e18 and Anything, produces sfw/nsfw furry anthro artworks of different styles with consistant quality, while maintaining details on stuff like clothes, background, etc. with simpler prompts.|
+| [Liberty](#liberty) | ✅ | SD 1 | realistic |  | A merge with over 23 other models with a methodical, careful and genuine approach. Freedom of prompting art or photo or both, landscapes or backgrounds or interiors, people or entities or scenes, stiff poses or movement or even mouth and facial emotions.|
+| [Marvel Diffusion](#marvel-diffusion) |  | SD 1 | artistic | whatif style | This model was trained on images from the animated Marvel Disney+ show What If, which includes characters, background, and some objects|
+| [Mega Merge Diffusion](#mega-merge-diffusion) |  | SD 1 | generalist |  | SD 1.5 merged with 17 other models|
+| [Microcasing](#microcasing) |  | SD 1 | other |  | A cross of knollingcase and microworlds, for creating tiny worlds in a case|
+| [Microchars](#microchars) |  | SD 1 | other |  | A cross of Cute Rich Style and microworlds, for creating tiny 3d figurines|
+| [Microcritters](#microcritters) |  | SD 1 | other |  | A cross of Jak's Creepy Critter and microworlds, for creating tiny 3d monsters|
+| [Microscopic](#microscopic) |  | SD 1 | other | microscopic | This is the fine-tuned Stable Diffusion model trained on microscopic images|
+| [Microworlds](#microworlds) |  | SD 1 | other | microworld | A remake of the old microworld with cleaned up datasets that have no text or labels.|
+| [Midjourney Diffusion](#midjourney-diffusion) |  | SD 1 | generalist | mdjrny-v4 style | Stable Diffusion fine tuned on Midjourney v4 images|
+| [Midjourney PaintArt](#midjourney-paintart) |  | SD 1 | artistic | mdjrny-pntrt | Midjourney v4 painting style|
+| [Min Illust Background](#min-illust-background) |  | SD 1 | artistic | sjh style | This fine-tuned Stable Diffusion v1.5 model was trained on a selection of artistic works by Sin Jong Hun|
+| [ModernArt Diffusion](#modernart-diffusion) |  | SD 1 | artistic | modernartst | You can use this model to generate modernart style images|
+| [Moedel](#moedel) |  | SD 1 | other |  | Moe.del produces cute female characters. It is also a mix of Stable Diffusion 1.4/1.5 in different proportions so you can challenge it to generate for you pretty much anything using regular SD prompts (like cute dogs, cats etc.)|
+| [MoistMix](#moistmix) |  | SD 1 | generalist |  | A do (almost) anything model|
+| [Movie Diffusion](#movie-diffusion) |  | SD 1 | realistic |  | Movie Diffusion is SD 1.5 trained on 35mm film stills from popular movies.|
+| [NeverEnding Dream](#neverending-dream) |  | SD 1 | artistic |  | This is a dream that you will never want to wake up from. A NeverEnding Dream.  Similar to Dreamshaper, but able to use danbooru tags|
+| [Nitro Diffusion](#nitro-diffusion) |  | SD 1 | generalist | archer style, arcane style, modern disney style | Multi-Style model trained on Arcane, Archer and Mo-Di|
+| [Openniji](#openniji) |  | SD 1 | artistic |  | The Stable Diffusion model trained on Nijijourney images|
+| [OrbAI](#orbai) |  | SD 1 | other | orbai | This model gives you the possibilty to have an orb and put awesome stuff inside of it like animals, universe, solarsystems, fractal images whatever you can think of|
+| [PFG](#pfg) | ✅ | SD 1 | realistic |  | NSFW Model for realistic and Hentai images|
+| [PPP](#ppp) | ✅ | SD 1 | realistic |  | PPP is a realistic model merge, tested and tweaked for human females. Mostly based on NSFW models|
+| [PRMJ](#prmj) |  | SD 2 | generalist |  | Custom built SD2.1 generalist model from 28k SFW images |
+| [Papercut Diffusion](#papercut-diffusion) |  | SD 1 | other | PaperCut | Stable Diffusion fine tuned on Paper cut images|
+| [Papercutcraft](#papercutcraft) |  | SD 1 | other | papercutcraft style | Paper Cut Craft is a fine tuned Stable Diffusion model trained on Midjourney images|
+| [Pastel Mix](#pastel-mix) |  | SD 1 | anime |  | The model is trained with beautiful, artist-agnostic watercolor images using the midjourney method|
+| [Poison](#poison) |  | SD 1 | anime |  | Anything Diffusion fine-tuned to produce high-quality realistic anime styled images|
+| [Pokemon3D](#pokemon3d) |  | SD 2 | anime | GMAX, Mega, <PokemonName> | This model was trained on Gen 1-8 Pokemon low poly renders|
+| [PortraitPlus](#portraitplus) |  | SD 1 | realistic | portrait+ style | This is a dreambooth model trained on a diverse set of close to medium range portraits of people.|
+| [Pretty 2.5D](#pretty-2.5d) |  | SD 1 | artistic |  | Realistic anime/cartoon styled drawings|
+| [Project Unreal Engine 5](#project-unreal-engine-5) |  | SD 1 | artistic |  | This checkpoint is trained to look like Unreal Engine 5 renders|
+| [ProtoGen](#protogen) |  | SD 1 | generalist |  | One Step Closer to Reality|
+| [Protogen Anime](#protogen-anime) |  | SD 1 | anime |  | A cocktail mix of a bit of everything|
+| [Protogen Infinity](#protogen-infinity) |  | SD 1 | generalist |  | Protogens photorealism mixed with more science fiction, comic, and synthwave to make ultimate awesomeness|
+| [Pulp Vector Art](#pulp-vector-art) |  | SD 2 | other | vector-art, pulp-diffusion | Style model for Stable Diffusion mimicking vector style. vector-art and pulp model mix|
+| [RPG](#rpg) |  | SD 1 | artistic |  | portraits of charecters in the style of the game Baldur's Gate|
+| [Rachel Walker Watercolors](#rachel-walker-watercolors) |  | SD 1 | artistic | rachelwalker style | This checkpoint is trained on the art of Rachel Walker, a New Zealand artist who paints beautiful watercolors.|
+| [Rainbowpatch](#rainbowpatch) |  | SD 1 | artistic | rainbowpatch | Rainbowpatch is a fine-tuned model specifically trained to generate high-quality stylized images, this model doesn't require complicated detailed text prompts.|
+| [Ranma Diffusion](#ranma-diffusion) |  | SD 1 | anime | 80sanimestyle | imitates the style of late '80s early 90's anime, Anything v3 base|
+| [RealBiter](#realbiter) | ✅ | SD 1 | realistic |  | This blend model aims to achieve versatility in generating images that are almost realistic but with a touch of fantasy and a polished aesthetic. It performs well with both illustrations and simulated photographs, but it particularly excels with the latter|
+| [Realism Engine](#realism-engine) |  | SD 2 | generalist |  | This new model was fine-tuned using a vast collection of public domain images, ensuring that it can generate images across a wide range of contexts. While it may not be as strong in generating abstract or highly stylized images, it excels in generating images that are true to life, visually compelling and that accurately reflect the input textual description|
+| [Realistic Vision](#realistic-vision) | ✅ | SD 1 | realistic |  | Model for creating photorealistic humans|
+| [Redshift Diffusion](#redshift-diffusion) |  | SD 1 | artistic | redshift style | Dreambooth model trained on high resolution 3D artworks|
+| [Rev Animated](#rev-animated) | ✅ | SD 1 | anime |  | This model is mainly intended for Portraits and Full Body Anime-like pictures. Fantasy landscapes are decent.|
+| [Robo-Diffusion](#robo-diffusion) |  | SD 1 | artistic | nousr robot | Robot oriented drawing style|
+| [Rodent Diffusion](#rodent-diffusion) |  | SD 1 | generalist |  | A model created by Youtuber 'Nerdy Rodent' for creating great images with almost any prompt|
+| [SD-Silicon](#sd-silicon) |  | SD 1 | generalist |  | SD-Silicon: A series of general-purpose models based off the experimental automerger, autoMBW.|
+| [Samdoesarts Ultmerge](#samdoesarts-ultmerge) |  | SD 1 | artistic | samdoesarts style | Portraits in the style of Sam Yang, merged with chewtoy and orange code's models|
+| [Sci-Fi Diffusion](#sci-fi-diffusion) |  | SD 1 | generalist |  | A Sci-Fi themed model trained on SD 1.5 with a 26K+ image dataset|
+| [Seek.art MEGA](#seek.art-mega) |  | SD 1 | generalist |  | Seek.art MEGA is a general use 'anything' model that significantly improves on 1.5 across dozens of styles. Created by Coreco at seek.art|
+| [Smoke Diffusion](#smoke-diffusion) |  | SD 1 | other | ssmoky | This is the fine-tuned Stable Diffusion model trained on images of smoke|
+| [Sonic Diffusion](#sonic-diffusion) |  | SD 1 | other | mobian | SonicDiffusionV2.ckpt was trained on AnythingV3 for 200 epochs of 203 hand captioned Sonic images from various artists|
+| [Spider-Verse Diffusion](#spider-verse-diffusion) |  | SD 1 | artistic | spiderverse style | Based on the Into the Spider-Verse movie's animation style|
+| [Squishmallow Diffusion](#squishmallow-diffusion) |  | SD 1 | other | Squishmallow | Squishmallows|
+| [Supermarionation](#supermarionation) |  | SD 1 | artistic | supermarionation | This is a fine-tuned Stable Diffusion model (based on v1.5) trained on screenshots from Gerry Anderson Supermarionation stop motion animation movie, basically from Thunderbirds tv series|
+| [Sygil-Dev Diffusion](#sygil-dev-diffusion) |  | SD 1 | generalist |  | This model is a Stable Diffusion v1.5 fine-tune trained on the Imaginary Network Expanded Dataset. It is an advanced version of Stable Diffusion and can generate nearly all kinds of images, no matter humans, reflections, cities, architecture, fantasy, digital arts, landscapes, or nature views.|
+| [Synthwave](#synthwave) |  | SD 1 | artistic | snthwve style | Stable Diffusion model to create images in Synthwave/outrun style|
+| [SynthwavePunk](#synthwavepunk) |  | SD 1 | artistic |  | A mix of synthwave and inkpunk|
+| [T-Shirt Diffusion](#t-shirt-diffusion) |  | SD 1 | other | as a t-shirt logo in the style of <MAGIFACTORY> art | Generates t-shirt logos, base model is vintedois-diffusion with additional training on t-shirt logos size 640x640px|
+| [T-Shirt Print Designs](#t-shirt-print-designs) |  | SD 1 | other | printdesign | This is a style model for creating prints for tshirts|
+| [TrexMix](#trexmix) |  | SD 1 | anime |  | This is an anime-centric model. It is a massive merge (20+ models) of SD 1.4 and 1.5-based checkpoints. The intent behind this model is to provide good anatomy, realistic lighting and extremely beautiful backgrounds|
+| [Trinart Characters](#trinart-characters) |  | SD 1 | anime |  | Derrida (formerly TrinArt Characters v2) is a stable diffusion v1-based model that was further improved on the previous characters v1 model. While this is still a versatility and compositional variation anime/manga model like other TrinArt models, when compared to the v1 model, Derrida was focused on more anatomical stability and slightly less on variation due to further multi-epoch training and finetuning.|
+| [Tron Legacy Diffusion](#tron-legacy-diffusion) |  | SD 1 | artistic | trnlgcy | Tron Legacy movie style|
+| [UMI Olympus](#umi-olympus) |  | SD 1 | anime |  | A model that generates extremely high quality landscapes, space battles, and fantasy settings. It can also generate very high quality anime characters, though that is not its primary purpose|
+| [URPM](#urpm) | ✅ | SD 1 | realistic |  | Model for creating photorealistic humans|
+| [Uhmami](#uhmami) |  | SD 1 | anime |  | a blend of anime-focused models with a semi-realistic aesthetic, combining 3D digital imagery with photography. It allows the use of prompts based on booru tags, similar to the novelai model, resulting in high-quality semi-realistic images|
+| [Ultraskin](#ultraskin) |  | SD 2 | realistic | ultraskin | This model will add a LOT of skin detail compared to SD 2.1. Sometimes this makes images look more realistic, sometimes less realistic!|
+| [Unstable Ink Dream](#unstable-ink-dream) |  | SD 1 | artistic | nvinkpunk, kuvshinov, dreamlikeart, samdoesart, analog style, modelshoot style | Create a variety of styles including realistic photos, realistic drawings, and animations like last three fig|
+| [Valorant Diffusion](#valorant-diffusion) |  | SD 1 | artistic | valorant style | This model was trained on the Valorant agents splash arts, and some extra arts on the official website|
+| [Van Gogh Diffusion](#van-gogh-diffusion) |  | SD 1 | artistic | lvngvncnt | Stable Diffusion model trained on screenshots from the film Loving Vincent, best results with k_euler sampler|
+| [Vector Art](#vector-art) |  | SD 2 | other | vector-art | This is a style model for Stable Diffusion 2.1 mimicking vector style.|
+| [VinteProtogenMix](#vinteprotogenmix) |  | SD 1 | generalist |  | A beautiful blend of Vintedois and an early Protogen model to create fantabulous images|
+| [Vintedois Diffusion](#vintedois-diffusion) |  | SD 1 | generalist | estilovintedois | Vintedois (22h) Diffusion model trained by Predogl and piEsposito with open weights, configs and prompts (as it should be).  This model was trained on a large amount of high quality images with simple prompts to generate beautiful images without a lot of prompt engineering.|
+| [Vivid Watercolors](#vivid-watercolors) |  | SD 1 | artistic | wtrcolor style | The model is trained with beautiful, artist-agnostic watercolor images using the midjourney method|
+| [Voxel Art Diffusion](#voxel-art-diffusion) |  | SD 1 | other | VoxelArt | Stable Diffusion fine-tuned on voxel art style|
+| [Wavyfusion](#wavyfusion) |  | SD 1 | generalist | wa-vy style | dreambooth model trained on a very diverse dataset ranging from photographs to paintings|
+| [Woop-Woop Photo](#woop-woop-photo) |  | SD 1 | realistic |  | A model trained to make detailed, anatomically-accurate (hands, faces, genitals, etc) illustrations of humans and non-humans alike|
+| [Xynthii-Diffusion](#xynthii-diffusion) |  | SD 1 | artistic | xynthii | Xynthii-Diffusion (cyclops monster girls)|
+| [Yiffy](#yiffy) |  | SD 1 | furry |  | Furry styled generations.|
+| [Zack3D](#zack3d) | ✅ | SD 1 | furry |  | Kink/NSFW oriented furry styled generations.|
+| [Zeipher Female Model](#zeipher-female-model) | ✅ | SD 1 | realistic |  | For creating images of nude solo women. Also known as f222|
+| [Zelda BOTW](#zelda-botw) |  | SD 1 | artistic | botw style | based off work of great artworks from Legend of Zelda: Breath of The Wild|
+| [colorbook](#colorbook) |  | SD 1 | artistic | in VARPJ1 Coloring Book Art Style | Minimalist coloring book style images|
+| [iCoMix](#icomix) |  | SD 1 | cartoon |  | Comic style mix|
+| [kurzgesagt](#kurzgesagt) |  | SD 1 | other | kurzgesagt style | A DreamBooth finetune of Stable Diffusion v1.5 model trained on a bunch of stills from Kurzgesagt videos|
+| [mo-di-diffusion](#mo-di-diffusion) |  | SD 1 | artistic | modern disney style | Popular animation studio modern style generations.|
+| [pix2pix](#pix2pix) |  | SD 1 | generalist |  | Model specifically trained for pix2pix use|
+| [stable_diffusion](#stable_diffusion) |  | SD 1 | generalist |  | Generalist AI image generating model. The baseline for all finetuned models.|
+| [stable_diffusion_2.1](#stable_diffusion_2.1) |  | SD 2 | generalist |  | Generalist AI image generating model. The baseline for all finetuned models.|
+| [trinart](#trinart) |  | SD 1 | anime |  | Manga styled generations.|
+| [vectorartz](#vectorartz) |  | SD 1 | other | vectorartz | Generate beautiful vector illustration|
+| [waifu_diffusion](#waifu_diffusion) |  | SD 1 | anime |  | Anime styled generations.|
+
+## [3DKX](https://huggingface.co/HavoAloe/3DKX_1.0b)
+
+### Details
+
+SFW model with limited nsfw capabilities (suggestive nsfw) that is highly versatile for 3D renders.
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/3dkx/01_airic.webp)
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/3dkx/02_gigachad.webp)
+
+## [A to Zovya RPG](https://civitai.com/models/8124/a-to-zovya-rpg-artists-tools-15-and-21)
+
+### Details
+
+encompass all things RPG Fantasy Art generation related. From landscapes, ruins, castles to characters and monster concepts
+
+**Baseline**: stable diffusion 2
+
+### Showcases
+
+No showcases for this model 😓
+
+🤔Why not submit one?
+
+## [ACertainThing](https://huggingface.co/JosephusCheung/ACertainThing)
+
+### Details
+
+An improved version of Anything v3 made with ACertainThing, focusing on scenes rather than characters
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/acertainthing/01_juice.webp)
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/acertainthing/02_gigachad.webp)
+
+## [AIO Pixel Art](https://huggingface.co/PublicPrompts/All-In-One-Pixel-Model)
+
+### Details
+
+Stable Diffusion fine tuned on pixel art sprites and scenes
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `pixelsprite`, `16bitscene`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/aio_pixel_art/01_monarch.webp)
+
+## [Abyss OrangeMix](https://huggingface.co/WarriorMama777/OrangeMixs)
+
+### Details
+
+A model trained to create CG anime characters
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/abyss_orange_mix/01_abyss.webp)
+
+## AbyssOrangeMix-AfterDark
+
+### Details
+
+AbyssOrangeMix trained for creating NSFW images
+
+**Baseline**: stable diffusion 1
+
+This model can produce NSFW images! 😏
+
+### Showcases
+
+No showcases for this model 😓
+
+🤔Why not submit one?
+
+## [Analog Diffusion](https://huggingface.co/wavymulder/Analog-Diffusion)
+
+### Details
+
+A dreambooth model trained on a diverse set of analog photographs
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `analog style`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/analog_diffusion/01_gigachad.webp)
+
+## [Anime Pencil Diffusion](https://huggingface.co/yehiaserag/anime-pencil-diffusion)
+
+### Details
+
+A dreambooth finetune of stable diffusion 1.5 model that will output stuff in anime pencil concept drawing style.
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `anime pencil concept style`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/anime_pencil_diffusion/01_anipen.webp)
+
+## [Anygen](https://civitai.com/models/3846/anygen-v37)
+
+### Details
+
+A best of both worlds - merging the anime of Anything v3 with Protogens photorealism - VAE is included
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/anygen/01_gigachad.webp)
+
+## [Anything Diffusion](https://huggingface.co/andite/anything-v4.0)
+
+### Details
+
+Highly detailed Anime styled generations
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/anything_diffusion/01.webp)
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/anything_diffusion/02_gigachad.webp)
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/anything_diffusion/03_executivebees24601.webp)
+
+## [Anything v3](https://huggingface.co/Linaqruf/anything-v3.0)
+
+### Details
+
+The original horde Anything model with the VAE built in
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/anythingv3/01_anythingv3.webp)
+
+## [App Icon Diffusion](https://huggingface.co/jvkape/IconsMI-AppIconsModelforSD)
+
+### Details
+
+Dreambooth model fine tuned on mobile app icons
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `IconsMi`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/app_icon_diffusion/01_bigdowg.webp)
+
+## [Arcane Diffusion](https://huggingface.co/nitrosocke/arcane-diffusion)
+
+### Details
+
+Based on the Arcane TV show
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `arcane style`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/arcane/01_bigdowg.jpg)
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/arcane/02_bigdowg.jpg)
+
+## [Archer Diffusion](https://huggingface.co/nitrosocke/archer-diffusion)
+
+### Details
+
+Based on the Archer's TV show animation style
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `archer style`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/archer_diffusion/01_bigdowg.webp)
+
+## [Asim Simpsons](https://huggingface.co/PiyarSquare/sd_asim_simpsons)
+
+### Details
+
+The Simpsons dreambooth model
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `asim style`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/asim_simpsons/01_gigachad.webp)
+
+## [BPModel](https://huggingface.co/Crosstyan/BPModel)
+
+### Details
+
+Anime model similar to A Certain Thing, but custom trained on 1024x1024 resolution images
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+No showcases for this model 😓
+
+🤔Why not submit one?
+
+## [Balloon Art](https://huggingface.co/Fictiverse/Stable_Diffusion_BalloonArt_Model)
+
+### Details
+
+This is the fine-tuned Stable Diffusion model trained on Twisted Balloon images
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `BalloonArt`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/balloon_art/01_gigachad.webp)
+
+## [Borderlands](https://huggingface.co/PublicPrompts/borderlands)
+
+### Details
+
+Based on Borderlands video game style, trained on characters and scenes
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `borderlands`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/borderlands/01_gigachad.webp)
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/borderlands/02_jakeukalane.webp)
+
+## [BubblyDubbly](https://huggingface.co/Marre-Barre/bubblydubbly)
+
+### Details
+
+Dreamy sketched/painted portraits
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `art by bubblydubbly`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/bubblydubbly/01_bigdowg.webp)
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/bubblydubbly/02_bigdowg.webp)
+
+## [CharHelper](https://huggingface.co/ManglerFTW/CharHelper)
+
+### Details
+
+This model was trained on a digital painting style mainly with characters and portraits. The main objective is to train a model to be a tool to help with character design ideas
+
+**Baseline**: stable diffusion 2
+
+**Triggers**: `CHV3CZombie`, `CHV3CAlien`, `CHV3CBird`, `CHV3SLighthouse`, `CHV3SCute`, `CHV3SMacro`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/charhelper/01_charhelper.webp)
+
+## [Cheese Daddys Landscape Mix](https://civitai.com/models/5041/cheese-daddys-landscapes-mix)
+
+### Details
+
+This model is tweak and more merges mainly intended for landscapes, but works decent for people
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/cheese_daddys_landscape_mix/01_landscape.webp)
+
+## ChilloutMix
+
+### Details
+
+For creating images of nude solo women
+
+**Baseline**: stable diffusion 1
+
+This model can produce NSFW images! 😏
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/chillout_mix/01_chilloutmix.webp)
+
+## [ChromaV5](https://huggingface.co/SomaMythos/ChromaV5)
+
+### Details
+
+generates metalic/chrome looking images
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `ChromaV5`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/chromav5/01_gigachad.webp)
+
+## [Classic Animation Diffusion](https://huggingface.co/nitrosocke/classic-anim-diffusion)
+
+### Details
+
+Popular animation studio classic style generations.
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `classic disney style`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/classic_animation_diffusion/01_bigdowg.jpg)
+
+## [Clazy](https://huggingface.co/Signorlimone/Clazy)
+
+### Details
+
+Generates clay-like figures
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `clazy style`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/clazy/01_bigdowg.webp)
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/clazy/02_bigdowg.jpg)
+
+## [Colorful](https://civitai.com/models/7279/colorful)
+
+### Details
+
+Realistic fantasy portraits, landscapes with vibrant colors, slightly photorealistic
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+No showcases for this model 😓
+
+🤔Why not submit one?
+
+## [Comic-Diffusion](https://huggingface.co/ogkalu/Comic-Diffusion)
+
+### Details
+
+Western Comic book style
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `charliebo artstyle`, `holliemengert artstyle`, `pepelarraz artstyle`, `andreasrocha artstyle`, `jamesdaly artstyle`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/comic_diffusion/01_gigachad.webp)
+
+## [Concept Sheet](https://civitai.com/models/4897/concept-sheet)
+
+### Details
+
+This model is just the first dreambooth iteration for concept-sheet/old-books style. Based on SD 2.1
+
+**Baseline**: stable diffusion 2
+
+**Triggers**: `concept-art`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/conceptsheet/01_concept.webp)
+
+## [Counterfeit](https://huggingface.co/gsdf/Counterfeit-V2.0)
+
+### Details
+
+Counterfeit is anime style Stable Diffusion model
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/counterfeit/01_counterfeit.webp)
+
+## [Cyberpunk Anime Diffusion](https://huggingface.co/DGSpitzer/Cyberpunk-Anime-Diffusion)
+
+### Details
+
+Cyberpunk anime characters
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `dgs`, `illustration style`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/cyberpunk_anime_diffusion/01_bigdowg.webp)
+
+## [CyriousMix](https://civitai.com/models/6260/cyriousmix)
+
+### Details
+
+Mostly NSFW, semi-realistic anime characters
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/cyrious_mix/01_cyrious.webp)
+
+## [DGSpitzer Art Diffusion](https://huggingface.co/DGSpitzer/DGSpitzer-Art-Diffusion)
+
+### Details
+
+Dreambooth model based on Vintedois, trained on a dataset of DGSpitzer art. Styles included are outline, sketch, anime, painting and landscape
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `painting`, `arts, dgspitzer`, `outline`, `anime`, `whiteshape`, `sketch`, `landscape`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/dgspitzer_art_diffusion/01_dgs.webp)
+
+## [Dan Mumford Style](https://civitai.com/models/4567/v2-updated-flonixs-dan-mumford-style)
+
+### Details
+
+Model trained with a dataset of DanMumford Style images, courtesy of Flonix
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/dan_mumford_style/01_dan.webp)
+
+## [Dark Victorian Diffusion](https://huggingface.co/proxima/darkvictorian_artstyle)
+
+### Details
+
+finetuned on dark, moody, victorian imagery
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `darkvictorian artstyle`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/dark_victorian_diffusion/01_victorian.webp)
+
+## [Darkest Diffusion](https://huggingface.co/ai-characters/Darkest-Diffusion)
+
+### Details
+
+A free and open source Stable Diffusion model created by AI-Characters, trained on the artstyle of the game 'Darkest Dungeon'
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `in the artstyle of dd`
+
+### Showcases
+
+![](https://huggingface.co/ai-characters/Darkest-Diffusion/resolve/main/gandr-collage.jpg)
+
+## [Deliberate](https://civitai.com/models/4823/deliberate)
+
+### Details
+
+This model provides you the ability to create anything you want. The more power of prompt knowledges you have, the better results you'll get. It basically means that you'll never get a perfect result with just a few words. You have to fill out your prompt line extremely detailed
+
+**Baseline**: stable diffusion 1
+
+This model can produce NSFW images! 😏
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/deliberate/01_deliberate.webp)
+
+## [Disco Elysium](https://huggingface.co/nitrosocke/disco-elysium)
+
+### Details
+
+Trained on the character portraits from the game Disco Elysium. Can also do great backgrounds, able to be used without a trigger
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `discoelysium style`
+
+### Showcases
+
+No showcases for this model 😓
+
+🤔Why not submit one?
+
+## [DnD Item](https://huggingface.co/stale2000/sd-dnditem)
+
+### Details
+
+This is a model (dnditem) for creating magic items, for the game Dungeons and Dragons! It was trained to be very similar to the official results that are available here: https://www.dndbeyond.com/magic-items
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `dnditem`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/dnd_item/01_voodoocode.webp)
+
+## [Double Exposure Diffusion](https://huggingface.co/joachimsallstrom/Double-Exposure-Diffusion)
+
+### Details
+
+The Double Exposure Diffusion model, trained specifically on images of people and a few animals
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `dublex style, dublex`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/double_exposure_diffusion/01_gigachad.webp)
+
+## [DreamLikeSamKuvshinov](https://civitai.com/models/1473/dreamlikesamkuvshinov)
+
+### Details
+
+A mixture of Dreamlike Diffusion 1.0, SamDoesArt V3 and Kuvshinov style models.  Created mostly for exploring different character concepts with a focus on drawings, but the mix happened to be pretty good at realistic-ish images, all thanks to wonderful models that it uses.
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `dreamlikeart`, `samdoesart`, `kuvshinov`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/dreamlikesamkuvshinov/01_gigachad.webp)
+
+## [Dreamlike Diffusion](https://huggingface.co/dreamlike-art/dreamlike-diffusion-1.0)
+
+### Details
+
+Dreamlike Diffusion 1.0 is SD 1.5 fine tuned on high quality art, made by dreamlike.art
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `dreamlikeart`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/dreamlike_diffusion/01_gigachad.webp)
+
+## [Dreamlike Photoreal](https://huggingface.co/dreamlike-art/dreamlike-photoreal-2.0)
+
+### Details
+
+Dreamlike Photoreal 1.0 is a photorealistic Stable Diffusion 1.5 model fine tuned on high quality photos, made by dreamlike.art.
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://huggingface.co/dreamlike-art/dreamlike-photoreal-2.0/resolve/main/preview1.jpg)
+![](https://huggingface.co/dreamlike-art/dreamlike-photoreal-2.0/resolve/main/preview2.jpg)
+
+## [Dreamshaper](https://civitai.com/models/4384/dreamshaper)
+
+### Details
+
+Merged model mix of Midnight mixer, roboEtics, f222, elldrethSLucidMix, Seek.ART Mega, rpg, hassanBlend, modelshoot and roboDiffusion
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/dreamshaper/01_gigachad.webp)
+
+## [DucHaiten](https://huggingface.co/DucHaiten/DucHaitenAIart)
+
+### Details
+
+DucHaiten's character generation model
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/duchaiten/01_gigachad.webp)
+
+## [DucHaiten Classic Anime](https://huggingface.co/DucHaiten/DH_ClassicAnime)
+
+### Details
+
+DucHaiten's classic anime charecter model, similar to 80's/90's artwork
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/duchaiten_classic_anime/01_anon.webp)
+
+## [Dungeons and Diffusion](https://huggingface.co/0xJustin/Dungeons-and-Diffusion)
+
+### Details
+
+Generates D&D styled characters, trained on art commissions
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/dungeons_and_diffusion/01_bigdowg.webp)
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/dungeons_and_diffusion/02_bigdowg.webp)
+
+## [Dungeons n Waifus](https://civitai.com/models/11718/dungeons-n-waifus)
+
+### Details
+
+A handpicked and curated merge of the best of the best in fantasy world, character & creature design. Should serve as a bit of a swiss army knife / multi-tool to create any and all fantasy art, character concepts, portraits, designs, locations, & even a bit of n00ds
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+No showcases for this model 😓
+
+🤔Why not submit one?
+
+## [Eimis Anime Diffusion](https://huggingface.co/eimiss/EimisAnimeDiffusion_1.0v)
+
+### Details
+
+This model is trained with high quality and detailed anime images
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/eimis_anime_diffusion/01_bigdawg.webp)
+
+## [Elden Ring Diffusion](https://huggingface.co/nitrosocke/elden-ring-diffusion)
+
+### Details
+
+Based on the Elden Ring video game style
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `elden ring style`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/elden_ring_diffusion/01_dethinhfil.webp)
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/elden_ring_diffusion/02_gigachad.webp)
+
+## [Elldreth's Lucid Mix](https://civitai.com/models/1366/elldreths-lucid-mix)
+
+### Details
+
+It's an all-around easy-to-prompt general purpose semi-realistic to realistic model that cranks out some really nice images. No trigger words required
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/elldreths_lucid_mix/01_gigachad.webp)
+
+## [Elldreths Retro Mix](https://civitai.com/models/1474/elldreths-retro-mix)
+
+### Details
+
+A retro twist on Elldreths other models
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `glen orbik`, `eagle bergey`, `robert maguire`, `gil elvgren`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/elldreths_retro_mix/01_elldreth.webp)
+
+## [Epic Diffusion](https://civitai.com/models/3855/epic-diffusion)
+
+### Details
+
+Epic Diffusion is a general purpose model based on Stable Diffusion 1.x intended to replace the official SD releases as your default model. It is focused on providing high quality output in a wide range of different styles, with support for NFSW content.
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/epic_diffusion/01_epic.webp)
+
+## [Eternos](https://huggingface.co/RomeroRZ/style-eternos)
+
+### Details
+
+A surrealist / Minimalist model
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `romerorzeternos`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/eternos/01_eternos.webp)
+
+## [ExpMix Line](https://civitai.com/models/12865/expmixline)
+
+### Details
+
+Realistic anime styled drawings with extra emphasis on outlines
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/expmix/01_muted001.webp)
+
+## [Experience](https://civitai.com/models/5952/experience)
+
+### Details
+
+A generalist model with a slight leaning towards science-fiction and 3d renders
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/experience/01_experience.webp)
+
+## [FKing SciFi](https://civitai.com/models/2107/fkingscifiv2)
+
+### Details
+
+Trained on 666 images, hand captioned, general, but limited sci-fi model. It has been trained on armour concepts, futuristic backgrounds, androids and robots, as well as some fantasy stuff, like werecreatures.
+
+**Baseline**: stable diffusion 2
+
+**Triggers**: `fking_scifi_v2`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/scifi_diffusion/01_scifi.webp)
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/scifi_diffusion/02_voodoo.webp)
+
+## [FaeTastic](https://civitai.com/models/14065)
+
+### Details
+
+A beautiful mixed model (22 mixes) including Noise Offset to create a wide-range of images
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+No showcases for this model 😓
+
+🤔Why not submit one?
+
+## [Fantasy Card Diffusion](https://huggingface.co/volrath50/fantasy-card-diffusion)
+
+### Details
+
+fantasy trading card style art, trained on all currently available Magic: the Gathering card art
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `mtg card art`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/fantasy_card_diffusion/01_gigachad.webp)
+
+## [Funko Diffusion](https://huggingface.co/prompthero/funko-diffusion)
+
+### Details
+
+Stable Diffusion fine tuned on Funko Pop, by PromptHero.
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `funko style`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/funko_diffusion/01_gigachad.webp)
+
+## Furry Epoch
+
+### Details
+
+Furry styled generations.
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/furry_epoch/01_gigachad.webp)
+
+## [Future Diffusion](https://huggingface.co/nitrosocke/Future-Diffusion)
+
+### Details
+
+This creates high quality 3D images with a futuristic Sci-Fi theme
+
+**Baseline**: stable diffusion 2 512
+
+**Triggers**: `future style`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/future_diffusion/01_gigachad.webp)
+
+## [GTA5 Artwork Diffusion](https://huggingface.co/ItsJayQz/GTA5_Artwork_Diffusion)
+
+### Details
+
+This model was trained on the loading screens, gta storymode, and gta online DLCs artworks. Which includes characters, background, chop, and some objects. The model can do people and portrait pretty easily, as well as cars, and houses. For some reasons, the model stills automatically include in some game footage, so landscapes tend to look a bit more game-like.
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `gtav style`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/gta5_artwork_diffusion/01_bettername.webp)
+
+## [Ghibli Diffusion](https://huggingface.co/nitrosocke/Ghibli-Diffusion)
+
+### Details
+
+fine-tuned Stable Diffusion model trained on images from Studio Ghibli feature films
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `ghibli style`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/ghibli_diffusion/01_bigdowg.webp)
+
+## [GorynichMix](https://civitai.com/models/4815/gorynichmix)
+
+### Details
+
+Model mix based on any4.5, Elysium, Dreamlike and few more models
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/gorynichmix/01_gory.webp)
+
+## [Grapefruit Hentai](https://civitai.com/models/2583/grapefruit-hentai-model)
+
+### Details
+
+Grapefruit aims to be a hentai model with a bright and more softer anime style.
+
+**Baseline**: stable diffusion 1
+
+This model can produce NSFW images! 😏
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/grapefruit_hentai/01_grapefruit.webp)
+
+## [Graphic-Art](https://civitai.com/models/7884/graphic-art)
+
+### Details
+
+Style model for Stable Diffusion. Mainly focusing on graphic design.
+
+**Baseline**: stable diffusion 2
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/graphic_art/01_graphicart.webp)
+
+## [GuoFeng](https://huggingface.co/xiaolxl/GuoFeng3)
+
+### Details
+
+This is a Chinese gorgeous antique style model, which can also be said to be an antique game character model with a 2.5D texture
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+No showcases for this model 😓
+
+🤔Why not submit one?
+
+## [Guohua Diffusion](https://huggingface.co/Langboat/Guohua-Diffusion)
+
+### Details
+
+fine-tuned Stable Diffusion model trained on traditional Chinese paintings
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `guohua style`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/guohua_diffusion/01_ghostdragon11.webp)
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/guohua_diffusion/02_gigachad.webp)
+
+## [HASDX](https://huggingface.co/BestJammer/HASDX)
+
+### Details
+
+He merged a few checkpoints and got something buttery and amazing. Does great with things other then people too. It can do anything really. It doesn't need crazy prompts either. Keep it simple. No need for all the artist names and trending on whatever.
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/hasdx/01_gigachad.webp)
+
+## [HRL](https://civitai.com/models/8616/hrl-hyper-realistic-looking-3)
+
+### Details
+
+Hyper Realistic Looking
+
+**Baseline**: stable diffusion 1
+
+This model can produce NSFW images! 😏
+
+### Showcases
+
+No showcases for this model 😓
+
+🤔Why not submit one?
+
+## [Hassanblend](https://huggingface.co/hassanblend/hassanblend1.5)
+
+### Details
+
+This model was for creating people
+
+**Baseline**: stable diffusion 1
+
+This model can produce NSFW images! 😏
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/hassanblend/01_gigachad.webp)
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/hassanblend/02_bettername.webp)
+
+## [Healy's Anime Blend](https://civitai.com/models/1400/healys-anime-blend)
+
+### Details
+
+This is a blend of some anime models mixed with 'realistic' stuff
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/healys_anime_blend/01_gigachad.webp)
+
+## [Hentai Diffusion](https://github.com/Deltaadams/HentaiDiffusion)
+
+### Details
+
+Anime focused model with better hands, obscure poses/camera angles and consistent style
+
+**Baseline**: stable diffusion 1
+
+This model can produce NSFW images! 😏
+
+**Triggers**: `anime`, `1girl`, `1boy`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/hentai_diffusion/01_bigdowg.webp)
+
+## [Illuminati Diffusion](https://civitai.com/models/11193)
+
+### Details
+
+Illuminati Diffusion is a latent text-to-image diffusion model that has been conditioned on high aesthetic synthetic images through fine-tuning. It was trained on 82,000 images locally with a single 3090ti, taking over 100 hours.
+
+**Baseline**: stable diffusion 2
+
+### Showcases
+
+No showcases for this model 😓
+
+🤔Why not submit one?
+
+## [Inkpunk Diffusion](https://huggingface.co/Envvi/Inkpunk-Diffusion)
+
+### Details
+
+inspired by Gorillaz art, FLCL and Yoji Shinkawa. Trained on images generated from Midjourney
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `nvinkpunk`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/inkpunk_diffusion/01_bigdowg.webp)
+
+## [JWST Deep Space Diffusion](https://huggingface.co/dallinmackay/JWST-Deep-Space-diffusion)
+
+### Details
+
+Stable Diffusion fine tuned on JWST imagery
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `jwst`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/jwst_deep_space_diffusion/01_bigdowg.webp)
+
+## [Jim Eidomode](https://civitai.com/models/10720/jim-eidomode)
+
+### Details
+
+I have created something amazing that creates very stylized images, especially digital art. The model is good at creating animals, women, men, fantastic landscapes and much more.
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+No showcases for this model 😓
+
+🤔Why not submit one?
+
+## [Kenshi](https://huggingface.co/SweetLuna/Kenshi)
+
+### Details
+
+An anime-style model merge that included Nixeu, WLOP, Guweiz, BoChen, and many others
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+No showcases for this model 😓
+
+🤔Why not submit one?
+
+## [Knollingcase](https://huggingface.co/Aybeeceedee/knollingcase)
+
+### Details
+
+generates a glass display case with objects inside, inspired by Sean Preston. Trained on Midjourney images
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `knollingcase`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/knollingcase/01_gigachad.webp)
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/knollingcase/02_ghostdragon11.webp)
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/knollingcase/03_muted001.webp)
+
+## [Laolei New Berry Protogen Mix](https://civitai.com/models/4099/laolei-new-berry-protogen-mix)
+
+### Details
+
+Awesome anime character/realism mix
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/laolei_new_berry_protogen_mix/01_laolei.webp)
+
+## [Lawlas's yiff mix](https://civitai.com/models/4698/lawlass-yiff-mix)
+
+### Details
+
+Based on yiffy-e18 and Anything, produces sfw/nsfw furry anthro artworks of different styles with consistant quality, while maintaining details on stuff like clothes, background, etc. with simpler prompts.
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/lawlas/01_lawlas.webp)
+
+## [Liberty](https://civitai.com/models/5935/liberty)
+
+### Details
+
+A merge with over 23 other models with a methodical, careful and genuine approach. Freedom of prompting art or photo or both, landscapes or backgrounds or interiors, people or entities or scenes, stiff poses or movement or even mouth and facial emotions.
+
+**Baseline**: stable diffusion 1
+
+This model can produce NSFW images! 😏
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/liberty/01_liberty.webp)
+
+## [Marvel Diffusion](https://huggingface.co/ItsJayQz/Marvel_WhatIf_Diffusion)
+
+### Details
+
+This model was trained on images from the animated Marvel Disney+ show What If, which includes characters, background, and some objects
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `whatif style`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/marvel_diffusion/01_gigachad.webp)
+
+## [Mega Merge Diffusion](https://huggingface.co/ShinCore/MMDv1-18)
+
+### Details
+
+SD 1.5 merged with 17 other models
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/mega_merge_diffusion/01_gigachad.webp)
+
+## [Microcasing](https://civitai.com/models/8232/microcasing-merge)
+
+### Details
+
+A cross of knollingcase and microworlds, for creating tiny worlds in a case
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/microcasing/01_microcasing.webp)
+
+## [Microchars](https://civitai.com/models/8057/microchars-merge)
+
+### Details
+
+A cross of Cute Rich Style and microworlds, for creating tiny 3d figurines
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/microchars/01_people.webp)
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/microchars/02_chars.webp)
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/microchars/03_classes.webp)
+
+## [Microcritters](https://civitai.com/models/8026/micro-critters-merge)
+
+### Details
+
+A cross of Jak's Creepy Critter and microworlds, for creating tiny 3d monsters
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+No showcases for this model 😓
+
+🤔Why not submit one?
+
+## [Microscopic](https://huggingface.co/Fictiverse/Stable_Diffusion_Microscopic_model)
+
+### Details
+
+This is the fine-tuned Stable Diffusion model trained on microscopic images
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `microscopic`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/microscopic/01_gigachad.webp)
+
+## [Microworlds](https://civitai.com/models/5434/microworlds-remake-notext)
+
+### Details
+
+A remake of the old microworld with cleaned up datasets that have no text or labels.
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `microworld`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/microworlds/01_bigdowg.jpg)
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/microworlds/02_racebannin.webp)
+
+## [Midjourney Diffusion](https://huggingface.co/prompthero/openjourney)
+
+### Details
+
+Stable Diffusion fine tuned on Midjourney v4 images
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `mdjrny-v4 style`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/midjourney_diffusion/01_bigdowg.webp)
+
+## [Midjourney PaintArt](https://huggingface.co/ShadoWxShinigamI/Midjourney-v4-PaintArt)
+
+### Details
+
+Midjourney v4 painting style
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `mdjrny-pntrt`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/midjourney_paintart/01_gigachad.webp)
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/midjourney_paintart/02_ghostdragon11.webp)
+
+## [Min Illust Background](https://huggingface.co/ProGamerGov/Min-Illust-Background-Diffusion)
+
+### Details
+
+This fine-tuned Stable Diffusion v1.5 model was trained on a selection of artistic works by Sin Jong Hun
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `sjh style`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/min_illust_background/01_min.webp)
+
+## [ModernArt Diffusion](https://huggingface.co/theintuitiveye/modernartstyle)
+
+### Details
+
+You can use this model to generate modernart style images
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `modernartst`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/modernart_diffusion/01_voodoocode.webp)
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/modernart_diffusion/02_gigachad.webp)
+
+## [Moedel](https://civitai.com/models/2034/moedel)
+
+### Details
+
+Moe.del produces cute female characters. It is also a mix of Stable Diffusion 1.4/1.5 in different proportions so you can challenge it to generate for you pretty much anything using regular SD prompts (like cute dogs, cats etc.)
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/moedel/01_moedel.webp)
+
+## [MoistMix](https://civitai.com/models/3450/moistmix)
+
+### Details
+
+A do (almost) anything model
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/moistmix/01_gigachad.webp)
+
+## [Movie Diffusion](https://civitai.com/models/8067/movie-diffusion-v12)
+
+### Details
+
+Movie Diffusion is SD 1.5 trained on 35mm film stills from popular movies.
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+No showcases for this model 😓
+
+🤔Why not submit one?
+
+## [NeverEnding Dream](https://civitai.com/models/10028)
+
+### Details
+
+This is a dream that you will never want to wake up from. A NeverEnding Dream.  Similar to Dreamshaper, but able to use danbooru tags
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/neverending_dream/01_anon.webp)
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/neverending_dream/02_muted001.webp)
+
+## [Nitro Diffusion](https://huggingface.co/nitrosocke/Nitro-Diffusion)
+
+### Details
+
+Multi-Style model trained on Arcane, Archer and Mo-Di
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `archer style`, `arcane style`, `modern disney style`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/nitro_diffusion/01_gigachad.webp)
+
+## [Openniji](https://civitai.com/models/14479/openniji-v2)
+
+### Details
+
+The Stable Diffusion model trained on Nijijourney images
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/openniji/01_openniji.webp)
+
+## [OrbAI](https://civitai.com/models/14102/orbai)
+
+### Details
+
+This model gives you the possibilty to have an orb and put awesome stuff inside of it like animals, universe, solarsystems, fractal images whatever you can think of
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `orbai`
+
+### Showcases
+
+No showcases for this model 😓
+
+🤔Why not submit one?
+
+## [PFG](https://civitai.com/models/1227/pfg)
+
+### Details
+
+NSFW Model for realistic and Hentai images
+
+**Baseline**: stable diffusion 1
+
+This model can produce NSFW images! 😏
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/pfg/01_pfg.webp)
+
+## PPP
+
+### Details
+
+PPP is a realistic model merge, tested and tweaked for human females. Mostly based on NSFW models
+
+**Baseline**: stable diffusion 1
+
+This model can produce NSFW images! 😏
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/ppp/01_gigachad.webp)
+
+## [PRMJ](https://civitai.com/models/6465/prmj)
+
+### Details
+
+Custom built SD2.1 generalist model from 28k SFW images 
+
+**Baseline**: stable diffusion 2
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/prmj/01_prmj.webp)
+
+## [Papercut Diffusion](https://huggingface.co/Fictiverse/Stable_Diffusion_PaperCut_Model)
+
+### Details
+
+Stable Diffusion fine tuned on Paper cut images
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `PaperCut`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/papercut/01_bigdowg.jpg)
+
+## [Papercutcraft](https://huggingface.co/OlafII/papercutcraft-v1)
+
+### Details
+
+Paper Cut Craft is a fine tuned Stable Diffusion model trained on Midjourney images
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `papercutcraft style`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/papercutcraft/01_gigachad.webp)
+
+## [Pastel Mix](https://huggingface.co/andite/pastel-mix)
+
+### Details
+
+The model is trained with beautiful, artist-agnostic watercolor images using the midjourney method
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/pastelmix/01_pastelmix.webp)
+
+## [Poison](https://huggingface.co/Fansy/poison)
+
+### Details
+
+Anything Diffusion fine-tuned to produce high-quality realistic anime styled images
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/poison/01_gigachad.webp)
+
+## [Pokemon3D](https://huggingface.co/Timmahw/SD2.1_Pokemon3D)
+
+### Details
+
+This model was trained on Gen 1-8 Pokemon low poly renders
+
+**Baseline**: stable diffusion 2
+
+**Triggers**: `GMAX`, `Mega`, `<PokemonName>`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/pokemon3d/01_pokemon.webp)
+
+## [PortraitPlus](https://huggingface.co/wavymulder/portraitplus)
+
+### Details
+
+This is a dreambooth model trained on a diverse set of close to medium range portraits of people.
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `portrait+ style`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/portraitplus/01_gigachad.webp)
+
+## [Pretty 2.5D](https://civitai.com/models/17579/pretty-25d-v2)
+
+### Details
+
+Realistic anime/cartoon styled drawings
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+No showcases for this model 😓
+
+🤔Why not submit one?
+
+## [Project Unreal Engine 5](https://civitai.com/models/4752/project-unreal-engine-5)
+
+### Details
+
+This checkpoint is trained to look like Unreal Engine 5 renders
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/project_unreal_engine5/01_unreal.webp)
+
+## [ProtoGen](https://huggingface.co/darkstorm2150/Protogen_v5.3_Official_Release)
+
+### Details
+
+One Step Closer to Reality
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/protogen/01_gigachad.webp)
+
+## [Protogen Anime](https://civitai.com/models/3627/protogen-v22-anime-official-release)
+
+### Details
+
+A cocktail mix of a bit of everything
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+No showcases for this model 😓
+
+🤔Why not submit one?
+
+## [Protogen Infinity](https://civitai.com/models/4398/protogen-infinity-official-release)
+
+### Details
+
+Protogens photorealism mixed with more science fiction, comic, and synthwave to make ultimate awesomeness
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/protogen_infinity/01_gigachad.webp)
+
+## [Pulp Vector Art](https://civitai.com/models/4618/vector-art)
+
+### Details
+
+Style model for Stable Diffusion mimicking vector style. vector-art and pulp model mix
+
+**Baseline**: stable diffusion 2
+
+**Triggers**: `vector-art`, `pulp-diffusion`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/pulp_vector_art/01_pulpvector.webp)
+
+## [RPG](https://huggingface.co/Anashel/rpg)
+
+### Details
+
+portraits of charecters in the style of the game Baldur's Gate
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/rpg/01_gigachad.webp)
+
+## [Rachel Walker Watercolors](https://civitai.com/models/1122/rachel-walker-style-watercolor)
+
+### Details
+
+This checkpoint is trained on the art of Rachel Walker, a New Zealand artist who paints beautiful watercolors.
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `rachelwalker style`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/rachel_walker_watercolors/01_rachel.webp)
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/rachel_walker_watercolors/02_muted001.webp)
+
+## [Rainbowpatch](https://civitai.com/models/5528/rainbowpatch-12)
+
+### Details
+
+Rainbowpatch is a fine-tuned model specifically trained to generate high-quality stylized images, this model doesn't require complicated detailed text prompts.
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `rainbowpatch`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/rainbowpatch/01_rainbow.webp)
+
+## [Ranma Diffusion](https://huggingface.co/tashachan28/ranma_diffusion)
+
+### Details
+
+imitates the style of late '80s early 90's anime, Anything v3 base
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `80sanimestyle`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/ranma_diffusion/01_gigachad.webp)
+
+## [RealBiter](https://civitai.com/models/16592/realbiter)
+
+### Details
+
+This blend model aims to achieve versatility in generating images that are almost realistic but with a touch of fantasy and a polished aesthetic. It performs well with both illustrations and simulated photographs, but it particularly excels with the latter
+
+**Baseline**: stable diffusion 1
+
+This model can produce NSFW images! 😏
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/realbiter/001_voodoocode.webp)
+
+## [Realism Engine](https://civitai.com/models/17277)
+
+### Details
+
+This new model was fine-tuned using a vast collection of public domain images, ensuring that it can generate images across a wide range of contexts. While it may not be as strong in generating abstract or highly stylized images, it excels in generating images that are true to life, visually compelling and that accurately reflect the input textual description
+
+**Baseline**: stable diffusion 2
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/realism_engine/001_muted001.webp)
+
+## [Realistic Vision](https://civitai.com/models/4201/realistic-vision-v13)
+
+### Details
+
+Model for creating photorealistic humans
+
+**Baseline**: stable diffusion 1
+
+This model can produce NSFW images! 😏
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/realisticvision/01_realisticvision.webp)
+
+## [Redshift Diffusion](https://huggingface.co/nitrosocke/redshift-diffusion)
+
+### Details
+
+Dreambooth model trained on high resolution 3D artworks
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `redshift style`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/redshift/01_bigdowg.jpg)
+
+## [Rev Animated](https://civitai.com/models/7371/rev-animated)
+
+### Details
+
+This model is mainly intended for Portraits and Full Body Anime-like pictures. Fantasy landscapes are decent.
+
+**Baseline**: stable diffusion 1
+
+This model can produce NSFW images! 😏
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/rev_animated/001_muted.webp)
+
+## [Robo-Diffusion](https://huggingface.co/nousr/robo-diffusion)
+
+### Details
+
+Robot oriented drawing style
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `nousr robot`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/robo_diffusion/01_bigdowg.webp)
+
+## [Rodent Diffusion](https://huggingface.co/NerdyRodent/rodent-diffusion-1-5)
+
+### Details
+
+A model created by Youtuber 'Nerdy Rodent' for creating great images with almost any prompt
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+No showcases for this model 😓
+
+🤔Why not submit one?
+
+## [SD-Silicon](https://huggingface.co/Xynon/SD-Silicon)
+
+### Details
+
+SD-Silicon: A series of general-purpose models based off the experimental automerger, autoMBW.
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+No showcases for this model 😓
+
+🤔Why not submit one?
+
+## [Samdoesarts Ultmerge](https://civitai.com/models/68)
+
+### Details
+
+Portraits in the style of Sam Yang, merged with chewtoy and orange code's models
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `samdoesarts style`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/samdoesarts_ultmerge/01_bigdowg.webp)
+
+## [Sci-Fi Diffusion](https://huggingface.co/Corruptlake/Sci-Fi-Diffusion)
+
+### Details
+
+A Sci-Fi themed model trained on SD 1.5 with a 26K+ image dataset
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+No showcases for this model 😓
+
+🤔Why not submit one?
+
+## [Seek.art MEGA](https://huggingface.co/coreco/seek.art_MEGA)
+
+### Details
+
+Seek.art MEGA is a general use 'anything' model that significantly improves on 1.5 across dozens of styles. Created by Coreco at seek.art
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/seek_art_mega/01_gigachad.webp)
+
+## [Smoke Diffusion](https://huggingface.co/guumaster/smoke-diffusion)
+
+### Details
+
+This is the fine-tuned Stable Diffusion model trained on images of smoke
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `ssmoky`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/smoke_diffusion/01_voodoocode.webp)
+
+## [Sonic Diffusion](https://huggingface.co/Metal079/SonicDiffusionV2)
+
+### Details
+
+SonicDiffusionV2.ckpt was trained on AnythingV3 for 200 epochs of 203 hand captioned Sonic images from various artists
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `mobian`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/sonic_diffusion/01_gigachad.webp)
+
+## [Spider-Verse Diffusion](https://huggingface.co/nitrosocke/spider-verse-diffusion)
+
+### Details
+
+Based on the Into the Spider-Verse movie's animation style
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `spiderverse style`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/spider_verse_diffusion/01_bigdowg.webp)
+
+## [Squishmallow Diffusion](https://huggingface.co/hlky/squishmallow)
+
+### Details
+
+Squishmallows
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `Squishmallow`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/squishmallow_diffusion/01_bigdawg.webp)
+
+## [Supermarionation](https://huggingface.co/tuwonga/supermarionation)
+
+### Details
+
+This is a fine-tuned Stable Diffusion model (based on v1.5) trained on screenshots from Gerry Anderson Supermarionation stop motion animation movie, basically from Thunderbirds tv series
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `supermarionation`
+
+### Showcases
+
+![](https://huggingface.co/tuwonga/supermarionation/resolve/main/supermarionation_v2_prev1.jpg)
+
+## [Sygil-Dev Diffusion](https://huggingface.co/Sygil/Sygil-Diffusion)
+
+### Details
+
+This model is a Stable Diffusion v1.5 fine-tune trained on the Imaginary Network Expanded Dataset. It is an advanced version of Stable Diffusion and can generate nearly all kinds of images, no matter humans, reflections, cities, architecture, fantasy, digital arts, landscapes, or nature views.
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/sygildev_diffusion/01_sygil.webp)
+
+## [Synthwave](https://huggingface.co/PublicPrompts/Synthwave)
+
+### Details
+
+Stable Diffusion model to create images in Synthwave/outrun style
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `snthwve style`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/synthwave/01_bigdowg.webp)
+
+## [SynthwavePunk](https://civitai.com/models/1102/synthwavepunk)
+
+### Details
+
+A mix of synthwave and inkpunk
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+No showcases for this model 😓
+
+🤔Why not submit one?
+
+## [T-Shirt Diffusion](https://civitai.com/models/4694/lessmagifactorygreater-t-shirt-diffusion)
+
+### Details
+
+Generates t-shirt logos, base model is vintedois-diffusion with additional training on t-shirt logos size 640x640px
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `as a t-shirt logo in the style of <MAGIFACTORY> art`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/t-shirt_diffusion/01_gigachad.webp)
+
+## [T-Shirt Print Designs](https://civitai.com/models/5256/t-shirt-print-designs-test-model)
+
+### Details
+
+This is a style model for creating prints for tshirts
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `printdesign`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/tshirt_print_designs/01_tshirt.webp)
+
+## [TrexMix](https://civitai.com/models/18801/trexmix)
+
+### Details
+
+This is an anime-centric model. It is a massive merge (20+ models) of SD 1.4 and 1.5-based checkpoints. The intent behind this model is to provide good anatomy, realistic lighting and extremely beautiful backgrounds
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+No showcases for this model 😓
+
+🤔Why not submit one?
+
+## [Trinart Characters](https://huggingface.co/naclbit/trinart_derrida_characters_v2_stable_diffusion)
+
+### Details
+
+Derrida (formerly TrinArt Characters v2) is a stable diffusion v1-based model that was further improved on the previous characters v1 model. While this is still a versatility and compositional variation anime/manga model like other TrinArt models, when compared to the v1 model, Derrida was focused on more anatomical stability and slightly less on variation due to further multi-epoch training and finetuning.
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/trinart_characters/01_juice.webp)
+
+## [Tron Legacy Diffusion](https://huggingface.co/dallinmackay/Tron-Legacy-diffusion)
+
+### Details
+
+Tron Legacy movie style
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `trnlgcy`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/tron_legacy_diffusion/01_gigachad.webp)
+
+## [UMI Olympus](https://civitai.com/models/6077/umi-ai-mythology-and-babes-by-dutchalex)
+
+### Details
+
+A model that generates extremely high quality landscapes, space battles, and fantasy settings. It can also generate very high quality anime characters, though that is not its primary purpose
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+No showcases for this model 😓
+
+🤔Why not submit one?
+
+## URPM
+
+### Details
+
+Model for creating photorealistic humans
+
+**Baseline**: stable diffusion 1
+
+This model can produce NSFW images! 😏
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/urpm/01_urpm.webp)
+
+## [Uhmami](https://civitai.com/models/8563/uhmami)
+
+### Details
+
+a blend of anime-focused models with a semi-realistic aesthetic, combining 3D digital imagery with photography. It allows the use of prompts based on booru tags, similar to the novelai model, resulting in high-quality semi-realistic images
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+No showcases for this model 😓
+
+🤔Why not submit one?
+
+## [Ultraskin](https://huggingface.co/VegaKH/Ultraskin)
+
+### Details
+
+This model will add a LOT of skin detail compared to SD 2.1. Sometimes this makes images look more realistic, sometimes less realistic!
+
+**Baseline**: stable diffusion 2
+
+**Triggers**: `ultraskin`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/ultraskin/01_voodoocode.webp)
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/ultraskin/02_gigachad.webp)
+
+## [Unstable Ink Dream](https://huggingface.co/Oosayam/UnstableSamInkDream)
+
+### Details
+
+Create a variety of styles including realistic photos, realistic drawings, and animations like last three fig
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `nvinkpunk`, `kuvshinov`, `dreamlikeart`, `samdoesart`, `analog style`, `modelshoot style`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/unstableinkdream/01_inkdream.webp)
+
+## [Valorant Diffusion](https://huggingface.co/ItsJayQz/Valorant_Diffusion)
+
+### Details
+
+This model was trained on the Valorant agents splash arts, and some extra arts on the official website
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `valorant style`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/valorant_diffusion/01_gigachad.webp)
+
+## [Van Gogh Diffusion](https://huggingface.co/dallinmackay/Van-Gogh-diffusion)
+
+### Details
+
+Stable Diffusion model trained on screenshots from the film Loving Vincent, best results with k_euler sampler
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `lvngvncnt`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/van_gogh_diffusion/01_bigdowg.webp)
+
+## [Vector Art](https://civitai.com/models/4618/vector-art)
+
+### Details
+
+This is a style model for Stable Diffusion 2.1 mimicking vector style.
+
+**Baseline**: stable diffusion 2
+
+**Triggers**: `vector-art`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/vectorart/01_vectorart.webp)
+
+## [VinteProtogenMix](https://civitai.com/models/5657/vinteprotogenmix-v10)
+
+### Details
+
+A beautiful blend of Vintedois and an early Protogen model to create fantabulous images
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/vinte_protogen_mix/01_vinte.webp)
+
+## [Vintedois Diffusion](https://huggingface.co/22h/vintedois-diffusion-v0-2)
+
+### Details
+
+Vintedois (22h) Diffusion model trained by Predogl and piEsposito with open weights, configs and prompts (as it should be).  This model was trained on a large amount of high quality images with simple prompts to generate beautiful images without a lot of prompt engineering.
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `estilovintedois`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/vintedois_diffusion/01_juice.webp)
+
+## [Vivid Watercolors](https://huggingface.co/Evel/VividWatercolors)
+
+### Details
+
+The model is trained with beautiful, artist-agnostic watercolor images using the midjourney method
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `wtrcolor style`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/vividwatercolors/01_vivid.webp)
+
+## [Voxel Art Diffusion](https://huggingface.co/Fictiverse/Stable_Diffusion_VoxelArt_Model)
+
+### Details
+
+Stable Diffusion fine-tuned on voxel art style
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `VoxelArt`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/voxel_art_diffusion/01_dethinhfil.webp)
+
+## [Wavyfusion](https://huggingface.co/wavymulder/wavyfusion)
+
+### Details
+
+dreambooth model trained on a very diverse dataset ranging from photographs to paintings
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `wa-vy style`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/wavyfusion/01_gigachad.webp)
+
+## [Woop-Woop Photo](https://civitai.com/models/4041/woopwoop-photo)
+
+### Details
+
+A model trained to make detailed, anatomically-accurate (hands, faces, genitals, etc) illustrations of humans and non-humans alike
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/woopwoop/001_muted001.webp)
+
+## [Xynthii-Diffusion](https://huggingface.co/hlky/xynthii-diffusion)
+
+### Details
+
+Xynthii-Diffusion (cyclops monster girls)
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `xynthii`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/xynthii_diffusion/01_bigdowg.webp)
+
+## Yiffy
+
+### Details
+
+Furry styled generations.
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/yiffy/01_pika.webp)
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/yiffy/02_bigdowg.webp)
+
+## Zack3D
+
+### Details
+
+Kink/NSFW oriented furry styled generations.
+
+**Baseline**: stable diffusion 1
+
+This model can produce NSFW images! 😏
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/zack3d/01_gigachad.webp)
+
+## [Zeipher Female Model](https://ai.zeipher.com/)
+
+### Details
+
+For creating images of nude solo women. Also known as f222
+
+**Baseline**: stable diffusion 1
+
+This model can produce NSFW images! 😏
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/zeipher_female_model/01_bigdowg.webp)
+
+## [Zelda BOTW](https://huggingface.co/s3nh/zelda-botw-stable-diffusion)
+
+### Details
+
+based off work of great artworks from Legend of Zelda: Breath of The Wild
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `botw style`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/zelda_botw/01_gigachad.webp)
+
+## [colorbook](https://huggingface.co/jvkape/ColoringBookSD)
+
+### Details
+
+Minimalist coloring book style images
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `in VARPJ1 Coloring Book Art Style`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/colorbook/01_gigachad.webp)
+
+## [iCoMix](https://civitai.com/models/16164/icomix)
+
+### Details
+
+Comic style mix
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+No showcases for this model 😓
+
+🤔Why not submit one?
+
+## [kurzgesagt](https://huggingface.co/questcoast/SD-Kurzgesagt-style-finetune)
+
+### Details
+
+A DreamBooth finetune of Stable Diffusion v1.5 model trained on a bunch of stills from Kurzgesagt videos
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `kurzgesagt style`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/kurzgesagt/01_gigachad.webp)
+
+## [mo-di-diffusion](https://huggingface.co/nitrosocke/mo-di-diffusion)
+
+### Details
+
+Popular animation studio modern style generations.
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `modern disney style`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/mo_di_diffusion/01_bigdowg.webp)
+
+## [pix2pix](https://github.com/timothybrooks/instruct-pix2pix)
+
+### Details
+
+Model specifically trained for pix2pix use
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/pix2pix/01_pix2pix.webp)
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/pix2pix/02_pix2pix.webp)
+
+## stable_diffusion
+
+### Details
+
+Generalist AI image generating model. The baseline for all finetuned models.
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/stable_diffusion/01_racebannin.webp)
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/stable_diffusion/02_bigdowg.webp)
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/stable_diffusion/03_executivebees24601.webp)
+
+## stable_diffusion_2.1
+
+### Details
+
+Generalist AI image generating model. The baseline for all finetuned models.
+
+**Baseline**: stable diffusion 2
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/stable_diffusion_2.1/01_juice.webp)
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/stable_diffusion_2.1/02_gigachad.webp)
+
+## trinart
+
+### Details
+
+Manga styled generations.
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/trinart/01_monarch.webp)
+
+## [vectorartz](https://huggingface.co/coder119/Vectorartz_Diffusion)
+
+### Details
+
+Generate beautiful vector illustration
+
+**Baseline**: stable diffusion 1
+
+**Triggers**: `vectorartz`
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/vectorartz/01.webp)
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/vectorartz/02_bigdowg.webp)
+
+## waifu_diffusion
+
+### Details
+
+Anime styled generations.
+
+**Baseline**: stable diffusion 1
+
+### Showcases
+
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/waifu_diffusion/01_jakeukalane.webp)
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/waifu_diffusion/02_gigachad.webp)
+![](https://raw.githubusercontent.com/db0/AI-Horde-image-model-reference/main/showcase/waifu_diffusion/03_racebannin.webp)
