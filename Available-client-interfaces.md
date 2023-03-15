@@ -40,19 +40,18 @@
 | Inpainting               |       ❌        |     ✔️     |    ✔️    |    ✔️    |          ❌           |
 | Model Selection          |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️           |
 | Sampler Selection        |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ❌           |
-| NSFW                     |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️*          |
+| NSFW                     |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️🔹         |
 | Size Customization       |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ❌           |
 | Post-Processor Selection |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️           |
 | Storing Images           |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️           |
-| Ratings                  |       ✔️**      |     ✔️     |    ✔️    |    ✔️    |          ❌           |
+| Ratings                  |       ✔️🔸      |     ✔️     |    ✔️    |    ✔️    |          ❌           |
 | Image Interrogation      |       ❌        |     ✔️     |    ✔️    |    ❌    |          ❌           |
 | Sharing links            |       ❌        |     ✔️     |    ✔️    |    ✔️    |          ❌           |
 | Storing to disk          |       ✔️        |     ❓      |    ❓    |    ❓     |           ❓           |
 
 
-\* - can't be disabled
-
-\*\* - only post-generation ratings
+* 🔹 - can't be disabled
+* 🔸 - only post-generation ratings
 
 ## Text Generation
 
