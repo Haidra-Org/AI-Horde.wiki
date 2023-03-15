@@ -12,6 +12,8 @@ this is probably the most used model of Stable Diffusion, most fine-tuned models
 
 some commonly used finetuned models and merges will be discussed in the [Models](https://github.com/db0/AI-Horde/wiki/Models) page.
 
+#### Parameters
+
 `TODO: expand this section`
 
 Some of the main parameters of Stable Diffusion are explained below:  
