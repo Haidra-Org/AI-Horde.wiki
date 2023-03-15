@@ -57,7 +57,7 @@ don't have a GPU powerful enough to run a worker ? don't worry, you can still co
 
 This is a list of ways you can earn kudos:
 * Rating images
-* Sharing in the Discord server
+* Sharing art in the Discord server
 * Running a Worker
 * Improving this wiki or
 * Just asking for kudos in the Discord server
