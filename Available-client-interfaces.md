@@ -29,7 +29,7 @@
 | Feature                  | Lucid Creations | Stable UI  | Art Bot  | AAAI UI  | Stable Horde Flutter  | A1111 Client |
 |--------------------------|:---------------:|:----------:|:--------:|:--------:|:---------------------:|:---------------:|
 | Local Executable         |       ✔️        |     ❌     |    ❌    |    ❌    |           ❌          |        ✔️    |
-| Available in browser     |       ✔️        |     ✔️     |    ✔️    |    ✔️    |           ❌          |        ❌    |
+| Available in browser     |       ✔️        |     ✔️     |    ✔️    |    ✔️    |           ❌          |        ❌🔻  |
 | Works on mobile          |       ❌        |     ✔️     |    ✔️    |    ✔️    |           ✔️          |        ❌️    |
                                                                                                          
 * Main features                                                                                          
@@ -56,11 +56,13 @@
 | Multiple ControlNet      |       ⭕️         |     ⭕️      |    ⭕️    |    ⭕️     |          ⭕️            |          ⭕️            |
 | Image History            |       ❌        |     ✔️     |    ✔️    |    ✔️    |          ✔️           |          ❓            |
    
-⭕️ Unsupported by the AI Horde
+⭕️Unsupported by the AI Horde
 
-🔹 Can't be disabled
+🔻Technically runs in browser, but practically you run it on your own PC, thus requiring installation
 
-🔸 Only post-generation ratings
+🔹Can't be disabled
+
+🔸Only post-generation ratings
 
 ## Text Generation
 
