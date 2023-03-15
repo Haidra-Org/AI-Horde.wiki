@@ -26,27 +26,28 @@
 
 * Device Accessibility
 
-| Feature               | Lucid Creations | Stable UI | Art Bot | AAAI UI | Stable Horde Flutter |
-|-----------------------|:---------------:|:---------:|:-------:|:--------:|:---------------------:|
-| Available in browser  |       ✅        |     ✅     |    ✅    |    ✅     |                     |
-| Works on mobile       |                 |     ✅     |    ✅    |    ✅     |           ✅        |
+| Feature                  | Lucid Creations | Stable UI  | Art Bot  | AAAI UI  | Stable Horde Flutter  |
+|--------------------------|:---------------:|:----------:|:--------:|:--------:|:---------------------:|
+| Available in browser     |       ✔️        |     ✔️     |    ✔️    |    ✔️    |           ✖️          |
+| Works on mobile          |       ✖️        |     ✔️     |    ✔️    |    ✔️    |           ✔️          |
 
 * Main features
 
-| Feature                 | Lucid Creations | Stable UI | Art Bot | AAAI UI | Stable Horde Flutter |
-|------------------------|:--------------:|:---------:|:-------:|:-------:|:--------------------:|
-| Img2Img                |       ✅       |     ✅     |    ✅    |    ✅    |          ✅           |
-| ControlNet             |       ✅       |     ✅     |    ✅    |    ✅    |          ✅           |
-| Inpainting             |                |     ✅     |    ✅    |    ✅    |                      |
-| Model Selection        |       ✅       |     ✅     |    ✅    |    ✅    |          ✅           |
-| Sampler Selection      |       ✅       |     ✅     |    ✅    |    ✅    |                      |
-| NSFW                   |       ✅       |     ✅     |    ✅    |    ✅    |          ✅*          |
-| Size Customization     |       ✅       |     ✅     |    ✅    |    ✅    |                      |
-| Post-Processor Selection |       ✅       |     ✅     |    ✅    |    ✅    |          ✅           |
-| Storing Images         |       ✅       |     ✅     |    ✅    |    ✅    |          ✅           |
-| Ratings                |      ✅**       |     ✅     |    ✅    |    ✅    |                      |
-| Image Interrogation    |                |     ✅     |    ✅    |          |                      |
-| Sharing links          |                |     ✅     |    ✅    |    ✅    |                      |
+| Feature                  | Lucid Creations | Stable UI  | Art Bot  | AAAI UI  | Stable Horde Flutter  |
+|--------------------------|:---------------:|:----------:|:--------:|:--------:|:---------------------:|
+| Img2Img                  |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️           |
+| ControlNet               |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️           |
+| Inpainting               |       ✖️        |     ✔️     |    ✔️    |    ✔️    |          ✖️           |
+| Model Selection          |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️           |
+| Sampler Selection        |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✖️           |
+| NSFW                     |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️*          |
+| Size Customization       |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✖️           |
+| Post-Processor Selection |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️           |
+| Storing Images           |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️           |
+| Ratings                  |       ✔️**      |     ✔️     |    ✔️    |    ✔️    |          ✖️           |
+| Image Interrogation      |       ✖️        |     ✔️     |    ✔️    |    ✖️    |          ✖️           |
+| Sharing links            |       ✖️        |     ✔️     |    ✔️    |    ✔️    |          ✖️           |
+| Storing to disk          |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✖️           |
 
 \* - can't be disabled
 
