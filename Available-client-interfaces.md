@@ -41,6 +41,7 @@
 | Inpainting               |       ❌        |     ✔️     |    ✔️    |    ✔️    |          ❌           |          ✔️           |
 | Model Selection          |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️           |          ✔️           |
 | Sampler Selection        |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ❌           |          ✔️           |
+| Seed Specification       |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ❓            |          ✔️           |
 | NSFW                     |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️🔹         |          ❓            | 
 | Size Customization       |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ❌           |          ✔️           |
 | Post-Processor Selection |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️           |          ✔️           |
