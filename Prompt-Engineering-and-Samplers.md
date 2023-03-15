@@ -2,6 +2,17 @@
 
 # Prompt
 
+Using negative prompts can improve the image a lot, below is an example negative prompt:
+```lowres, text, error, cropped, worst quality, low quality, jpeg artifacts, ugly, duplicate, morbid, mutilated, out of frame, extra fingers, mutated hands, poorly drawn hands, poorly drawn face, mutation, deformed, blurry, dehydrated, bad anatomy, bad proportions, extra limbs, cloned face, disfigured, gross proportions, malformed limbs, missing arms, missing legs, extra arms, extra legs, fused fingers, too many fingers, long neck```
+
+for duplicate things in the image:
+```(double), (duplicate)```
+
+for watermarks you just use `(watermark)`
+
+for anime, in addition to the above prompt you can also use:
+```illustration, 3d, lowres, low quality, cartoon, sketch, painting, analogphoto, analog```
+
 # Samplers
 
 `TODO: explain what a sampler is`
