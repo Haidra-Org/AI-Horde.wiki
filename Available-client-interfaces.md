@@ -48,6 +48,7 @@
 | Image Interrogation      |       ❌        |     ✔️     |    ✔️    |    ❌    |          ❌           |
 | Sharing links            |       ❌        |     ✔️     |    ✔️    |    ✔️    |          ❌           |
 | Storing to disk          |       ✔️        |     ❓      |    ❓    |    ❓     |           ❓           |
+| Storing metadata to disk |       ✔️        |     ❓      |    ❓    |    ❓     |           ❓           |
 
 
 🔹 - can't be disabled
