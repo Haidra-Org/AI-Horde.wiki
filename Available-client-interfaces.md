@@ -24,7 +24,7 @@
 
 ### Feature Comparison
 
-#### Device Accessibility
+#### Device Accessibility and Setup
 
 | Feature                  | Lucid Creations | Stable UI  | Art Bot  | AAAI UI  | Stable Horde Flutter  | A1111 Client |
 |--------------------------|:---------------:|:----------:|:--------:|:--------:|:---------------------:|:---------------:|
