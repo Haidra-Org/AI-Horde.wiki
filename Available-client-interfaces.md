@@ -39,19 +39,19 @@ There are multiple client interfaces available that you can use to access AI Hor
   <tbody>
     <tr>
       <td>Available in browser</td>
-      <td align="center">+</td>
-      <td align="center">+</td>
-      <td align="center">+</td>
-      <td align="center">+</td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
       <td align="center"></td>
     </tr>
     <tr>
       <td>Works on mobile</td>
       <td align="center"></td>
-      <td align="center">+</td>
-      <td align="center">+</td>
-      <td align="center">+</td>
-      <td align="center">+</td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
     </tr>
   </tbody>
 </table>
@@ -72,23 +72,23 @@ There are multiple client interfaces available that you can use to access AI Hor
   <tbody>
     <tr>
       <td>Img2Img</td>
-      <td align="center">?</td>
-      <td align="center">+</td>
-      <td align="center">+</td>
-      <td align="center">+</td>
-      <td align="center">+</td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
     </tr>
     <tr>
       <td>ControlNet</td>
-      <td align="center">?</td>
-      <td align="center">+</td>
-      <td align="center">+</td>
-      <td align="center">+</td>
-      <td align="center">+</td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
     </tr>
     <tr>
       <td>Inpainting</td>
-      <td align="center">?</td>
+      <td align="center"></td>
       <td align="center">+</td>
       <td align="center">+</td>
       <td align="center">+</td>
@@ -96,74 +96,74 @@ There are multiple client interfaces available that you can use to access AI Hor
     </tr>
     <tr>
       <td>Model Selection</td>
-      <td align="center">?</td>
-      <td align="center">+</td>
-      <td align="center">+</td>
-      <td align="center">+</td>
-      <td align="center">+</td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
     </tr>
     <tr>
       <td>Sampler Selection</td>
-      <td align="center">?</td>
-      <td align="center">+</td>
-      <td align="center">+</td>
-      <td align="center">+</td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
       <td align="center"></td>
     </tr>
     <tr>
       <td>NSFW</td>
       <td align="center">?</td>
       <td align="center">?</td>
-      <td align="center">+</td>
-      <td align="center">+</td>
-      <td align="center">+*</td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
+      <td align="center">✅*</td>
     </tr>
     <tr>
       <td>Size Customization</td>
-      <td align="center">?</td>
-      <td align="center">+</td>
-      <td align="center">+</td>
-      <td align="center">+</td>
+      <td align="center">✅</td>
+      <td align="center">✅+</td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
       <td align="center"></td>
     </tr>
     <tr>
       <td>Post-Processor Selection</td>
-      <td align="center">?</td>
-      <td align="center">+</td>
-      <td align="center">+</td>
-      <td align="center">+</td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
       <td align="center">?</td>
     </tr>
     <tr>
       <td>Storing Images</td>
-      <td align="center">?</td>
-      <td align="center">+</td>
-      <td align="center">+</td>
-      <td align="center">+</td>
-      <td align="center">+</td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
     </tr>
     <tr>
       <td>Ratings</td>
-      <td align="center">?</td>
-      <td align="center">+</td>
-      <td align="center">+</td>
-      <td align="center">+</td>
+      <td align="center">*</td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
       <td align="center"></td>
     </tr>
     <tr>
       <td>Image Interrogation</td>
-      <td align="center">?</td>
-      <td align="center">+</td>
-      <td align="center">+</td>
+      <td align="center"></td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
       <td align="center"></td>
       <td align="center"></td>
     </tr>
     <tr>
     <td>Sharing links</td>
-    <td align="center">?</td>
-    <td align="center">+</td>
-    <td align="center">+</td>
-    <td align="center">+</td>
+    <td align="center"></td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
     <td align="center"></td>
     </tr>
   </tbody>
