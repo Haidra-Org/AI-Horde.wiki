@@ -24,15 +24,17 @@
 
 ### Feature Comparison
 
-* Device Accessibility
+#### Device Accessibility
 
 | Feature                  | Lucid Creations | Stable UI  | Art Bot  | AAAI UI  | Stable Horde Flutter  | A1111 Client |
 |--------------------------|:---------------:|:----------:|:--------:|:--------:|:---------------------:|:---------------:|
 | Local Executable         |       ✔️        |     ❌     |    ❌    |    ❌    |           ❌          |        ✔️    |
 | Available in browser     |       ✔️        |     ✔️     |    ✔️    |    ✔️    |           ❌          |        ❌🔻  |
 | Works on mobile          |       ❌        |     ✔️     |    ✔️    |    ✔️    |           ✔️          |        ❌️    |
-                                                                                                         
-* Main features                                                                                          
+
+🔻Technically runs in browser, but practically you run it on your own PC, thus requiring installation
+
+#### Main features                                                                                          
                                                                                                          
 | Feature                  | Lucid Creations | Stable UI  | Art Bot  | AAAI UI  | Stable Horde Flutter  | A1111 Client  |
 |--------------------------|:---------------:|:----------:|:--------:|:--------:|:---------------------:|:---------------------:|
@@ -58,7 +60,7 @@
    
 ⭕️Unsupported by the AI Horde
 
-🔻Technically runs in browser, but practically you run it on your own PC, thus requiring installation
+
 
 🔹Can't be disabled
 
