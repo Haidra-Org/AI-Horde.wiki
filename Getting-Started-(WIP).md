@@ -40,7 +40,7 @@ We also have one available for those more NSFW oriented!
 
 https://discord.gg/ugEqPP5wMT (this is not the official server of Stable Horde.)
 
-Don't forget to register for an account API at https://stablehorde.net/register, then use the /login on both servers above to be able to receive and gift kudos! 
+Don't forget to register for an account API at https://aihorde.net/register, then use the /login on both servers above to be able to receive and gift kudos! 
 
 ### Registration
 
