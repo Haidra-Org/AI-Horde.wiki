@@ -89,9 +89,9 @@ There are multiple client interfaces available that you can use to access AI Hor
     <tr>
       <td>Inpainting</td>
       <td align="center"></td>
-      <td align="center">+</td>
-      <td align="center">+</td>
-      <td align="center">+</td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
+      <td align="center">✅</td>
       <td align="center"></td>
     </tr>
     <tr>
@@ -121,7 +121,7 @@ There are multiple client interfaces available that you can use to access AI Hor
     <tr>
       <td>Size Customization</td>
       <td align="center">✅</td>
-      <td align="center">✅+</td>
+      <td align="center">✅</td>
       <td align="center">✅</td>
       <td align="center">✅</td>
       <td align="center"></td>
@@ -144,7 +144,7 @@ There are multiple client interfaces available that you can use to access AI Hor
     </tr>
     <tr>
       <td>Ratings</td>
-      <td align="center">*</td>
+      <td align="center">✅&</td>
       <td align="center">✅</td>
       <td align="center">✅</td>
       <td align="center">✅</td>
@@ -170,6 +170,7 @@ There are multiple client interfaces available that you can use to access AI Hor
 </table>
 
 <span>* - can't be disabled</span>
+<span>& - Only post-generation ratings</span>
 
 ## Text Generation
 
