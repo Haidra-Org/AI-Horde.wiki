@@ -51,11 +51,13 @@
 | Filetype                 |      webp       |     ❓      |    ❓    |    ❓     |           ❓           |
 | Multi-Post-Processors    |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ❓            |
 | Sorting Images           |       ❌        |     ❓      |    ❓     |    ❓    |          ❓            |
+| Multiple ControlNet      |       ⭕️        |     ⭕️     |    ⭕️    |    ⭕️    |          ⭕️           |
    
+⭕️ Unsupported by the AI Horde
 
-🔹 - can't be disabled
+🔹 Can't be disabled
 
-🔸 - only post-generation ratings
+🔸 Only post-generation ratings
 
 ## Text Generation
 
