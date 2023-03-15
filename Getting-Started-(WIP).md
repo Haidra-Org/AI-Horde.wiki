@@ -34,11 +34,11 @@ To get started, just pick a client from [client interfaces page](https://github.
 
 Did you know we also have a discord that you can join and share your art, ask questions, get involved with the community, and earn kudos in? 
 
-https://discord.gg/3DxrhksKzn
+[Official Discord Server](https://discord.gg/3DxrhksKzn)
 
-We also have one available for those more NSFW oriented! 
+There's also some unofficial servers
 
-https://discord.gg/ugEqPP5wMT (this is not the official server of Stable Horde.)
+   * https://discord.gg/ugEqPP5wMT (more NSFW oriented)
 
 Don't forget to register for an account API at https://aihorde.net/register, then use the /login on both servers above to be able to receive and gift kudos! 
 
