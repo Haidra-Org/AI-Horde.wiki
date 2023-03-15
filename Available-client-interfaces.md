@@ -112,7 +112,7 @@ There are multiple client interfaces available that you can use to access AI Hor
     </tr>
     <tr>
       <td>NSFW</td>
-      <td align="center">?</td>
+      <td align="center">✅</td>
       <td align="center">?</td>
       <td align="center">✅</td>
       <td align="center">✅</td>
