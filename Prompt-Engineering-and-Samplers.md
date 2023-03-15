@@ -27,5 +27,5 @@ there are quite a few different samplers in Stable Horde some of them are explai
 
 **k_dpm_2**: works fairly well at low step count.
 
-ancestral (samplers with _a the end) samplers add a bit of noise in each step because of this, the image generated will be different every time.
+ancestral (samplers with _a the end) samplers add a bit of noise in each step because of this, the image generated will be different every time, even with the same seed.
 
