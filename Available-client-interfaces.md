@@ -33,116 +33,21 @@ There are multiple client interfaces available that you can use to access AI Hor
 
 * Main features
 
-<table>
-  <thead>
-    <tr>
-      <th>Feature</th>
-      <th>Lucid Creations</th>
-      <th>Stable UI</th>
-      <th>Art Bot</th>
-      <th>AAAI UI</th>
-      <th>Stable Horde Flutter</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Img2Img</td>
-      <td align="center">✅</td>
-      <td align="center">✅</td>
-      <td align="center">✅</td>
-      <td align="center">✅</td>
-      <td align="center">✅</td>
-    </tr>
-    <tr>
-      <td>ControlNet</td>
-      <td align="center">✅</td>
-      <td align="center">✅</td>
-      <td align="center">✅</td>
-      <td align="center">✅</td>
-      <td align="center">✅</td>
-    </tr>
-    <tr>
-      <td>Inpainting</td>
-      <td align="center"></td>
-      <td align="center">✅</td>
-      <td align="center">✅</td>
-      <td align="center">✅</td>
-      <td align="center"></td>
-    </tr>
-    <tr>
-      <td>Model Selection</td>
-      <td align="center">✅</td>
-      <td align="center">✅</td>
-      <td align="center">✅</td>
-      <td align="center">✅</td>
-      <td align="center">✅</td>
-    </tr>
-    <tr>
-      <td>Sampler Selection</td>
-      <td align="center">✅</td>
-      <td align="center">✅</td>
-      <td align="center">✅</td>
-      <td align="center">✅</td>
-      <td align="center"></td>
-    </tr>
-    <tr>
-      <td>NSFW</td>
-      <td align="center">✅</td>
-      <td align="center">?</td>
-      <td align="center">✅</td>
-      <td align="center">✅</td>
-      <td align="center">✅*</td>
-    </tr>
-    <tr>
-      <td>Size Customization</td>
-      <td align="center">✅</td>
-      <td align="center">✅</td>
-      <td align="center">✅</td>
-      <td align="center">✅</td>
-      <td align="center"></td>
-    </tr>
-    <tr>
-      <td>Post-Processor Selection</td>
-      <td align="center">✅</td>
-      <td align="center">✅</td>
-      <td align="center">✅</td>
-      <td align="center">✅</td>
-      <td align="center">?</td>
-    </tr>
-    <tr>
-      <td>Storing Images</td>
-      <td align="center">✅</td>
-      <td align="center">✅</td>
-      <td align="center">✅</td>
-      <td align="center">✅</td>
-      <td align="center">✅</td>
-    </tr>
-    <tr>
-      <td>Ratings</td>
-      <td align="center">✅&</td>
-      <td align="center">✅</td>
-      <td align="center">✅</td>
-      <td align="center">✅</td>
-      <td align="center"></td>
-    </tr>
-    <tr>
-      <td>Image Interrogation</td>
-      <td align="center"></td>
-      <td align="center">✅</td>
-      <td align="center">✅</td>
-      <td align="center"></td>
-      <td align="center"></td>
-    </tr>
-    <tr>
-    <td>Sharing links</td>
-    <td align="center"></td>
-    <td align="center">✅</td>
-    <td align="center">✅</td>
-    <td align="center">✅</td>
-    <td align="center"></td>
-    </tr>
-  </tbody>
-</table>
+| Feature                 | Lucid Creations | Stable UI | Art Bot | AAAI UI | Stable Horde Flutter |
+|------------------------|:--------------:|:---------:|:-------:|:-------:|:--------------------:|
+| Img2Img                |       ✅       |     ✅     |    ✅    |    ✅    |          ✅           |
+| ControlNet             |       ✅       |     ✅     |    ✅    |    ✅    |          ✅           |
+| Inpainting             |                |     ✅     |    ✅    |    ✅    |                      |
+| Model Selection        |       ✅       |     ✅     |    ✅    |    ✅    |          ✅           |
+| Sampler Selection      |       ✅       |     ✅     |    ✅    |    ✅    |                      |
+| NSFW                   |       ✅       |     ?     |    ✅    |    ✅    |          ✅*          |
+| Size Customization     |       ✅       |     ✅     |    ✅    |    ✅    |                      |
+| Post-Processor Selection |       ✅       |     ✅     |    ✅    |    ✅    |          ?           |
+| Storing Images         |       ✅       |     ✅     |    ✅    |    ✅    |          ✅           |
+| Ratings                |      ✅&       |     ✅     |    ✅    |    ✅    |                      |
+| Image Interrogation    |                |     ✅     |    ✅    |          |                      |
+| Sharing links          |                |     ✅     |    ✅    |    ✅    |                      |
+
 
 <span>* - can't be disabled</span>
 <span>& - Only post-generation ratings</span>
