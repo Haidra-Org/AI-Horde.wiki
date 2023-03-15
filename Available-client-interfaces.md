@@ -50,8 +50,9 @@
 | Storing to disk          |       ✔️        |     ❓      |    ❓    |    ❓     |           ❓           |
 
 
-* 🔹 - can't be disabled
-* 🔸 - only post-generation ratings
+🔹 - can't be disabled
+
+🔸 - only post-generation ratings
 
 ## Text Generation
 
