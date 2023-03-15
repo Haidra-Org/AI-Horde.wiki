@@ -43,13 +43,15 @@
 | NSFW                     |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️🔹         |
 | Size Customization       |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ❌           |
 | Post-Processor Selection |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️           |
-| Storing Images           |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️           |
+| Storing Images to disk   |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️           |
 | Ratings                  |       ✔️🔸      |     ✔️     |    ✔️    |    ✔️    |          ❌           |
 | Image Interrogation      |       ❌        |     ✔️     |    ✔️    |    ❌    |          ❌           |
 | Sharing links            |       ❌        |     ✔️     |    ✔️    |    ✔️    |          ❌           |
-| Storing to disk          |       ✔️        |     ❓      |    ❓    |    ❓     |           ❓           |
 | Storing metadata to disk |       ✔️        |     ❓      |    ❓    |    ❓     |           ❓           |
-
+| Filetype                 |      webp       |     ❓      |    ❓    |    ❓     |           ❓           |
+| Multi-Post-Processors    |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ❓            |
+| Sorting Images           |       ❌        |     ❓      |    ❓     |    ❓    |          ❓            |
+   
 
 🔹 - can't be disabled
 
