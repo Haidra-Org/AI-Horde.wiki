@@ -26,6 +26,16 @@ AI Horde is a platform on which people can share their GPU and earn kudos in ret
 
 To get started, just pick a client from [client interfaces page](https://github.com/db0/AI-Horde/wiki/Available-client-interfaces), visit/download it, and you can just start generating images.
 
+Did you know we also have a discord that you can join and share your art, ask questions, get involved with the community, and earn kudos in? 
+
+https://discord.gg/3DxrhksKzn
+
+We also have one available for those more NSFW oriented! 
+
+https://discord.gg/ugEqPP5wMT (this is not the official server of Stable Horde.)
+
+Don't forget to register for an account API at https://stablehorde.net/register, then use the /login on both servers above to be able to receive and gift kudos! 
+
 ### Registration
 
 To get more priority, you need to [register](https://aihorde.net/register) (it does *not* require an email) and get an API key (don't forget to log in with the key in the client you're using), this will also enable you to make images of higher resolution.
