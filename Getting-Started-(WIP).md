@@ -4,6 +4,8 @@ Stable Diffusion is a text-to-image AI created by stability AI, like Dall-E and 
 
 It works by starting with an image filled with random noise and then denoises that to create an image.  
 
+if you want to go ahead and start generating images right away, feel free to jump to [AI Horde](https://github.com/db0/AI-Horde/wiki/Getting-Started-(WIP)#ai-horde) section below.
+
 ### Stable Diffusion 1.5  
 
 this is probably the most used model of Stable Diffusion, most fine-tuned models use this as the base model.  
