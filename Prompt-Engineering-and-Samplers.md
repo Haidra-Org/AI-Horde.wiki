@@ -21,6 +21,8 @@ there are quite a few different samplers in Stable Horde some of them are explai
 
 **k_euler**: this is all around best sampler, you can set the sampler to this forever and be fine, around 20 steps is enough to get good images.
 
+**k_euler_a**: this also one of the best samplers.
+
 **k_lms**: requires a very high number of steps to generate.
 
 **k_dpm_adaptive**: this one chooses the number of steps automatically depending on the noise, SH calculates kudos for this as 50 steps.
@@ -41,7 +43,7 @@ these samplers double their steps, and require twice as much kudos:
 
 **k_dpmpp_2s_a**: this one also requires higher step count.
 
-ancestral (samplers with _a the end) samplers add a bit of noise in each step because of this, the image generated will be different every time, even with the same seed.
+ancestral (samplers with _a the end) samplers add a bit of noise in each step because of this, the image generated will be slightly different every time, even with the same seed.
 
 Links:  
 * [Stable Diffusion with 🧨 Diffusers ](https://huggingface.co/blog/stable_diffusion)  
