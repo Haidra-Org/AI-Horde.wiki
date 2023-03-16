@@ -25,11 +25,22 @@ there are quite a few different samplers in Stable Horde some of them are explai
 
 **k_dpm_adaptive**: this one chooses the number of steps automatically depending on the noise, SH calculates kudos for this as 50 steps.
 
-these samplers double their steps, and require twice as much kudos:
+these samplers double their steps, and require twice as much kudos:  
 
-**k_heun**: may have more details but takes longer to generate.
+**k_heun**: may have more details but takes longer to generate.  
 
-**k_dpm_2**: works fairly well at low step count.
+**k_dpm_2**: can create sharper images, good for anime.  
 
 ancestral (samplers with _a the end) samplers add a bit of noise in each step because of this, the image generated will be different every time, even with the same seed.
+
+Links:
+[Stable Diffusion with 🧨 Diffusers ](https://huggingface.co/blog/stable_diffusion)  
+[Which Stable Diffusion Sampler is Best? - Comparison With Step Counts](https://www.youtube.com/watch?v=N5ZAMa3BUxc)  
+[Sampling Methods List](https://stablediffusion.cdcruz.com/methods.html)  
+[Useful explanation on samplers](https://stable-diffusion-ui.github.io/docs/samplers/)
+Note - take the above links with a pinch of salt, they may have imcorrect info.
+
+
+
+
 
