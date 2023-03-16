@@ -32,7 +32,8 @@
 | Available in browser     |       ✔️📼     |     ✔️     |    ✔️    |    ✔️    |           ❌          |        ❌🔻  |
 | Works on mobile          |       ❌        |     ✔️     |    ✔️    |    ✔️    |           ✔️          |        ❌️    |
 | Free                     |       ✔️        |     ✔️     |    ✔️    |    ✔️    |           ✔️          |        ✔️    |
-| Non-Intrusive Ads        |       ❌        |     ❌     |    ✔️    |    ❌    |           ❌          |        ❌    |
+| Ads (Non-Intrusive)      |       ❌        |     ❌     |    ✔️    |    ❌    |           ❌          |        ❌    |
+| Ads (Intrusive)          |       ❌        |     ❌     |    ❌    |    ❌    |           ❌          |        ❌    |
 | Open Sourced             |       ✔️        |     ✔️     |    ✔️    |    ✔️    |           ✔️          |        ✔️    |
 
 📼Demo version: Cannot save to disk when run in browser
