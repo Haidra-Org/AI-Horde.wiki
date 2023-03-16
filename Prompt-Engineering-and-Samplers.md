@@ -39,7 +39,7 @@ these samplers double their steps, and require twice as much kudos:
 
 **k_dpm_2_a**: either I don't know how to use it or something is wrong with this sampler, because I couldn't get a decent image even at 50 steps. 
 
-**k_dpmpp_2s_a**: this one also makes terrible images, not sure why
+**k_dpmpp_2s_a**: this one also requires higher step count.
 
 ancestral (samplers with _a the end) samplers add a bit of noise in each step because of this, the image generated will be different every time, even with the same seed.
 
