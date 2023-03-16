@@ -23,6 +23,8 @@ there are quite a few different samplers in Stable Horde some of them are explai
 
 **k_lms**: requires a very high number of steps to generate.
 
+**k_dpm_adaptive**: this one chooses the number of steps automatically depending on the noise, SH calculates kudos for this as 50 steps.
+
 these samplers double their steps, and require twice as much kudos:
 
 **k_heun**: may have more details but takes longer to generate.
