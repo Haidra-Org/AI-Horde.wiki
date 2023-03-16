@@ -27,7 +27,7 @@ there are quite a few different samplers in Stable Horde some of them are explai
 
 **k_dpm_fast**: Supposed to be faster but in practice there is no point since it requires higher step count, which will take more time so the actual time required will be pretty much the same as other samplers, also doesn't seem to be great for anime.  
 
-**k_dpm_sde**: seems to only work well at above 30 steps, sharp and good for anime.
+**k_dpmpp_sde**: seems to only work well at above 30 steps, sharp and good for anime.
 
 **k_dpmpp_2m**: this one is apparently supposed to work well at low steps but that doesn't seem to be the case in SH for some reason, it require atleast 20 steps.
 
