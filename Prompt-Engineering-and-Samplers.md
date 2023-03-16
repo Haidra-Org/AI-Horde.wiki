@@ -25,6 +25,8 @@ there are quite a few different samplers in Stable Horde some of them are explai
 
 **k_dpm_adaptive**: this one chooses the number of steps automatically depending on the noise, SH calculates kudos for this as 50 steps.
 
+**k_dpm_fast**: Supposed to be faster but in practice there is no point since it requires higher step count, which will take more time so the actual time required will be pretty much the same as other samplers, also doesn't seem to be great for anime.
+
 these samplers double their steps, and require twice as much kudos:  
 
 **k_heun**: may have more details but takes longer to generate.  
