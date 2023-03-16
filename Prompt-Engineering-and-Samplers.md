@@ -42,7 +42,7 @@ Links:
 * [Which Stable Diffusion Sampler is Best? - Comparison With Step Counts](https://www.youtube.com/watch?v=N5ZAMa3BUxc)  
 * [Sampling Methods List](https://stablediffusion.cdcruz.com/methods.html)  
 * [Useful explanation on samplers](https://stable-diffusion-ui.github.io/docs/samplers/)  
-Note - take the above links with a pinch of salt, they may have imcorrect info.
+Note - take the above links with a pinch of salt, they may have incorrect info.
 
 
 
