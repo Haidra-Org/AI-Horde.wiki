@@ -17,7 +17,7 @@ for anime, in addition to the above prompt you can also use:
 
 `TODO: explain what a sampler is`
 
-there are quite a few different samplers in Stable Horde some of them are explained below:
+there are quite a few different samplers in AI Horde some of them are explained below:
 
 **k_euler**: this is all around best sampler, you can set the sampler to this forever and be fine, around 20 steps is enough to get good images.
 
