@@ -14,6 +14,13 @@ init strength is also supported for ControlNet.
 
 this one detects edges but may sometimes pick up unwanted noise.
 
+below is an example:
+|Original image|ControlNet|Generated image|
+|:---------:|:--------:|:------:|
+|![sven-d-a4S6KUuLeoM-unsplash](https://user-images.githubusercontent.com/119492615/226408236-bfe432b9-1f57-4f49-b9fc-84d5eb239a58.jpg)|![tmp8xhv3nxk](https://user-images.githubusercontent.com/119492615/226408281-f845aea8-515e-48ec-8693-03b6f98d4979.png)|![00085-504109236](https://user-images.githubusercontent.com/119492615/226408319-9730b071-2375-49df-b5c4-6b9ea919af6f.png)|
+
+as you can see it changed the image but kept the original composition.
+
 ## HED
 
 ## Depth
