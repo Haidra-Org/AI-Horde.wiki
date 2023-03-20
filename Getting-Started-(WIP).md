@@ -71,7 +71,7 @@ This is a list of ways you can earn kudos:
 
 **[Stable Diffusion Art](https://stable-diffusion-art.com/)** - A website with tutorials for Stable Diffusion.  
 **[Stable Diffusion cheatsheet](https://moritz.pm/posts/parameters)**  
-**[Stable Diffusion links hub (Rentry)](https://rentry.org/RentrySD)**
+**[Stable Diffusion links hub (Rentry)](https://rentry.org/RentrySD)** - has tutorials too
 
 
 
