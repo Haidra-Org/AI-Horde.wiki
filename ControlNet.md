@@ -8,9 +8,11 @@ there are 9 types of ControlNet in AI Horde.
 
 since each of them are different and for different purposes, I'll use a different image for each of them to illustrate their use.
 
+init strength is also supported for ControlNet.
+
 ## Canny
 
-this one detects edge but may sometimes pick up unwanted noise.
+this one detects edges but may sometimes pick up unwanted noise.
 
 ## HED
 
