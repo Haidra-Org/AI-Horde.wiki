@@ -10,6 +10,8 @@ since each of them are different and for different purposes, I'll use a differen
 
 ## Canny
 
+this one detects edge but may sometimes pick up unwanted noise.
+
 ## HED
 
 ## Depth
