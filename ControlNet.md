@@ -22,9 +22,13 @@ this one detects edges but may sometimes pick up unwanted noise.
 
 ## Openpose
 
+can copy pose of an image, but it'll only copy the pose not the details nor the background.
+
 ## Seg
 
 ## Scribble
+
+generates an image from a scribble, note however it doesn't recognize colours, so your image has to be black on white.
 
 ## Fake Scribbles
 
