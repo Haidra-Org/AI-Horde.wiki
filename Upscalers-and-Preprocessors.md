@@ -1,0 +1,1 @@
+`TODO: write about all different upscalers and preprocessors available in SH, including the newly added ones`
