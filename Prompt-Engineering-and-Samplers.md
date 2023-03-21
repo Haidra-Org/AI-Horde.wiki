@@ -2,6 +2,12 @@
 
 # Prompt
 
+## Positive Prompt
+
+Each model has a different way of prompting, you can think of it like having it's own language, for example anime models use danbooru tags, while some realistic models don't support them but there are also realistic model that use those tags! so it's important to keep experimenting to find the best way to use a model.
+
+## Negative Prompt
+
 Using negative prompts can improve the image a lot, below is an example negative prompt:  
 ```lowres, text, error, cropped, worst quality, low quality, jpeg artifacts, ugly, duplicate, morbid, mutilated, out of frame, extra fingers, mutated hands, poorly drawn hands, poorly drawn face, mutation, deformed, blurry, dehydrated, bad anatomy, bad proportions, extra limbs, cloned face, disfigured, gross proportions, malformed limbs, missing arms, missing legs, extra arms, extra legs, fused fingers, too many fingers, long neck``` (taken from [here](https://moritz.pm/posts/parameters))
 
