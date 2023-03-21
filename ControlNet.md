@@ -2,7 +2,7 @@
 
 # ControlNet
 
-ControlNet is a method of extracting edges and pose from an image and then using that to generate an image in Stable Diffusion.
+ControlNet is a method of extracting edges and pose from an image and then using that to generate an image in Stable Diffusion, ControlNet is hardcoded to use DDIM sampler, so you don't need as many steps as other samplers; about 15 steps is enough to get good images.
 
 there are 9 types of ControlNet in AI Horde.
 
