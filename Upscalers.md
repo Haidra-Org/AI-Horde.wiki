@@ -1,0 +1,1 @@
+`TODO: write about all different upscalers available in SH, including the newly added ones`
