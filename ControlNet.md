@@ -27,6 +27,13 @@ as you can see it changed the image but kept the original composition.
 
 the depth model keeps less details, but it'll keep the composition and overall shape the same, it however doesn't keep much details of the background.
 
+this is useful if you don't want to keep the small details of an object and just want the overall shape, example:
+
+|Original image|ControlNet|Generated image|
+|:------:|:------:|:-------:|
+|![sandy-millar-LhUyLEte7Mg-unsplash](https://user-images.githubusercontent.com/119492615/226583030-c832d542-358b-4a88-8b29-fec4d5fef969.jpg)|![3902_a_matryoshka_doll__masterpiece__best_quality__highly_detailed__intricate_details__analog_photo_1](https://user-images.githubusercontent.com/119492615/226583467-99b25557-cef3-4be9-a0a9-5b4810eeaeec.png)|![3901_a_matryoshka_doll__masterpiece__best_quality__highly_detailed__intricate_details__analog_photo_0](https://user-images.githubusercontent.com/119492615/226583534-4585cf7d-3beb-44e1-b56f-0726d31f0f11.png)|
+
+
 ## Normal
 
 ## Openpose
