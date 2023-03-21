@@ -25,6 +25,8 @@ as you can see it changed the image but kept the original composition.
 
 ## Depth
 
+the depth model keeps less details, but it'll keep the composition and overall shape the same, it however doesn't keep much details of the background.
+
 ## Normal
 
 ## Openpose
