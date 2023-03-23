@@ -1,0 +1,1 @@
+`TODO: write about running a worker supporting db0 on patreon etc`
