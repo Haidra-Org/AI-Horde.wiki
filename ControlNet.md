@@ -23,6 +23,14 @@ as you can see it changed the image but kept the original composition.
 
 ## HED
 
+this one retains somewhat less details than canny, mainly useful for recoloring images.
+
+|Original image|ControlNet|Generated image|
+|:-----------:|:----------:|:-------:|
+|![c-d-x-PDX_a_82obo-unsplash](https://user-images.githubusercontent.com/119492615/227123250-a462006b-8b3f-4a78-8fe4-02e71e721a7e.jpg)|![pink_headphones_on_black_background](https://user-images.githubusercontent.com/119492615/227123318-ebf6c549-f735-402c-9ddf-7f1d78e02f8a.png)|![pink_headphones_on_black_background(1)](https://user-images.githubusercontent.com/119492615/227123360-abc07ba9-bd75-4dad-b42f-b16712a2d870.png)|
+
+
+
 ## Depth
 
 the depth model keeps less details, but it'll keep the composition and overall shape the same, it however doesn't keep much details of the background.
