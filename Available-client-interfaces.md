@@ -47,6 +47,7 @@
 | Img2Img                  |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️           |          ✔️           |
 | ControlNet               |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️           |          ✔️           |
 | Inpainting               |       ❌        |     ✔️     |    ✔️    |    ✔️    |          ❌           |          ✔️           |
+| Outpainting              |       ❌        |     ❌     |    ✔️    |    ❌    |          ❌           |          ❌           |
 | Model Selection          |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️           |          ✔️           |
 | Sampler Selection        |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ❌           |          ✔️           |
 | Seed Specification       |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️            |          ✔️           |
