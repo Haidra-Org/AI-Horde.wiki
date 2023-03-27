@@ -1,0 +1,1 @@
+`TODO: write a FAQ here, this will be different from the main horde one, the goal is to make it more detailed`
