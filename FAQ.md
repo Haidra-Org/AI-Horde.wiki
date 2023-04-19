@@ -10,6 +10,15 @@ Note: they don't work the same way as the do in AUTOMATIC1111, hence why the res
 
 ### I'm running a Worker but I'm only getting half of the kudos, why is that ?
 
-You will get the rest of them when you become trusted. you can become trusted by running the worker for a few days.
+You will get the rest of them when you become trusted. you can become trusted by running the worker for a few days (e.g. by doing a specific number of jobs, the exact number is not known but you should get it after around 1 day).  
+
+### how do I claim kudos that someone gifted me on the Discord server ?
+
+type /login in any channel and click "Save Token", then enter your API key. 
+
+don't worry about the warning saying not to enter passwords; it's perfectly safe as long as you're on the official AI Horde server (which can be found in the Getting Started page).
+
+if there is no "Save Token" button, it's most likely because you're using an old version of Discord; update it.
+
 
 
