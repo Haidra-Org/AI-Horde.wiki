@@ -43,7 +43,7 @@ There's also some unofficial servers
 
    * https://discord.gg/ugEqPP5wMT (more NSFW oriented)
 
-Don't forget to register for an account API at https://aihorde.net/register, then use the /login on both servers above to be able to receive and gift kudos! 
+Don't forget to register for an account API at https://aihorde.net/register, then use the command `/login` on both servers above to be able to receive and gift kudos! 
 
 ### Registration
 
@@ -62,10 +62,12 @@ you can also run an upscaler/interrogation worker which can run on lower spec de
 
 This is a list of ways you can earn kudos:
 * Rating images
-* Sharing art in the Discord server
+* Sharing art in the [Discord server](https://discord.gg/3DxrhksKzn)
 * Running a Worker
+* Completing bounties on the [official horde discord bounty forum.](https://discord.com/channels/781145214752129095/1026521185988657372)
 * Improving this wiki or
-* Just asking for kudos in the Discord server
+* Just asking for kudos in the [Discord server](https://discord.gg/3DxrhksKzn)
+
 
 ## Resources
 
