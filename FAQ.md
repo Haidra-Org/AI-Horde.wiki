@@ -20,5 +20,7 @@ don't worry about the warning saying not to enter passwords; it's perfectly safe
 
 if there is no "Save Token" button, it's most likely because you're using an old version of Discord; update it.
 
+### When I'm rating images, Why do I get images that tell me to rate the image an specific number ? is someone hijacking the ratings ?
 
+No, what you're seeing is the CAPTCHA AI Horde uses to protect from botting and abuse, just rate it as the image says.
 
