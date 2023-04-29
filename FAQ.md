@@ -24,3 +24,10 @@ if there is no "Save Token" button, it's most likely because you're using an old
 
 No, what you're seeing is the CAPTCHA AI Horde uses to protect from botting and abuse, just rate it as the image says.
 
+### Can this model be added to AI Horde ? Where can I request it ?
+
+AI Horde moderators decide which models get added to the AI Horde.
+
+To request a model, you have two options, either join the discord (if you haven't already) and send the link of the model in the [Request Model thread](https://discord.com/channels/781145214752129095/1034314422912565288) or open a pull request and add it yourself to [AI Image Model Reference](https://github.com/db0/AI-Horde-image-model-reference).
+
+
