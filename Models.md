@@ -20,6 +20,13 @@ One of the best models for realistic images, works best at 7-10 CFG.
 ## Anything Diffusion/Anything V3
 Anything v3 is an anime-focused model finetuned from leaked NovelAI model, Stable Horde also has Anything V4.5 which is a merged model that includes anything and several others. you can use both normal prompts and [danbooru tags](https://danbooru.donmai.us/tags?commit=Search&search%5Bhide_empty%5D=yes&search%5Border%5D=count) in it, note that you need to use the tags exactly, along with the underscores.
 
+# 2.5D Models
+
+## Rev Animated
+
+the CivitAI page has most of the prompting information. it can work with very short prompts, and is great for landscapes and fantasy.
+
+
 # Models currently available in Stable Horde
 
 | Name | NSFW | Baseline | Style | Trigger | Description |
