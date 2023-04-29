@@ -14,7 +14,7 @@ Using negative prompts can improve the image a lot, below is an example negative
 for duplicate things in the image:  
 ```(double), (duplicate)```
 
-for watermarks you just use `(watermark, signature, username)`
+for watermarks you just use `(watermark, signature, username)`, however, this is not recommended as it can change the image in unexpected ways. instead, inpaint the watermark.
 
 for anime, in addition to the above prompt you can also use:  
 ```illustration, 3d, lowres, low quality, cartoon, sketch, painting, analogphoto, analog```
