@@ -31,3 +31,6 @@ AI Horde moderators decide which models get added to the AI Horde.
 To request a model, you have two options, either join the discord (if you haven't already) and send the link of the model in the [Request Model thread](https://discord.com/channels/781145214752129095/1034314422912565288) or open a pull request and add it yourself to [AI Image Model Reference](https://github.com/db0/AI-Horde-image-model-reference).
 
 
+### I want to use the Colab notebook to run a worker but I can't access it, what gives ?
+
+That notebook is not available anymore, instead there is a newer colab notebook for the worker [available here](https://colab.research.google.com/github/db0/Simple-AI-Horde-Colab/blob/main/The_Simple_Stable_Horde_Colab.ipynb)
