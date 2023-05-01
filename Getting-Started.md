@@ -56,7 +56,7 @@ You can also run your own worker and earn kudos!
 Instructions for running your own worker can be found in [AI Horde Worker repo](https://github.com/db0/AI-Horde-Worker#readme).
 don't have a GPU powerful enough to run a worker ? don't worry, you can still contribute by using Google colab ([notebook link](https://colab.research.google.com/github/db0/Simple-AI-Horde-Colab/blob/main/The_Simple_Stable_Horde_Colab.ipynb)), make sure to put the worker into maintenance before stopping.
 
-you can also run an upscaler/interrogation worker which can run on lower spec devices.
+you can also run an alchemist worker (upscaler/interrogation) which can run on lower spec devices.
 
 ### Earning kudos
 
