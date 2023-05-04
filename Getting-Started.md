@@ -47,7 +47,7 @@ Don't forget to register for an account API at https://aihorde.net/register, the
 
 ### Registration
 
-To get more priority, you need to [register](https://aihorde.net/register) (it does *not* require an email) and get an API key (don't forget to log in with the key in the client you're using), this will also enable you to make images of higher resolution.
+To get more priority, you need to [register](https://aihorde.net/register) (it does *NOT* require an e-mail, nor any other PII.) and get an API key (don't forget to log in with the key in the client you're using), this will also enable you to make images of higher resolution.
 
 ### Running your own Worker
 
