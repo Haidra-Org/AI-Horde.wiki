@@ -65,6 +65,7 @@ This is a list of ways you can earn kudos:
 * Sharing art in the [Discord server](https://discord.gg/3DxrhksKzn)
 * Running a Worker
 * Completing bounties on the [official horde discord bounty forum.](https://discord.com/channels/781145214752129095/1026521185988657372)
+* Supporting [db0 on patreon](https://www.patreon.com/db0) (monthly kudos reward)
 * Improving this wiki or
 * Just asking for kudos in the [Discord server](https://discord.gg/3DxrhksKzn)
 
