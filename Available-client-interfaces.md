@@ -18,6 +18,7 @@
 
 * [Discord bot](https://discord.com/api/oauth2/authorize?client_id=1019572037360025650&permissions=8192&scope=bot) (link for adding to your own server.)
 * [Reddit bot](https://www.reddit.com/user/stablehorde)
+* [Craiyon Telegram bot](https://t.me/CraiyonArtBot)
 
 ### Plugins
 * [Godot addon](https://github.com/db0/Stable-Horde-Client-Addon)
