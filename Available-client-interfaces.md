@@ -14,13 +14,21 @@
 
 * Stable Horde Flutter ([Android](https://play.google.com/store/apps/details?id=com.nicd.stable_horde_flutter), [iOS](https://apps.apple.com/us/app/stable-horde/id1661019639))
 
-### Other
+### Bots
 
 * [Discord bot](https://discord.com/api/oauth2/authorize?client_id=1019572037360025650&permissions=8192&scope=bot) (link for adding to your own server.)
+* [Reddit bot](https://www.reddit.com/user/stablehorde)
+
+### Plugins
 * [Godot addon](https://github.com/db0/Stable-Horde-Client-Addon)
 * [Krita plugin](https://github.com/blueturtleai/krita-stable-diffusion)
 * [GIMP plugin](https://github.com/blueturtleai/gimp-stable-diffusion/tree/main/stablehorde)
-* [Reddit bot](https://www.reddit.com/user/stablehorde)
+* [Photoshop plugin](https://github.com/grizbil/Auto-Photoshop-StableDiffusion-Plugin)
+
+### Other
+* [CLI](https://github.com/db0/AI-Horde-CLI)
+* [ROLL-E AI (roblox interface)](https://www.roblox.com/games/11753349926/v1-2-ROLL-E-AI)
+
 
 ### Feature Comparison
 
@@ -82,5 +90,6 @@
 ### Web Browser
 
 * [KoboldAI Lite](https://lite.koboldai.net)
+* [Agnaistic](https://agnai.chat/)
 
 Be careful to only input your access token into clients that you trust!
