@@ -2,22 +2,22 @@
 
 An `AI Horde` is the underlying middleware doing the smart queuing and clustering. The [official AI Horde](https://aihorde.net) is the only publicly running instance of an AI Horde at the moment, but people can set up other private or public AI Hordes. 
 
-Different AI Hordes do not share workers, users or kudos with each other.
+Different AI Hordes do not share [workers](#worker), [users](#users) or [kudos](#kudos) with each other.
 
 
 # Bridge
 
-A `Bridge` is a python software doing the REST API communication between the inference worker and performing queue management on the local side.
+A `Bridge` is a python software doing the REST [API](#API) communication between the inference [worker](#worker) and performing queue management on the local side.
 
 
 # Worker
 
-A `Worker` is the software using things like PyTorch to do inference for text or images. For example KoboldAI Client is the worker for a Scribe, while hordelib is the worker for a Dreamer.
+A `Worker` is the software using things like PyTorch to do inference for text or images. For example [KoboldAI Client](#KoboldAI-Client) is the worker for a [Scribe](#scribe), while [hordelib](#hordelib) is the worker for a [Dreamer](#dreamer).
 
 
 # Frontend
 
-`Frontend` is the software with which the [user](#user) interacts directly to talk to the [AI Horde](#AI-Horde). It translates user requirements to an [API](#API) [payload](#payload). It can be written in any programming language and can run either on as a local executable or on the browser or on top of another service (see [Bot](#Bot)).
+`Frontend` is the software with which the [user](#user) interacts directly to talk to the [AI Horde](#AI-Horde). It translates user requirements to an [API](#API) [payload](#payload). It can be written in any programming language and can run either on as a local executable or on the browser or on top of another service like a [Bot](#Bot).
 
 
 # Client
