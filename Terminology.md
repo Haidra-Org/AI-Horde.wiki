@@ -327,3 +327,14 @@ A Trained Machine Learning file which contains the information needed by a [work
 # FOSS
 
 [Free and Open Sourced Software](https://en.wikipedia.org/wiki/Free_and_open-source_software)
+
+# Infrastructure
+
+The servers and software stack under which the AI Horde is running
+
+The AI Horde relies on the following software and services
+
+* HAProxy
+* Postgresql
+* Redis
+* Cloudflare R2
