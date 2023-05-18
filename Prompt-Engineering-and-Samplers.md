@@ -19,6 +19,8 @@ for watermarks you just use `(watermark, signature, username)`, however, this is
 for anime, in addition to the above prompt you can also use:  
 ```illustration, 3d, lowres, low quality, cartoon, sketch, painting, analogphoto, analog```
 
+for better quality images, some models use ```(low quality, worst quality:1.2)```
+
 # Samplers
 
 `TODO: explain what a sampler is`
