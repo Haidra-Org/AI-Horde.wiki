@@ -157,7 +157,7 @@ The most popular open source Generative AI [model](#model) for text to image ope
 [Wikipedia](https://en.wikipedia.org/wiki/Stable_Diffusion)
 
 
-#  KoboldAI Client
+# KoboldAI Client
 
 An open source software capable of providing local [LLM](#LLM) Inference. It provides its own REST API, which allows it to be used by the AI Horde as a (worker)[#Worker]. Newer versions come with a built-in [scribe](#Scribe).
 
@@ -186,8 +186,8 @@ Stands for [Large Language Model](https://en.wikipedia.org/wiki/Large_language_m
 An account existing in an AI Horde and allowed to perform operations in the API. There's three types of users
 
 * [oauth2](#oauth2) user. 
-* [pseudonymous] user.
-* [anonymous] user. It has the lowest priority by default
+* [pseudonymous](#pseudonymous) user.
+* [anonymous](#anonymous) user. It has the lowest priority by default
 
 
 # oauth2
