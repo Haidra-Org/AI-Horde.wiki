@@ -323,3 +323,7 @@ Someone who is attempting to disrupt an AI Horde in some manner for unknown reas
 # Model
 
 A Trained Machine Learning file which contains the information needed by a [worker](#worker) on how to generate the image or text required.
+
+# FOSS
+
+[Free and Open Sourced Software](https://en.wikipedia.org/wiki/Free_and_open-source_software)
