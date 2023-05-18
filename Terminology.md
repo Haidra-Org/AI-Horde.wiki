@@ -83,7 +83,7 @@ An [AI Horde](#AI-Horde) [Bridge](#Bridge) providing [text2img](#text2img), [img
 
 Dreamers generate [kudos](#kudos) per image generation with the baseline being 10 kudos for an image of 512x512 pixels at 50 steps. 
 
-Dreamers also receive uptime kudos every, with the number increasing with the amount of [models](#model) they serve at the same time
+Dreamers also receive uptime kudos every 10 minutes, with the number increasing with the amount of [models](#model) they serve at the same time
 
 
 # Scribe
