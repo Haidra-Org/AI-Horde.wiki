@@ -128,7 +128,6 @@ See [Wikipedia](https://en.wikipedia.org/wiki/Text-to-image_model)
 The [AI Horde](#AI-Horde) uses [Stable Diffusion](#Stable-Diffusion)
 
 
-
 # img2img
 
 Using an image as the noise source for a Stable Diffusion generation. 
@@ -146,9 +145,14 @@ A specialized AI model for changing only parts of the image, while keeping the r
 An image matching the resolution of an source image sent to [img2img](#img2img) or [inpainting](#inpainting), but in black and white. Black areas represents the areas to leave intact, while white represent the areas to run inference against.
 
 
+# text2text
+
+Generating text using [LLM](#LLM) (models)[#models)
+
+
 # Stable Diffusion
 
-The most popular open source Generative AI model for text to image operations. 
+The most popular open source Generative AI [model](#model) for text to image operations. 
 
 [Wikipedia](https://en.wikipedia.org/wiki/Stable_Diffusion)
 
