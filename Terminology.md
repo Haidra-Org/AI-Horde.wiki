@@ -147,7 +147,7 @@ An image matching the resolution of an source image sent to [img2img](#img2img) 
 
 # text2text
 
-Generating text using [LLM](#LLM) (models)[#models)
+Generating text using [LLM](#LLM) (models)(#models)
 
 
 # Stable Diffusion
