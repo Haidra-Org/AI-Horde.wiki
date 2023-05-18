@@ -7,7 +7,7 @@ Different AI Hordes do not share [workers](#worker), [users](#users) or [kudos](
 
 # Bridge
 
-A `Bridge` is a python software doing the REST [API](#API) communication between the inference [worker](#worker) and performing queue management on the local side.
+A `Bridge` is a software doing the REST [API](#API) communication between the inference [worker](#worker) and the [AI Horde](#AI-Horde) as well performing queue management on the local side.
 
 
 # Worker
