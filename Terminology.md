@@ -34,13 +34,13 @@ See [Frontend](#Frontend)
 
 # Bot
 
-A `Bot` is typically an [AI Horde](#AI Horde) [integration](#integration) that runs on someone else's server, and integrates between a different service an AI Horde. For example a discord bot provides the integration between Discord and AI Horde. A Reddit bot provides the integration between Reddit and AI Horde. Bots typically run as [proxies](#proxy).
+A `Bot` is typically an [AI Horde](#AI-Horde) [integration](#integration) that runs on someone else's server, and integrates between a different service an AI Horde. For example a discord bot provides the integration between Discord and AI Horde. A Reddit bot provides the integration between Reddit and AI Horde. Bots typically run as [proxies](#proxy).
 
 
 # Proxy
 
 A `Proxy` is a service which sits between the [Frontend](#Frontend) and a [AI Horde](#AI-Horde). This means that a AI Horde request logic is handled the proxy servers instead of the [user](#User)'s computer. For example in a Discord [Bot](#Bot), the Discord itself (and the `/slash` command therein) is the [Frontend](#Frontend) and the bot servers are the proxy.
-Proxies can read your request details, and even store your [API key](#API key) for re-use later. As such, it's important to not use proxy services you do not trust!
+Proxies can read your request details, and even store your [API key](#API-key) for re-use later. As such, it's important to not use proxy services you do not trust!
 
 
 # Plugin
@@ -62,19 +62,19 @@ The [RESTful](https://en.wikipedia.org/wiki/Representational_state_transfer) int
 
 The content sent to or from the [API](#API). 
 
-For example, a payload send to an [text2img](#text2img) [request](#request) will contain the [user](#user)'s [API key](#API key), the [prompt](#prompt), the amount of images required, the resolution and the [model](#model) required.
+For example, a payload send to an [text2img](#text2img) [request](#request) will contain the [user](#user)'s [API key](#API-key), the [prompt](#prompt), the amount of images required, the resolution and the [model](#model) required.
 
 A payload received by a [Dreamer](#Dreamer) will likewise contain likewise a prompt, resolution and model, but instead of an API key, it will contain a [job](#job) UUID.
 
 
 # API key
 
-A random assortment of characters identifying a [user](#user) of an [AI Horde](#AI Horde) and allowing to use all operations of the [API](#API). It should be treated like a password and not shared with anyone. To share keys, see [Shared Key](#Shared Key)
+A random assortment of characters identifying a [user](#user) of an [AI Horde](#AI-Horde) and allowing to use all operations of the [API](#API). It should be treated like a password and not shared with anyone. To share keys, see [Shared Key](#Shared-Key)
 
 
 # Shared Key
 
-A UUID identifying a user of an [AI Horde](#AI Horde) which can only be used for generating images or text. It cannot be used for any other purpose and is meant to be shared.
+A UUID identifying a user of an [AI Horde](#AI-Horde) which can only be used for generating images or text. It cannot be used for any other purpose and is meant to be shared.
 
 
 # Dreamer
@@ -125,7 +125,7 @@ Not to be confused with img2img or inpainting
 
 See [Wikipedia](https://en.wikipedia.org/wiki/Text-to-image_model)
 
-The [AI Horde](#AI-Horde) uses [Stable Diffusion](#Stable Diffusion)
+The [AI Horde](#AI-Horde) uses [Stable Diffusion](#Stable-Diffusion)
 
 
 
@@ -188,7 +188,7 @@ An account existing in an AI Horde and allowed to perform operations in the API.
 
 # oauth2
 
-A protocol allowing an [AI Horde](#AI Horde) to identify a [user](#user) using another identity provides. Used because it offloads user management elsewhere.
+A protocol allowing an [AI Horde](#AI-Horde) to identify a [user](#user) using another identity provides. Used because it offloads user management elsewhere.
 
 An account registered after logging in with one of the oauth2 services supported by the AI Horde has the highest priority when generating by default. 
 
@@ -197,12 +197,12 @@ The use of oauth2 for authentication allows the user to change their username or
 
 # Pseudonymous
 
-An account registered without logging in with the [oauth2](#oauth2) services. It has the second highest priority by default but it cannot be recovered if the user misplaces its [API key](#API key)
+An account registered without logging in with the [oauth2](#oauth2) services. It has the second highest priority by default but it cannot be recovered if the user misplaces its [API key](#API-key)
 
 
 # Anonymous
 
-Any user using the `0000000000` [API key](#API key) is identified as anonymous. They can use the generation capabilities of the AI horde, but they have the lowest priority
+Any user using the `0000000000` [API key](#API-key) is identified as anonymous. They can use the generation capabilities of the AI horde, but they have the lowest priority
 
 
 # Kudos
@@ -258,7 +258,7 @@ A [user](#user) who has ability to set new [#moderators](moderator) or modify us
 
 A [user](#user) who has ability to set [flags](#flags) or [roles](#roles). They cannot modify kudos or assign moderator roles.
 
-They are responsible to ensure any [malicious actors](#malicious actor) are quickly dealt with to avoid disrupting the [AI Horde](#AI Horde) operations.
+They are responsible to ensure any [malicious actors](#malicious-actor) are quickly dealt with to avoid disrupting the [AI Horde](#AI-Horde) operations.
 
 Moderators also get a monthly [kudos](#kudos) stipend.
 
@@ -293,22 +293,22 @@ A maintenance due to being [flagged](#flagged) cannot be unset by the owner.
 
 # Paused
 
-A [worker](#worker) [flag](#flag) which specifies the worker from a [malicious actor](#malicious actor). A paused worker will still think they're receiving jobs, but they are fake. This is a [countermeasure](#countermeasures] against [raids](#raid).
+A [worker](#worker) [flag](#flag) which specifies the worker from a [malicious actor](#malicious-actor). A paused worker will still think they're receiving jobs, but they are fake. This is a [countermeasure](#countermeasures] against [raids](#raid).
 
 
 # Flagged
 
-A user set as flagged will be treated always as [suspicious](#suspicion) and all their workers will be set to [maintenance](#maintenance) which cannot be cleared by their owner. This is a [countermeasure](#countermeasures] against [malicious actors](#malicious actor).
+A user set as flagged will be treated always as [suspicious](#suspicion) and all their workers will be set to [maintenance](#maintenance) which cannot be cleared by their owner. This is a [countermeasure](#countermeasures] against [malicious actors](#malicious-actor).
 
 
 # Raid
 
-A situation where an [AI Horde](#AI Horde) is being attacked by [malicious actors](#malicious actor) in some manner. For example workers pickup up jobs and not returning them, or picking up jobs and returning hate speech etc.
+A situation where an [AI Horde](#AI-Horde) is being attacked by [malicious actors](#malicious-actor) in some manner. For example workers pickup up jobs and not returning them, or picking up jobs and returning hate speech etc.
 
 
 # Countermeasures
 
-Logical operation in an [AI Horde](#AI Horde) which attempt to prevent [malicious actors](#malicious actor) from disrupting operations automatically. For example a worker which is never returning picked up [jobs](#job) will be automatically be set to [maintenance](#maintenance) and eventually as [paused](#paused) as a countermeasure.
+Logical operation in an [AI Horde](#AI-Horde) which attempt to prevent [malicious actors](#malicious-actor) from disrupting operations automatically. For example a worker which is never returning picked up [jobs](#job) will be automatically be set to [maintenance](#maintenance) and eventually as [paused](#paused) as a countermeasure.
 
 
 # Malicious Actor
