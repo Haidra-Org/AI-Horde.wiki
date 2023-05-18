@@ -60,7 +60,7 @@ The [RESTful](https://en.wikipedia.org/wiki/Representational_state_transfer) int
 
 # API key
 
-A random assortment of characters identifying a user of an [AI Horde](#AI Horde) and allowing to use all operations of the [API](#API). It should be treated like a password and not shared with anyone. To share keys, see [Shared Key](#Shared Key)
+A random assortment of characters identifying a [user](#user) of an [AI Horde](#AI Horde) and allowing to use all operations of the [API](#API). It should be treated like a password and not shared with anyone. To share keys, see [Shared Key](#Shared Key)
 
 
 # Shared Key
@@ -72,15 +72,26 @@ A UUID identifying a user of an [AI Horde](#AI Horde) which can only be used for
 
 An [AI Horde](#AI-Horde) [Bridge](#Bridge) providing [text2img](#text2img), [img2img](#img2img) and [inpainting](#Inpainting) capabilities.
 
+Dreamers generate [kudos](#kudos) per image generation with the baseline being 10 kudos for an image of 512x512 pixels at 50 steps. 
+
+Dreamers also receive uptime kudos every, with the number increasing with the amount of [models](#model) they serve at the same time
 
 # Scribe
 
 An [AI Horde](#AI-Horde) [Bridge](#Bridge) providing [LLM](#LLM) Generation capabilities
 
+Scribes generate [kudos](#kudos) per text generation with the baseline being 10 kudos for 80 tokens in a 2.7b model. The kudos generated scales with the amount of parameters in the model size.
+
+Scribes also receive uptime kudos every 10 minutes, with the number increasing with the parameters in by their model.
+
 
 # Alchemist
 
 An [AI Horde](#AI-Horde) [Bridge](#Bridge) providing Image [Interrogation](#Interrogation) and Image post-processing capabilities
+
+Alchemists generate [kudos](#kudos) per image alchemy with the baseline being 1-3 kudos based on the difficulty of the task
+
+Alchemists also receive 40 uptime kudos every 10 minutes.
 
 
 # Interrogation
@@ -154,3 +165,62 @@ A [FOSS](#FOSS) local [UI](#UI) for Stable Diffusion inference written in python
 # LLM
 
 Stands for [Large Language Model](https://en.wikipedia.org/wiki/Large_language_model)
+
+
+# User
+
+An account existing in an AI Horde and allowed to perform operations in the API. There's three types of users
+
+* [oauth2](#oauth2) user. 
+* [pseudonymous] user.
+* [anonymous] user. It has the lowest priority by default
+
+# oauth2
+
+A protocol allowing an [AI Horde](#AI Horde) to identify a [user](#user) using another identity provides. Used because it offloads user management elsewhere.
+
+An account registered after logging in with one of the oauth2 services supported by the AI Horde has the highest priority when generating by default. 
+
+The use of oauth2 for authentication allows the user to change their username or reset their API key
+
+# Pseudonymous
+
+An account registered without logging in with the [oauth2](#oauth2) services. It has the second highest priority by default but it cannot be recovered if the user misplaces its [API key](#API key)
+
+# Anonymous
+
+Any user using the `0000000000` [API key](#API key) is identified as anonymous. They can use the generation capabilities of the AI horde, but they have the lowest priority
+
+# Kudos
+
+The priority mechanism which specifies which [user](#user)'s request is generated first.
+
+
+# Roles
+
+A classification for [user](#user)s which specify extra capabilities.
+
+
+# Flag
+
+A classification for a worker or user which specify extra restrictions
+
+
+# Admin
+
+A [user](#user) who has ability to set new [#moderators](moderator) or modify user kudos.
+
+
+# Moderator
+
+A [user](#user) who has ability to set [flags](#flags) or [roles](#roles). They cannot modify kudos or assign moderator roles.
+
+They are responsible to ensure any [malicious actors](#malicious actor) are quickly dealt with to avoid disrupting the [AI Horde](#AI Horde) operations.
+
+Moderators also get a monthly [kudos](#kudos) stipend.
+
+# Trusted
+
+A [user](#user) who has run a [worker](#worker) for at least one week and generated an significant amount of [kudos](#kudos) through inference. 
+
+Trusted user gets smoe
