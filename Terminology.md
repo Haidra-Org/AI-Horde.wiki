@@ -34,7 +34,7 @@ See [Frontend](#Frontend)
 
 # Bot
 
-A `Bot` is typically an [AI Horde](#AI-Horde) [integration](#integration) that runs on someone else's server, and integrates between a different service an AI Horde. For example a discord bot provides the integration between Discord and AI Horde. A Reddit bot provides the integration between Reddit and AI Horde. Bots typically run as [proxies](#proxy).
+A `Bot` is typically an [AI Horde](#AI-Horde) [integration](#integration) that runs on someone else's server, and integrates between a different service and AI Horde. For example a discord bot provides the integration between Discord and AI Horde. A Reddit bot provides the integration between Reddit and AI Horde. Bots typically run as [proxies](#proxy).
 
 
 # Proxy
@@ -50,7 +50,7 @@ A piece of code that is called from within another application to extend its fun
 
 # Integration
 
-Any Software which uses the [AI Horde](#AI-Horde) [API](#API) to provide functionality
+Any Software which uses the [AI Horde](#AI-Horde) [API](#API) to provide functionality.
 
 
 # API
