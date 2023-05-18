@@ -45,12 +45,12 @@ Proxies can read your request details, and even store your [API key](#API-key) f
 
 # Plugin
 
-A piece of code that is called from within another application to extend its functionalities so that it can talk to the AI Horde. For example the Krita plugin allows Krita to perform inpainting on images being worked on.
+A piece of code that is called from within another application to extend its functionalities so that it can talk to the [AI Horde](#AI-Horde). For example the Krita plugin allows Krita to perform [inpainting](#inpainting) on images being worked on.
 
 
 # Integration
 
-Any Software which uses the [AI Horde](#AI-Horde) [API](#API) to provide functionality.
+Any software which uses the [AI Horde](#AI-Horde) [API](#API) to provide functionality.
 
 
 # API
