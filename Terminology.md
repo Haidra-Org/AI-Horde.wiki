@@ -34,7 +34,7 @@ See [Frontend](#Frontend)
 
 # Bot
 
-A `Bot` is typically an `AI Horde` `integration` that runs on someone else's server, and integrates between a different service an AI Horde. For example a discord bot provides the integration between Discord and AI Horde. A Reddit bot provides the integration between Reddit and AI Horde. Bots typically run as `proxies`.
+A `Bot` is typically an [AI Horde](#AI Horde) [integration](#integration) that runs on someone else's server, and integrates between a different service an AI Horde. For example a discord bot provides the integration between Discord and AI Horde. A Reddit bot provides the integration between Reddit and AI Horde. Bots typically run as [proxies](#proxy).
 
 
 # Proxy
@@ -57,6 +57,7 @@ Any Software which uses the [AI Horde](#AI-Horde) [API](#API) to provide functio
 
 The [RESTful](https://en.wikipedia.org/wiki/Representational_state_transfer) interface to an [AI Horde](#AI-Horde). The official one can be found at https://aihorde.net/api.
 
+
 # Payload
 
 The content sent to or from the [API](#API). 
@@ -64,6 +65,7 @@ The content sent to or from the [API](#API).
 For example, a payload send to an [text2img](#text2img) [request](#request) will contain the [user](#user)'s [API key](#API key), the [prompt](#prompt), the amount of images required, the resolution and the [model](#model) required.
 
 A payload received by a [Dreamer](#Dreamer) will likewise contain likewise a prompt, resolution and model, but instead of an API key, it will contain a [job](#job) UUID.
+
 
 # API key
 
@@ -82,6 +84,7 @@ An [AI Horde](#AI-Horde) [Bridge](#Bridge) providing [text2img](#text2img), [img
 Dreamers generate [kudos](#kudos) per image generation with the baseline being 10 kudos for an image of 512x512 pixels at 50 steps. 
 
 Dreamers also receive uptime kudos every, with the number increasing with the amount of [models](#model) they serve at the same time
+
 
 # Scribe
 
