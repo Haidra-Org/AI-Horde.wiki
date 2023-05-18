@@ -175,6 +175,7 @@ An account existing in an AI Horde and allowed to perform operations in the API.
 * [pseudonymous] user.
 * [anonymous] user. It has the lowest priority by default
 
+
 # oauth2
 
 A protocol allowing an [AI Horde](#AI Horde) to identify a [user](#user) using another identity provides. Used because it offloads user management elsewhere.
@@ -183,17 +184,49 @@ An account registered after logging in with one of the oauth2 services supported
 
 The use of oauth2 for authentication allows the user to change their username or reset their API key
 
+
 # Pseudonymous
 
 An account registered without logging in with the [oauth2](#oauth2) services. It has the second highest priority by default but it cannot be recovered if the user misplaces its [API key](#API key)
+
 
 # Anonymous
 
 Any user using the `0000000000` [API key](#API key) is identified as anonymous. They can use the generation capabilities of the AI horde, but they have the lowest priority
 
+
 # Kudos
 
 The priority mechanism which specifies which [user](#user)'s request is generated first.
+
+Kudos can be traded but is not allowed to be sold.
+
+Kudos is generated for the worker when an [job](#job) is fulfilled. The user who requested it consumes that amount of kudos and the worker generates the same amount.
+
+Kudos cannot fall below a minimum based on the user type, and a user can [request](#request) generation even when at their minimum.
+
+
+# Horde Tax
+
+An extra amount of kudos burnt whenever a request is put in the horde. They are not given to the worker fulfilling the [job](#job). It represents the [infrastructure](infrastructure) costs of running the AI Horde.
+
+This amount is usually a tiny amount per [request](#request), a tiny amount per job, and a percentage addition for heavier operation like [img2img](#img2img).
+
+
+# Request
+
+The [payload](#payload) sent by the [user](#user) via their chosen [integration](#integration). A request can be for 1 or more [jobs](#job). 
+
+Each Request receives a unique ID (UUID) for the user who requested it to track its status.
+
+
+# Job
+
+Each [request](#request) is split into multiple `jobs` so that it can be better parallelized to different [workers](#worker). 
+
+Each job has a unique ID (UUID) which is not the same as the request UUID. Each job is assigned only to the worker which picked it up and allows for the user to track which worker fulfilled it.
+
+A worker cannot see any information about the [user](#user) who requested a specific job.
 
 
 # Roles
@@ -219,8 +252,57 @@ They are responsible to ensure any [malicious actors](#malicious actor) are quic
 
 Moderators also get a monthly [kudos](#kudos) stipend.
 
+
 # Trusted
 
 A [user](#user) who has run a [worker](#worker) for at least one week and generated an significant amount of [kudos](#kudos) through inference. 
 
-Trusted user gets smoe
+Trusted user gets the ability to run a worker behind a VPN, and they cannot get [suspicion](#suspicious) anymore. They also get a special role in the official Discord server.
+
+
+# Suspicion
+
+Any time a user does something problematic, such as their worker generating images way too fast, or picking up a lot [jobs](#job) and not generating them
+, they get a suspicion point. Enough of these and a user is marked as suspicious. 
+
+Suspicious users cannot transfer or be given kudos, and if their worker keep misbehaving, they might be [paused](#paused)
+
+Suspicion can be cleared by [moderators](#moderators) on request if there's a valid reason.
+
+
+# Maintenance
+
+A [worker](#worker) [flag](#flag) which specifies the worker should not receive any jobs from the horde, even though it keeps polling for [jobs](#jobs).
+
+Maintenance can be set and unset by the worker's owner or by a [moderator](#moderator). Optionally a maintenance can receive a custom message.
+
+A worker in maintenance will still pick up jobs from its owner, but they will have to pay the [horde tax](#horde tax) making using a worker in maintenance a net negative.
+
+A maintenance due to being [flagged](#flagged) cannot be unset by the owner.
+
+
+# Paused
+
+A [worker](#worker) [flag](#flag) which specifies the worker from a [malicious actor](#malicious actor). A paused worker will still think they're receiving jobs, but they are fake. This is a [countermeasure](#countermeasures] against [raids](#raid).
+
+
+# Flagged
+
+A user set as flagged will be treated always as [suspicious](#suspicion) and all their workers will be set to [maintenance](#maintenance) which cannot be cleared by their owner. This is a [countermeasure](#countermeasures] against [malicious actors](#malicious actor).
+
+
+# Raid
+
+A situation where an [AI Horde](#AI Horde) is being attacked by [malicious actors](#malicious actor) in some manner. For example workers pickup up jobs and not returning them, or picking up jobs and returning hate speech etc.
+
+
+# Countermeasures
+
+Logical operation in an [AI Horde](#AI Horde) which attempt to prevent [malicious actors](#malicious actor) from disrupting operations automatically. For example a worker which is never returning picked up [jobs](#job) will be automatically be set to [maintenance](#maintenance) and eventually as [paused](#paused) as a countermeasure.
+
+
+# Malicious Actor
+
+Someone who is attempting to disrupt an AI Horde in some manner for unknown reasons. 
+
+
