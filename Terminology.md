@@ -104,14 +104,14 @@ Alchemists generate [kudos](#kudos) per image alchemy with the baseline being 1-
 Alchemists also receive 40 uptime kudos every 10 minutes.
 
 
-# Interrogation
-
-Processing an Image via AI Models and figuring out information about it, such as a caption, or whether it's NSFW
-
-
 # img2text
 
-See [Interrogation](#Interrogation)
+Processing an Image via ML [Models](model) and figuring out information about it, such as a potential caption, or whether it's NSFW
+
+
+# Interrogation
+
+See [img2text](#img2text)
 
 
 # Post-Processing
