@@ -334,6 +334,8 @@ The servers and software stack under which the AI Horde is running
 
 The AI Horde relies on the following software and services
 
+* Linux
+* Python 3
 * HAProxy
 * Postgresql
 * Redis
