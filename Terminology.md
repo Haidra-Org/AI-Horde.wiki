@@ -17,7 +17,7 @@ A `Worker` is the software using things like PyTorch to do inference for text or
 
 # Frontend
 
-`Frontend` is the software with which the `user` interacts directly to talk to the [AI Horde](#AI-Horde). It translates user requirements to an `API` `payload`. It can be written in any programming language and can run either on as a local executable or on the browser or on top of another service (see [Bot](#Bot)).
+`Frontend` is the software with which the [user](#user) interacts directly to talk to the [AI Horde](#AI-Horde). It translates user requirements to an [API](#API) [payload](#payload). It can be written in any programming language and can run either on as a local executable or on the browser or on top of another service (see [Bot](#Bot)).
 
 
 # Client
@@ -57,6 +57,13 @@ Any Software which uses the [AI Horde](#AI-Horde) [API](#API) to provide functio
 
 The [RESTful](https://en.wikipedia.org/wiki/Representational_state_transfer) interface to an [AI Horde](#AI-Horde). The official one can be found at https://aihorde.net/api.
 
+# Payload
+
+The content sent to or from the [API](#API). 
+
+For example, a payload send to an [text2img](#text2img) [request](#request) will contain the [user](#user)'s [API key](#API key), the [prompt](#prompt), the amount of images required, the resolution and the [model](#model) required.
+
+A payload received by a [Dreamer](#Dreamer) will likewise contain likewise a prompt, resolution and model, but instead of an API key, it will contain a [job](#job) UUID.
 
 # API key
 
@@ -306,3 +313,6 @@ Logical operation in an [AI Horde](#AI Horde) which attempt to prevent [maliciou
 Someone who is attempting to disrupt an AI Horde in some manner for unknown reasons. 
 
 
+# Model
+
+A Trained Machine Learning file which contains the information needed by a [worker](#worker) on how to generate the image or text required.
