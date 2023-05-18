@@ -27,7 +27,7 @@ See [Frontend](#Frontend)
 
 # UI
 
-Stands for "User Interface"
+Stands for "User Interface". Sometimes called "UX" for "User eXperience"
 
 See [Frontend](#Frontend)
 
@@ -56,6 +56,7 @@ Any Software which uses the [AI Horde](#AI-Horde) [API](#API) to provide functio
 # API
 
 The [RESTful](https://en.wikipedia.org/wiki/Representational_state_transfer) interface to an [AI Horde](#AI-Horde). The official one can be found at https://aihorde.net/api.
+
 
 # API key
 
@@ -136,7 +137,7 @@ The most popular open source Generative AI model for text to image operations.
 An open source software capable of providing local [LLM](#LLM) Inference. It provides its own REST API, which allows it to be used by the AI Horde as a (worker)[#Worker]. Newer versions come with a built-in [scribe](#Scribe).
 
 
-# Hordelib
+# hordelib
 
 The wrapper around [comfyUI](comfyUI), turning it into a library which can then be embedded into the official AI Horde [dreamer](#Dreamer)
 
@@ -149,3 +150,7 @@ A [FOSS](#FOSS) local [UI](#UI) for Stable Diffusion inference written in python
 
 [Repository](https://github.com/comfyanonymous/ComfyUI)
 
+
+# LLM
+
+Stands for [Large Language Model](https://en.wikipedia.org/wiki/Large_language_model)
