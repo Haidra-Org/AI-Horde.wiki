@@ -12,7 +12,7 @@ A `Bridge` is a software doing the REST [API](#API) communication between the in
 
 # Worker
 
-A `Worker` is the software using things like PyTorch to do inference for text or images. For example [KoboldAI Client](#KoboldAI-Client) is the worker for a [Scribe](#scribe), while [hordelib](#hordelib) is the worker for a [Dreamer](#dreamer).
+A `Worker` is the software using things like PyTorch to do inference for text or images. For example [KoboldAI Client](#KoboldAI-Client) is the official worker for a [Scribe](#scribe), while [hordelib](#hordelib) is the official worker for a [Dreamer](#dreamer). 
 
 
 # Frontend
