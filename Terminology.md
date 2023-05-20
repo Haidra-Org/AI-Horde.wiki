@@ -328,6 +328,10 @@ A Trained Machine Learning file which contains the information needed by a [work
 
 [Free and Open Sourced Software](https://en.wikipedia.org/wiki/Free_and_open-source_software)
 
+# R2
+
+Cloudflare R2 is an object storage service that the AI Horde uses to store and distribute images, if r2 is set to true in API, AI Horde will return a download link to r2.
+
 # Infrastructure
 
 The servers and software stack under which the AI Horde is running
