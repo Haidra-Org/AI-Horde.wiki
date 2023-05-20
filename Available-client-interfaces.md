@@ -2,7 +2,15 @@
 
 ### Local Executable
 
+#### PC
+
 * [Lucid Creations](https://dbzer0.itch.io/lucid-creations/)
+* [CLI](https://github.com/db0/AI-Horde-CLI)
+
+#### Mobile
+
+* Stable Horde Flutter ([Android](https://play.google.com/store/apps/details?id=com.nicd.stable_horde_flutter), [iOS](https://apps.apple.com/us/app/stable-horde/id1661019639)) (currently not working)
+* Ai Painter ([Android](https://play.google.com/store/apps/details?id=wkygame.ai.all.in.one, [iOS](https://apps.apple.com/hk/app/%E6%A9%9F%E7%95%AB%E5%B8%AB-%E5%B0%88%E6%A5%AD%E7%9A%84ai%E7%B9%AA%E7%95%ABapp/id1644645946))
 
 ### Web Browser
 
@@ -10,10 +18,6 @@
 * [Art Bot](https://tinybots.net/artbot/)
 * [AAAI UI](https://artificial-art.eu/)
 * [Patience.ai](https://www.patience.ai/)
-
-### Mobile App
-
-* Stable Horde Flutter ([Android](https://play.google.com/store/apps/details?id=com.nicd.stable_horde_flutter), [iOS](https://apps.apple.com/us/app/stable-horde/id1661019639)) (currently not working)
 
 ### Bots
 
@@ -28,7 +32,6 @@
 * [Photoshop plugin](https://github.com/grizbil/Auto-Photoshop-StableDiffusion-Plugin)
 
 ### Other
-* [CLI](https://github.com/db0/AI-Horde-CLI)
 * [ROLL-E AI (roblox interface)](https://www.roblox.com/games/11753349926/v1-2-ROLL-E-AI)
 
 
