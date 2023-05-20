@@ -330,7 +330,7 @@ A Trained Machine Learning file which contains the information needed by a [work
 
 # R2
 
-Cloudflare R2 is an object storage service that the AI Horde uses to store and distribute images, if r2 is set to true in API, AI Horde will return a download link to r2.
+Cloudflare R2 is an object storage service that the AI Horde uses to store and distribute images, if R2 is set to true in API, AI Horde will return a download link to R2.
 
 # Infrastructure
 
