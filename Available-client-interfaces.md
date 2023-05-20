@@ -9,10 +9,11 @@
 * [Stable UI](https://aqualxx.github.io/stable-ui/)
 * [Art Bot](https://tinybots.net/artbot/)
 * [AAAI UI](https://artificial-art.eu/)
+* [Patience.ai](https://www.patience.ai/)
 
 ### Mobile App
 
-* Stable Horde Flutter ([Android](https://play.google.com/store/apps/details?id=com.nicd.stable_horde_flutter), [iOS](https://apps.apple.com/us/app/stable-horde/id1661019639))
+* Stable Horde Flutter ([Android](https://play.google.com/store/apps/details?id=com.nicd.stable_horde_flutter), [iOS](https://apps.apple.com/us/app/stable-horde/id1661019639)) (currently not working)
 
 ### Bots
 
