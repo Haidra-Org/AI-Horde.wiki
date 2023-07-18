@@ -1,0 +1,39 @@
+# API
+
+The API Docs for AI Horde are available at the below URL (you can click the header that tells the API Version to view endpoints):  
+https://aihorde.net/api/
+
+you need to set the Client-Agent — which uniquely identifies your integration — to the request headers. the format for Client-Agent is `client_name:version:contact details`, make sure your contact details are correct as we may contact you in case there is an issue with your integration.
+
+some common endpoints you may need are documented below:
+
+* /v2/generate/async
+
+  You can use this endpoint to start the generation of an image.
+
+* /v2/generate/check
+
+  To check the status of a request.
+
+* /v2/generate/status
+
+  To retrieve the generated images. or to delete a request if DELETE http method is used.
+
+you can also look at some of the open source clients in case you need to know how to implement certain functionality.
+
+# Considerations
+
+* If you're developing a paid integration on top of AI Horde, it is okay as long as you give back to the AI Horde by running your own worker, more about that [here](https://dbzer0.com/blog/what-about-paid-services-on-top-of-the-ai-horde/).
+
+* also make sure to use the "n" parameter to request images as requesting every image individually can put unnecessary load on the AI Horde servers.
+
+* it is recommended to convert images you submit to WebP, to reduce the bandwidth usage.
+
+* in case the user cancels the image generation or the program crashes or for any other reason you wouldn't retrieve the image, make sure to cancel the request.
+ 
+# Libraries
+
+[Horde SDK]() - A Python library for AI Horde API
+
+[@zeldafan0225/ai_horde](
+https://github.com/ZeldaFan0225/ai_horde) - An NPM Package
