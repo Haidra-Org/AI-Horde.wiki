@@ -36,6 +36,9 @@ See [Frontend](#Frontend)
 
 A `Bot` is typically an [AI Horde](#AI-Horde) [integration](#integration) that runs on someone else's server, and integrates between a different service and AI Horde. For example a discord bot provides the integration between Discord and AI Horde. A Reddit bot provides the integration between Reddit and AI Horde. Bots typically run as [proxies](#proxy).
 
+# Horde SDK
+
+A Python library for interacting with the AI Horde API, it's goal is to minimize the time required to develop integrations written in Python, it supports Image Generation, Image Captioning and Image Rating.
 
 # Proxy
 
