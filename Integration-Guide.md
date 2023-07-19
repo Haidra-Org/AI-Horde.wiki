@@ -3,9 +3,9 @@
 The API Docs for AI Horde are available at the below URL (you can click the header that tells the API Version to view endpoints):  
 https://aihorde.net/api/
 
-you need to set the Client-Agent — which uniquely identifies your integration — to the request headers. the format for Client-Agent is `client_name:version:contact details`, make sure your contact details are correct as we may contact you in case there is an issue with your integration.
+you need to set the Client-Agent — which uniquely identifies your integration — to the request headers. the format for Client-Agent is `client_name:version:contact_details`, make sure your contact details are correct as we may contact you in case there is an issue with your integration.
 
-some common endpoints you may need are documented below:
+some common endpoints you may need are written below:
 
 * /v2/generate/async
 
