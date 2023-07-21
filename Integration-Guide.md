@@ -21,6 +21,7 @@ some common endpoints you may need are written below:
 
 you can also look at some of the open source clients in case you need to know how to implement certain functionality.
 
+you might need a list of all available models on AI Horde to show your users, in that case you can get the json [here](https://github.com/Haidra-Org/AI-Horde-image-model-reference/blob/main/stable_diffusion.json).
 # Considerations
 
 * If you're developing a paid integration on top of AI Horde, it is okay as long as you give back to the AI Horde by running your own worker, more about that [here](https://dbzer0.com/blog/what-about-paid-services-on-top-of-the-ai-horde/).
