@@ -1,5 +1,3 @@
-`TODO: write about prompts and samplers`
-
 # Prompt
 
 ## Positive Prompt
