@@ -300,12 +300,12 @@ A maintenance due to being [flagged](#flagged) cannot be unset by the owner.
 
 # Paused
 
-A [worker](#worker) [flag](#flag) which specifies the worker from a [malicious actor](#malicious-actor). A paused worker will still think they're receiving jobs, but they are fake. This is a [countermeasure](#countermeasures] against [raids](#raid).
+A [worker](#worker) [flag](#flag) which specifies the worker from a [malicious actor](#malicious-actor). A paused worker will still think they're receiving jobs, but they are fake. This is a [countermeasure](#countermeasures) against [raids](#raid).
 
 
 # Flagged
 
-A user set as flagged will be treated always as [suspicious](#suspicion) and all their workers will be set to [maintenance](#maintenance) which cannot be cleared by their owner. This is a [countermeasure](#countermeasures] against [malicious actors](#malicious-actor).
+A user set as flagged will be treated always as [suspicious](#suspicion) and all their workers will be set to [maintenance](#maintenance) which cannot be cleared by their owner. This is a [countermeasure](#countermeasures) against [malicious actors](#malicious-actor).
 
 
 # Raid
