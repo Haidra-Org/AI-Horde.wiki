@@ -5,6 +5,8 @@ https://aihorde.net/api/
 
 you need to set the Client-Agent — which uniquely identifies your integration — to the request headers. the format for Client-Agent is `client_name:version:contact_details`, make sure your contact details are correct as we may contact you in case there is an issue with your integration.
 
+If you want to use a negative prompt, you need to add it to the prompt, separated by "###" For example, in "cat###black" the positive prompt is "cat" and the negative prompt is "black"
+
 some common endpoints you may need are written below:
 
 * /v2/generate/async
