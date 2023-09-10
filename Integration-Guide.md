@@ -40,3 +40,61 @@ you might need a list of all available models on AI Horde to show your users, in
 
 [@zeldafan0225/ai_horde](
 https://github.com/ZeldaFan0225/ai_horde) - An NPM Package
+
+# Code Snippets
+
+Example scripts to demonstrate usage of the API
+
+## Python
+```py
+import requests
+
+GENERATE_URL = "https://aihorde.net/api/v2/generate/async"
+CHECK_URL = "https://aihorde.net/api/v2/generate/check/"
+STATUS_URL = "https://aihorde.net/api/v2/generate/status/"
+data = {
+    "prompt": "landscape ### blurry",
+    "params": {
+        "cfg_scale": 9,
+        "seed": "42",
+        "sampler_name": "k_euler",
+        "height": 512,
+        "width": 512,
+        "steps": 20,
+        "tiling": False,
+        "karras": True,
+        "clip_skip": 1,
+        "n": 2
+    },
+    "nsfw": True,
+    "censor_nsfw": False,
+    "trusted_workers": True,
+    "models": ["Deliberate"], 
+    "r2": True,
+    "replacement_filter": True,
+    "shared": False,
+    "slow_workers": False,
+    "dry_run": False
+}
+
+headers = {
+    "apikey": "0000000000"
+}
+
+
+response = requests.post(GENERATE_URL, headers=headers, json = data).json()
+
+print(response)
+
+_id = response["id"]
+
+while True:
+    response = requests.get(CHECK_URL + _id, headers = headers).json()
+    print(response)
+    if response["finished"] == data["params"]["n"]:
+        break
+
+response = requests.get(STATUS_URL + _id, headers = headers).json()
+
+print(response)
+```
