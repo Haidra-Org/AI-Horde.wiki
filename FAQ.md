@@ -33,4 +33,8 @@ To request a model, you have two options, either join the discord (if you haven'
 
 ### I want to use the Colab notebook to run a worker but I can't access it, what gives ?
 
-That notebook is not available anymore, instead there is a newer colab notebook for the worker [available here](https://colab.research.google.com/github/db0/Simple-AI-Horde-Colab/blob/main/The_Simple_Stable_Horde_Colab.ipynb)
+That notebook is not available anymore, instead there is a newer colab notebook for the worker [available here](https://colab.research.google.com/github/db0/Simple-AI-Horde-Colab/blob/main/The_Simple_Stable_Horde_Colab.ipynb) (Note - Google has banned colab notebook so it doesn't work anymore)
+
+### I lost my API Key, what do I do ??
+
+If you used oauth to signup, you can use oauth again and it'll change your API key but you will get to keep the kudos. however, if you did not use oauth and are logged in in the discord bot then you can use /login command to recover the key; use /login then click "Save Token" but and it'll show your API key prepopulated in the input field. there is no other way to retrieve the API key.
