@@ -48,6 +48,7 @@ Example scripts to demonstrate usage of the API
 ## Python
 ```py
 import requests
+import time
 
 GENERATE_URL = "https://aihorde.net/api/v2/generate/async"
 CHECK_URL = "https://aihorde.net/api/v2/generate/check/"
@@ -93,6 +94,7 @@ while True:
     print(response)
     if response["finished"] == data["params"]["n"]:
         break
+    time.sleep(2)
 
 response = requests.get(STATUS_URL + _id, headers = headers).json()
 
