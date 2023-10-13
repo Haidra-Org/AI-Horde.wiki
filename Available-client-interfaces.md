@@ -91,6 +91,52 @@ Main features
 * [AAAI UI](https://artificial-art.eu/)
 * [Patience.ai](https://www.patience.ai/)
 
+
+<details>
+<summary>Compare</summary>
+
+Device Accessibility and Setup
+
+| Feature                  | Stable UI  | Art Bot  | AAAI UI  |
+|--------------------------|:----------:|:--------:|:--------:|     
+| Free                     |     ✔️     |    ✔️    |    ✔️    |         
+| Ads (Non-Intrusive)      |     ❌     |    ✔️    |    ❌    |          
+| Ads (Intrusive)          |     ❌     |    ❌    |    ❌    |             
+| Open Sourced             |     ✔️     |    ✔️    |    ✔️    |            
+
+
+Main features                                                                                          
+                                                                                                         
+| Feature                  | Stable UI  | Art Bot  | AAAI UI  | 
+|--------------------------|:----------:|:--------:|:--------:|
+| Txt2Img                  |     ✔️     |    ✔️    |    ✔️    |      
+| Img2Img                  |     ✔️     |    ✔️    |    ✔️    |       
+| ControlNet               |     ✔️     |    ✔️    |    ✔️    |      
+| LoRa                     |     ❌     |    ❌    |    ✔️    |   
+| Inpainting               |     ✔️     |    ✔️    |    ✔️    |    
+| Outpainting              |     ❌     |    ✔️    |    ❌    |      
+| Model Selection          |     ✔️     |    ✔️    |    ✔️    |     
+| Sampler Selection        |     ✔️     |    ✔️    |    ✔️    |    
+| Seed Specification       |     ✔️     |    ✔️    |    ✔️    |    
+| NSFW                     |     ✔️     |    ✔️    |    ✔️    |      
+| Size Customization       |     ✔️     |    ✔️    |    ✔️    |      
+| Post-Processor Selection |     ✔️     |    ✔️    |    ✔️    |      
+| Storing Images to disk   |     ✔️     |    ✔️    |    ✔️    |      
+| Ratings                  |     ✔️     |    ✔️    |    ✔️    |     
+| Image Interrogation (Img2Txt)| ✔️     |    ✔️    |    ❌    |       
+| Sharing links            |     ✔️     |    ✔️    |    ✔️    |       
+| Storing metadata to disk |     ❓      |    ❓    | ✔️        |        
+| Filetype                 |     ❓      |    ❓    |    ❓     |     
+| Multi-Post-Processors    |     ✔️     |    ✔️    |    ✔️    |    
+| Sorting Images           |     ❓      |    ❓    |    ❓     |        
+| Multiple ControlNet      |     ⭕️      |    ⭕️  |    ⭕️     |     
+| Image History            |     ✔️     |    ✔️    |    ✔️    |      
+
+⭕️Unsupported by the AI Horde
+
+
+</details>
+
 ### Bots 
 
 #### Bots (Discord)
@@ -122,7 +168,7 @@ Main features
 
 ### Feature Comparison
 
-Note this does not compare all clients but provides an overview of: Lucid Creations, Stable UI , Art Bot, AAAI UI, Stable Horde Flutter, and A1111 Client. For individual platform comparisons, see the appropriate sections [Mobile (Android)](#Mobile-Android)
+Note this does not compare all clients but provides an overview of: Lucid Creations, Stable UI , Art Bot, AAAI UI, Stable Horde Flutter, and A1111 Client. For individual platform comparisons, see the appropriate sections such as [Mobile (Android)](#Mobile-Android)
 
 
 #### Device Accessibility and Setup
