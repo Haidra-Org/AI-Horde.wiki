@@ -19,6 +19,7 @@ This page outlines the available client interfaces for using stablehorde, and co
 
 * [Ai Painter](https://play.google.com/store/apps/details?id=wkygame.ai.all.in.one)
 * [Skaya - AI Art Generator](https://play.google.com/store/apps/details?id=com.skyfoster.skaya)
+* [OpenStableDiffusion](https://play.google.com/store/apps/details?id=com.openstablediffusion)
 
 You may also wish to consider the below options 
 * (Outdated?) [Stable Horde Flutter](https://play.google.com/store/apps/details?id=com.nicd.stable_horde_flutter)
@@ -66,10 +67,7 @@ Main features
 | Filetype                 |     ❓      |    ❓    |    ❓     |          ❓          |      ❓     |    ❓|
 | Multi-Post-Processors    |     ✔️     |    ✔️    |    ✔️    |          ❓          |      ❓    |    ❓|
 | Sorting Images           |     ❓      |    ❓    |    ❓     |          ❓          |      ❓    |    ❓|
-| Multiple ControlNet      |     ⭕️      |    ⭕️    |    ⭕️     |          ⭕️       |      ⭕️    |    ⭕️|
 | Image History            |     ✔️     |    ✔️    |    ✔️    |          ✔️         |      ✔️    |    ✔️|
-
-⭕️Unsupported by the AI Horde
 
 🔹Can't be disabled
 
@@ -82,7 +80,50 @@ Main features
 
 * [Ai Painter](https://apps.apple.com/hk/app/%E6%A9%9F%E7%95%AB%E5%B8%AB-%E5%B0%88%E6%A5%AD%E7%9A%84ai%E7%B9%AA%E7%95%ABapp/id1644645946)
 * (currently not working) [Stable Horde Flutter](https://apps.apple.com/us/app/stable-horde/id1661019639)
+* [aislingeach](https://github.com/amiantos/aislingeach)
 
+<details>
+<summary>Compare</summary>
+
+Device Accessibility and Setup
+
+| Feature                  | Stable UI  | Art Bot  | AAAI UI  | Ai Painter | Stable Horde Flutter | aislingeach |
+|--------------------------|:----------:|:--------:|:--------:|:----------:|:--------------------:|:-----------:|       
+| Free                     |     ✔️     |    ✔️    |    ✔️   |    ❓     |            ❓         |      ❓     |  
+| Available in browser     |     ✔️     |    ✔️    |    ✔️   |    ❌    |            ❌        |      ❌     |             
+| Ads (Non-Intrusive)      |     ❌     |    ✔️    |    ❌   |    ❓     |            ❓         |      ❓     |           
+| Ads (Intrusive)          |     ❌     |    ❌    |    ❌   |    ❓     |            ❓         |      ❓     | 
+| Open Sourced             |     ✔️     |    ✔️    |    ✔️   |    ❓     |            ❓         |      ❓     | 
+
+
+Main features                                                                                          
+                                                                                                         
+| Feature                  | Stable UI  | Art Bot  | AAAI UI  | Ai Painter | Stable Horde Flutter | aislingeach |
+|--------------------------|:----------:|:--------:|:--------:|:----------:|:--------------------:|:-----------:|  
+| Txt2Img                  |     ✔️     |    ✔️    |    ✔️   |    ✔️     |            ✔️        |      ❓     |       
+| Img2Img                  |     ✔️     |    ✔️    |    ✔️   |    ✔️     |            ✔️        |      ❓     | 
+| ControlNet               |     ✔️     |    ✔️    |    ✔️   |    ✔️     |            ✔️        |      ❓     | 
+| LoRa                     |     ❌     |    ❌    |    ✔️   |    ❌     |            ❓         |      ❓     | 
+| Inpainting               |     ✔️     |    ✔️    |    ✔️   |    ✔️     |            ❓         |      ❓     | 
+| Outpainting              |     ❌     |    ✔️    |    ❌   |    ✔️     |            ❓         |      ❓     | 
+| Model Selection          |     ✔️     |    ✔️    |    ✔️   |    ✔️     |            ✔️        |      ❓     | 
+| Sampler Selection        |     ✔️     |    ✔️    |    ✔️   |    ✔️     |            ❓         |      ❓     | 
+| Seed Specification       |     ✔️     |    ✔️    |    ✔️   |    ✔️     |            ✔️        |      ❓     | 
+| NSFW                     |     ✔️     |    ✔️    |    ✔️   |    ❓      |            ✔️        |      ❓     | 
+| Size Customization       |     ✔️     |    ✔️    |    ✔️   |    ✔️     |            ❓         |      ❓     | 
+| Post-Processor Selection |     ✔️     |    ✔️    |    ✔️   |    ✔️     |            ✔️        |      ❓     | 
+| Storing Images to disk   |     ✔️     |    ✔️    |    ✔️   |    ✔️     |            ✔️        |      ❓     | 
+| Ratings                  |     ✔️     |    ✔️    |    ✔️   |    ❌     |            ❓         |      ❓     | 
+| Image Interrogation (Img2Txt)| ✔️     |    ✔️    |    ❌   |    ❌     |            ❓         |      ❓     | 
+| Sharing links            |     ✔️     |    ✔️    |    ✔️   |    ❌     |            ❓         |      ❓     | 
+| Storing metadata to disk |     ❓      |    ❓    |    ✔️   |    ❌     |            ❓         |      ❓     | 
+| Filetype                 |     ❓      |    ❓    |    ❓    |    ❓     |            ❓         |      ❓     | 
+| Multi-Post-Processors    |     ✔️     |    ✔️    |    ✔️   |    ❓     |            ❓         |      ❓     |     
+| Sorting Images           |     ❓      |    ❓    |    ❓    |    ❓     |            ❓         |      ❓     |   
+| Image History            |     ✔️     |    ✔️    |    ✔️   |    ✔️     |            ✔️        |      ❓     |      
+
+
+</details>
 
 ### Web Browser
 
@@ -90,49 +131,48 @@ Main features
 * [Art Bot](https://tinybots.net/artbot/)
 * [AAAI UI](https://artificial-art.eu/)
 * [Patience.ai](https://www.patience.ai/)
-
+* [BreadImagine](https://imagine.breadtm.xyz/)
 
 <details>
 <summary>Compare</summary>
 
 Device Accessibility and Setup
 
-| Feature                  | Stable UI  | Art Bot  | AAAI UI  |
-|--------------------------|:----------:|:--------:|:--------:|     
-| Free                     |     ✔️     |    ✔️    |    ✔️    |         
-| Ads (Non-Intrusive)      |     ❌     |    ✔️    |    ❌    |          
-| Ads (Intrusive)          |     ❌     |    ❌    |    ❌    |             
-| Open Sourced             |     ✔️     |    ✔️    |    ✔️    |            
+| Feature                  | Stable UI  | Art Bot  | AAAI UI  | Patience.ai | BreadImagine |
+|--------------------------|:----------:|:--------:|:--------:|:----------:|:-------------:|      
+| Free                     |     ✔️     |    ✔️    |    ✔️   |     ❓     |       ❓      |         
+| Ads (Non-Intrusive)      |     ❌     |    ✔️    |    ❌   |     ❓     |       ❓      |           
+| Ads (Intrusive)          |     ❌     |    ❌    |    ❌   |     ❓     |       ❓      |  
+| Open Sourced             |     ✔️     |    ✔️    |    ✔️   |     ❓     |       ❓      |   
 
 
 Main features                                                                                          
                                                                                                          
-| Feature                  | Stable UI  | Art Bot  | AAAI UI  | 
-|--------------------------|:----------:|:--------:|:--------:|
-| Txt2Img                  |     ✔️     |    ✔️    |    ✔️    |      
-| Img2Img                  |     ✔️     |    ✔️    |    ✔️    |       
-| ControlNet               |     ✔️     |    ✔️    |    ✔️    |      
-| LoRa                     |     ❌     |    ❌    |    ✔️    |   
-| Inpainting               |     ✔️     |    ✔️    |    ✔️    |    
-| Outpainting              |     ❌     |    ✔️    |    ❌    |      
-| Model Selection          |     ✔️     |    ✔️    |    ✔️    |     
-| Sampler Selection        |     ✔️     |    ✔️    |    ✔️    |    
-| Seed Specification       |     ✔️     |    ✔️    |    ✔️    |    
-| NSFW                     |     ✔️     |    ✔️    |    ✔️    |      
-| Size Customization       |     ✔️     |    ✔️    |    ✔️    |      
-| Post-Processor Selection |     ✔️     |    ✔️    |    ✔️    |      
-| Storing Images to disk   |     ✔️     |    ✔️    |    ✔️    |      
-| Ratings                  |     ✔️     |    ✔️    |    ✔️    |     
-| Image Interrogation (Img2Txt)| ✔️     |    ✔️    |    ❌    |       
-| Sharing links            |     ✔️     |    ✔️    |    ✔️    |       
-| Storing metadata to disk |     ❓      |    ❓    | ✔️        |        
-| Filetype                 |     ❓      |    ❓    |    ❓     |     
-| Multi-Post-Processors    |     ✔️     |    ✔️    |    ✔️    |    
-| Sorting Images           |     ❓      |    ❓    |    ❓     |        
-| Multiple ControlNet      |     ⭕️      |    ⭕️  |    ⭕️     |     
-| Image History            |     ✔️     |    ✔️    |    ✔️    |      
+| Feature                  | Stable UI  | Art Bot  | AAAI UI  | Patience.ai | BreadImagine |
+|--------------------------|:----------:|:--------:|:--------:|:----------:|:-------------:|    
+| Txt2Img                  |     ✔️     |    ✔️    |    ✔️   |     ❓     |       ❓      |        
+| Img2Img                  |     ✔️     |    ✔️    |    ✔️   |     ❓     |       ❓      | 
+| ControlNet               |     ✔️     |    ✔️    |    ✔️   |     ❓     |       ❓      | 
+| LoRa                     |     ❌     |    ❌    |    ✔️   |     ❓     |       ❓      | 
+| Inpainting               |     ✔️     |    ✔️    |    ✔️   |     ❓     |       ❓      |  
+| Outpainting              |     ❌     |    ✔️    |    ❌   |     ❓     |       ❓      | 
+| Model Selection          |     ✔️     |    ✔️    |    ✔️   |     ❓     |       ❓      | 
+| Sampler Selection        |     ✔️     |    ✔️    |    ✔️   |     ❓     |       ❓      | 
+| Seed Specification       |     ✔️     |    ✔️    |    ✔️   |     ❓     |       ❓      | 
+| NSFW                     |     ✔️     |    ✔️    |    ✔️   |     ❓     |       ❓      | 
+| Size Customization       |     ✔️     |    ✔️    |    ✔️   |     ❓     |       ❓      | 
+| Post-Processor Selection |     ✔️     |    ✔️    |    ✔️   |     ❓     |       ❓      | 
+| Storing Images to disk   |     ✔️     |    ✔️    |    ✔️   |     ❓     |       ❓      | 
+| Ratings                  |     ✔️     |    ✔️    |    ✔️   |     ❓     |       ❓      | 
+| Image Interrogation (Img2Txt)| ✔️     |    ✔️    |    ❌   |     ❓     |       ❓      | 
+| Sharing links            |     ✔️     |    ✔️    |    ✔️   |     ❓     |       ❓      | 
+| Storing metadata to disk |     ❓      |    ❓    |    ✔️   |     ❓     |       ❓      | 
+| Filetype                 |     ❓      |    ❓    |    ❓    |     ❓     |       ❓      | 
+| Multi-Post-Processors    |     ✔️     |    ✔️    |    ✔️   |     ❓     |       ❓      |  
+| Sorting Images           |     ❓      |    ❓    |    ❓    |     ❓     |       ❓      |     
+| Image History            |     ✔️     |    ✔️    |    ✔️   |     ❓     |       ❓      |      
 
-⭕️Unsupported by the AI Horde
+
 
 
 </details>
