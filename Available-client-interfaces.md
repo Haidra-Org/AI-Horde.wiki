@@ -130,7 +130,6 @@ Main features
 * [Stable UI](https://aqualxx.github.io/stable-ui/)
 * [Art Bot](https://tinybots.net/artbot/)
 * [AAAI UI](https://artificial-art.eu/)
-* [Patience.ai](https://www.patience.ai/)
 * [BreadImagine](https://imagine.breadtm.xyz/)
 
 <details>
@@ -138,39 +137,39 @@ Main features
 
 Device Accessibility and Setup
 
-| Feature                  | Stable UI  | Art Bot  | AAAI UI  | Patience.ai | BreadImagine |
-|--------------------------|:----------:|:--------:|:--------:|:----------:|:-------------:|      
-| Free                     |     ✔️     |    ✔️    |    ✔️   |     ❓     |       ❓      |         
-| Ads (Non-Intrusive)      |     ❌     |    ✔️    |    ❌   |     ❓     |       ❓      |           
-| Ads (Intrusive)          |     ❌     |    ❌    |    ❌   |     ❓     |       ❓      |  
-| Open Sourced             |     ✔️     |    ✔️    |    ✔️   |     ❓     |       ❓      |   
+| Feature                  | Stable UI  | Art Bot  | AAAI UI  | BreadImagine |
+|--------------------------|:----------:|:--------:|:--------:|:------------:|      
+| Free                     |     ✔️     |    ✔️    |    ✔️   |     ❓     |
+| Ads (Non-Intrusive)      |     ❌     |    ✔️    |    ❌   |     ❓     |    
+| Ads (Intrusive)          |     ❌     |    ❌    |    ❌   |     ❓     |
+| Open Sourced             |     ✔️     |    ✔️    |    ✔️   |     ❓     |
 
 
 Main features                                                                                          
                                                                                                          
-| Feature                  | Stable UI  | Art Bot  | AAAI UI  | Patience.ai | BreadImagine |
-|--------------------------|:----------:|:--------:|:--------:|:----------:|:-------------:|    
-| Txt2Img                  |     ✔️     |    ✔️    |    ✔️   |     ❓     |       ❓      |        
-| Img2Img                  |     ✔️     |    ✔️    |    ✔️   |     ❓     |       ❓      | 
-| ControlNet               |     ✔️     |    ✔️    |    ✔️   |     ❓     |       ❓      | 
-| LoRa                     |     ❌     |    ❌    |    ✔️   |     ❓     |       ❓      | 
-| Inpainting               |     ✔️     |    ✔️    |    ✔️   |     ❓     |       ❓      |  
-| Outpainting              |     ❌     |    ✔️    |    ❌   |     ❓     |       ❓      | 
-| Model Selection          |     ✔️     |    ✔️    |    ✔️   |     ❓     |       ❓      | 
-| Sampler Selection        |     ✔️     |    ✔️    |    ✔️   |     ❓     |       ❓      | 
-| Seed Specification       |     ✔️     |    ✔️    |    ✔️   |     ❓     |       ❓      | 
-| NSFW                     |     ✔️     |    ✔️    |    ✔️   |     ❓     |       ❓      | 
-| Size Customization       |     ✔️     |    ✔️    |    ✔️   |     ❓     |       ❓      | 
-| Post-Processor Selection |     ✔️     |    ✔️    |    ✔️   |     ❓     |       ❓      | 
-| Storing Images to disk   |     ✔️     |    ✔️    |    ✔️   |     ❓     |       ❓      | 
-| Ratings                  |     ✔️     |    ✔️    |    ✔️   |     ❓     |       ❓      | 
-| Image Interrogation (Img2Txt)| ✔️     |    ✔️    |    ❌   |     ❓     |       ❓      | 
-| Sharing links            |     ✔️     |    ✔️    |    ✔️   |     ❓     |       ❓      | 
-| Storing metadata to disk |     ❓      |    ❓    |    ✔️   |     ❓     |       ❓      | 
-| Filetype                 |     ❓      |    ❓    |    ❓    |     ❓     |       ❓      | 
-| Multi-Post-Processors    |     ✔️     |    ✔️    |    ✔️   |     ❓     |       ❓      |  
-| Sorting Images           |     ❓      |    ❓    |    ❓    |     ❓     |       ❓      |     
-| Image History            |     ✔️     |    ✔️    |    ✔️   |     ❓     |       ❓      |      
+| Feature                  | Stable UI  | Art Bot  | AAAI UI  | BreadImagine |
+|--------------------------|:----------:|:--------:|:--------:|:-------------:|    
+| Txt2Img                  |     ✔️     |    ✔️    |    ✔️   |       ❓      |        
+| Img2Img                  |     ✔️     |    ✔️    |    ✔️   |       ❓      | 
+| ControlNet               |     ✔️     |    ✔️    |    ✔️   |       ❓      | 
+| LoRa                     |     ❌     |    ❌    |    ✔️   |       ❓      | 
+| Inpainting               |     ✔️     |    ✔️    |    ✔️   |       ❓      |  
+| Outpainting              |     ❌     |    ✔️    |    ❌   |       ❓      | 
+| Model Selection          |     ✔️     |    ✔️    |    ✔️   |       ❓      | 
+| Sampler Selection        |     ✔️     |    ✔️    |    ✔️   |       ❓      | 
+| Seed Specification       |     ✔️     |    ✔️    |    ✔️   |       ❓      | 
+| NSFW                     |     ✔️     |    ✔️    |    ✔️   |       ❓      | 
+| Size Customization       |     ✔️     |    ✔️    |    ✔️   |       ❓      | 
+| Post-Processor Selection |     ✔️     |    ✔️    |    ✔️   |       ❓      | 
+| Storing Images to disk   |     ✔️     |    ✔️    |    ✔️   |       ❓      | 
+| Ratings                  |     ✔️     |    ✔️    |    ✔️   |       ❓      | 
+| Image Interrogation (Img2Txt)| ✔️     |    ✔️    |    ❌   |       ❓      | 
+| Sharing links            |     ✔️     |    ✔️    |    ✔️   |       ❓      | 
+| Storing metadata to disk |     ❓     |    ❓    |    ✔️   |       ❓      | 
+| Filetype                 |     ❓     |    ❓    |    ❓   |       ❓      | 
+| Multi-Post-Processors    |     ✔️     |    ✔️    |    ✔️   |       ❓      |  
+| Sorting Images           |     ❓     |    ❓    |    ❓   |       ❓      |     
+| Image History            |     ✔️     |    ✔️    |    ✔️   |       ❓      |      
 
 
 
