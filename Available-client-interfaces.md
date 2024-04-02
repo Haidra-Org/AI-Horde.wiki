@@ -27,7 +27,7 @@ You may also wish to consider the below options
 * (Killed by Google) ~~[Stable Horde Flutter](https://play.google.com/store/apps/details?id=com.nicd.stable_horde_flutter)~~
 * (Not installable) [Stable UI](https://aqualxx.github.io/stable-ui/)
 * (Not installable) [AAAI UI](https://artificial-art.eu/)
-* (PWA Not installable) [Art Bot](https://tinybots.net/artbot/)
+* (PWA) [Art Bot](https://tinybots.net/artbot/)
 
 
 <details>
