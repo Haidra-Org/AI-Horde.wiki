@@ -14,15 +14,17 @@ This page outlines the available client interfaces for using stablehorde, and co
 
 * [Lucid Creations](https://dbzer0.itch.io/lucid-creations/)
 * [CLI](https://github.com/db0/AI-Horde-CLI)
+* [Stable Diffusion Deluxe](https://stablediffusiondeluxe.com)
 
 #### Mobile (Android)
 
 * [Ai Painter](https://play.google.com/store/apps/details?id=wkygame.ai.all.in.one)
 * [Skaya - AI Art Generator](https://play.google.com/store/apps/details?id=com.skyfoster.skaya)
 * [OpenStableDiffusion](https://play.google.com/store/apps/details?id=com.openstablediffusion)
+* [AIRIS](https://play.google.com/store/apps/details?id=org.omnesia.horde)
 
 You may also wish to consider the below options 
-* (Outdated?) [Stable Horde Flutter](https://play.google.com/store/apps/details?id=com.nicd.stable_horde_flutter)
+* (Killed by Google) ~~[Stable Horde Flutter](https://play.google.com/store/apps/details?id=com.nicd.stable_horde_flutter)~~
 * (Not installable) [Stable UI](https://aqualxx.github.io/stable-ui/)
 * (Not installable) [AAAI UI](https://artificial-art.eu/)
 * (PWA Not installable) [Art Bot](https://tinybots.net/artbot/)
@@ -33,7 +35,7 @@ You may also wish to consider the below options
 
 Device Accessibility and Setup
 
-| Feature                  | Stable UI  | Art Bot  | AAAI UI  | Stable Horde Flutter  | AI Painter | Skaya |
+| Feature                  | Stable UI  | Art Bot  | AAAI UI  | ~~Stable Horde Flutter~~  | AI Painter | Skaya |
 |--------------------------|:----------:|:--------:|:--------:|:---------------------:|:----------:|:-----:|
 | Local Executable         |     ❌     |    ❌    |    ❌    |           ❌        |      ✔️    |    ✔️|   
 | Available in browser     |     ✔️     |    ✔️    |    ✔️    |           ❌        |      ❌    |    ❌|     
@@ -45,7 +47,7 @@ Device Accessibility and Setup
 
 Main features                                                                                          
                                                                                                          
-| Feature                  | Stable UI  | Art Bot  | AAAI UI  | Stable Horde Flutter  | AI Painter | Skaya |
+| Feature                  | Stable UI  | Art Bot  | AAAI UI  | ~~Stable Horde Flutter~~  | AI Painter | Skaya |
 |--------------------------|:----------:|:--------:|:--------:|:---------------------:|:----------:|:-----:|
 | Txt2Img                  |     ✔️     |    ✔️    |    ✔️    |          ✔️         |      ✔️    |    ✔️|
 | Img2Img                  |     ✔️     |    ✔️    |    ✔️    |          ✔️         |      ✔️    |    ⚠|
@@ -79,7 +81,7 @@ Main features
 #### Mobile (Ios)
 
 * [Ai Painter](https://apps.apple.com/hk/app/%E6%A9%9F%E7%95%AB%E5%B8%AB-%E5%B0%88%E6%A5%AD%E7%9A%84ai%E7%B9%AA%E7%95%ABapp/id1644645946)
-* (currently not working) [Stable Horde Flutter](https://apps.apple.com/us/app/stable-horde/id1661019639)
+* (currently not working) ~~[Stable Horde Flutter](https://apps.apple.com/us/app/stable-horde/id1661019639)~~
 * [aislingeach](https://github.com/amiantos/aislingeach)
 
 <details>
@@ -87,7 +89,7 @@ Main features
 
 Device Accessibility and Setup
 
-| Feature                  | Stable UI  | Art Bot  | AAAI UI  | Ai Painter | Stable Horde Flutter | aislingeach |
+| Feature                  | Stable UI  | Art Bot  | AAAI UI  | Ai Painter | ~~Stable Horde Flutter~~ | aislingeach |
 |--------------------------|:----------:|:--------:|:--------:|:----------:|:--------------------:|:-----------:|       
 | Free                     |     ✔️     |    ✔️    |    ✔️   |    ❓     |            ❓         |      ❓     |  
 | Available in browser     |     ✔️     |    ✔️    |    ✔️   |    ❌    |            ❌        |      ❌     |             
@@ -98,7 +100,7 @@ Device Accessibility and Setup
 
 Main features                                                                                          
                                                                                                          
-| Feature                  | Stable UI  | Art Bot  | AAAI UI  | Ai Painter | Stable Horde Flutter | aislingeach |
+| Feature                  | Stable UI  | Art Bot  | AAAI UI  | Ai Painter | ~~Stable Horde Flutter~~ | aislingeach |
 |--------------------------|:----------:|:--------:|:--------:|:----------:|:--------------------:|:-----------:|  
 | Txt2Img                  |     ✔️     |    ✔️    |    ✔️   |    ✔️     |            ✔️        |      ❓     |       
 | Img2Img                  |     ✔️     |    ✔️    |    ✔️   |    ✔️     |            ✔️        |      ❓     | 
@@ -131,6 +133,8 @@ Main features
 * [Art Bot](https://tinybots.net/artbot/)
 * [AAAI UI](https://artificial-art.eu/)
 * [BreadImagine](https://imagine.breadtm.xyz/)
+* [horde-ng](https://horde-ng.org)
+* [Aibrush](https://aibrush.art)
 
 <details>
 <summary>Compare</summary>
