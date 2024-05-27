@@ -267,6 +267,7 @@ Note this does not compare all clients but provides an overview of: Lucid Creati
 ### Local Executable
 
 * [KoboldAI Client](https://koboldai.org)
+* [SillyTavern](https://docs.sillytavern.app/) 
 
 ### Web Browser
 
