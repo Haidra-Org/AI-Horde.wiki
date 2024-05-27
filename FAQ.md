@@ -1,23 +1,29 @@
 ### Why do my images turn out distorted and noisy or abstract/broken ?
 
-you're probably using too many weights in your prompt/negative prompt, e.g. (words or sentences within parenthesis) or (weighted like this:1.1); they make the AI pay more attention to those parts of your prompt, however, using too many of them can confuse the AI and it will most likely result in a strange, abstract or broken image (similar to too high CFG scale).
+You're probably using too many weights in your prompt/negative prompt, e.g. (words or sentences within parenthesis) or (weighted like this:1.1); they make the AI pay more attention to those parts of your prompt, however, using too many of them can confuse the AI and it will most likely result in a strange, abstract or broken image (similar to too high CFG scale).
+
+Additionally, **use clip skip 2 on pony models**! See also "[What is score_9 and how to use it in Pony Diffusion](https://civitai.com/articles/4248/what-is-score9-and-how-to-use-it-in-pony-diffusion)" for more Pony-specific details. 
 
 
-Note: they don't work the same way as the do in AUTOMATIC1111, hence why the results are different
+Note: Prompt weights don't work the same way as the do in AUTOMATIC1111, hence why the results are different
 
 ### I'm running a Worker but I'm only getting half of the kudos, why is that ?
 
-You will get the rest of them when you become trusted. you can become trusted by running the worker for a few days (e.g. by doing a specific number of jobs, the exact number is not known but you should get it after around 1 day).  
+You will get the rest of them when you become trusted. you can become trusted by running the worker for a few days (e.g. by doing a specific number of jobs, the exact number is not known but you should get it after around 1 week of runtime).
 
-### how do I claim kudos that someone gifted me on the Discord server ?
+### How do I claim kudos that someone gifted me on the Discord server ?
 
-type /login in any channel and click "Save Token", then enter your API key. 
+Type `/login` in any channel and click "Save Token", then enter your API key. 
 
-don't worry about the warning saying not to enter passwords; it's perfectly safe as long as you're on the official AI Horde server (which can be found in the Getting Started page).
+Don't worry about the warning saying not to enter passwords; it's perfectly safe as long as you're on the official AI Horde server (which can be found in the Getting Started page).
 
-if there is no "Save Token" button, it's most likely because you're using an old version of Discord; update it.
+If there is no "Save Token" button, it's most likely because you're using an old version of Discord; update it.
 
-### When I'm rating images, Why do I get images that tell me to rate the image an specific number ? is someone hijacking the ratings ?
+### "The GPU worker was unable to complete this request. Try again? (Error code: X)"
+
+This typically means that your request has been flagged for being possible CSAM. You can retry the request and/or change the prompt. Also, low step sizes, a vague prompt, low guidance/CFG, or high CLIP skip can cause this to trigger. Alternatively, this can mean that you have NSFW generations disabled in your frontend. Either enable them or change your prompt to be SFW. 
+
+### When I'm rating images, Why do I get images that tell me to rate the image an specific number ? Is someone hijacking the ratings ?
 
 No, what you're seeing is the CAPTCHA AI Horde uses to protect from botting and abuse, just rate it as the image says.
 
