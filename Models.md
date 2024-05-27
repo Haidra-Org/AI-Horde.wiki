@@ -2,6 +2,9 @@
 
 ## Stable Diffusion 1.5
 This is definitely not the best model, but it's a good place to start, you'll need to use words like "highly detailed", "masterpiece", " 8k", " best quality" etc. to get anything decent and even then it's not as good as finetuned models, one thing it can do well however, is imitating artists, so for example you can say "in the style of Vincent van gogh" to get the image in the said artist's style, you can get a list of artists that SD recognizes on [this website](https://www.urania.ai/top-sd-artists), you can also prompt for specific art styles, for example, "oil painting", "digital art".
+## ICBINP - I Can't Believe It's Not Photography
+One of the best models for general realism. Good at people, can generate many realistic items and landscapes if prompted. Often one of the most hosted models, so it will be fast compared to other models.
+
 
 ## Openjourney/Midjourney
 
@@ -24,8 +27,11 @@ Anything v3 is an anime-focused model finetuned from leaked NovelAI model, Stabl
 
 ## Rev Animated
 
-the CivitAI page has most of the prompting information. it can work with very short prompts, and is great for landscapes and fantasy.
+The CivitAI page has most of the prompting information. it can work with very short prompts, and is great for landscapes and fantasy.
 
+## Pony Diffusion XL
+
+Pony Diffusion can be incredibly powerful, but requires some prompt engineering to get right. ***If you are getting blurry images with blobs of color, use CLIP skip 2***. This is one of the most common mistakes, and it is fairly easy to fix. Additionally, see "[What is score_9 and how to use it in Pony Diffusion](https://civitai.com/articles/4248/what-is-score9-and-how-to-use-it-in-pony-diffusion)" for more explanation on the `score` tags. LoRAs can also improve results. For a start, try "[Styles for Pony Diffusion V6 XL (Not Artists styles)](https://civitai.com/models/264290?modelVersionId=450029)". 
 
 # Models currently available in Stable Horde
 
