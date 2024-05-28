@@ -38,22 +38,22 @@ To request a model, you have two options, either join the discord (if you haven'
 
 That notebook is not available anymore, instead there is a newer Colab notebook for the worker [available here](https://colab.research.google.com/github/db0/Simple-AI-Horde-Colab/blob/main/The_Simple_Stable_Horde_Colab.ipynb) (Note - Google has banned colab notebook so it doesn't work anymore)
 
-Instead, [Kaggle](https://www.kaggle.com/) provides very similar functionality in terms of hosting Workers. The [Kaggle Notebook Worker](https://discord.com/channels/781145214752129095/1181748773920178246) thread provides more details. As of 5/27/24, the current Kaggle worker notebook can be downloaded [here](https://discord.com/channels/781145214752129095/1181748773920178246/1240625865898070196). Add your API Key, set a worker name, select [models](https://github.com/Haidra-Org/AI-Horde/wiki/Models), select "GPU T4 x2" from the accelerators, and press run all. 
+Instead, [Kaggle](https://www.kaggle.com/) provides very similar functionality in terms of hosting Workers for free. The [Kaggle Notebook Worker](https://discord.com/channels/781145214752129095/1181748773920178246) thread provides more details. As of 5/27/24, the current Kaggle worker notebook can be downloaded [here](https://discord.com/channels/781145214752129095/1181748773920178246/1240625865898070196). Add your API Key, set a worker name, select [models](https://github.com/Haidra-Org/AI-Horde/wiki/Models), select "GPU T4 x2" from the accelerators, and press run all. 
 
 **NOTE**: Kaggle has several limits. Firstly, it has a limit on how long your worker can run. Notebooks can only run for 12 hours at a time. Additionally, after about an hour of inactivity, the notebook might be stopped. This is inconsistent, and people have reported it happening from anywhere between 30 minutes and several hours. Finally, Kaggle has a limit on how many hours an accelerator (GPU or TPU) can be used. This limit is currently 30 hours per week.
 
 ### I lost my API Key, what do I do?
 
-If you used oauth to signup, you can use oauth again and it'll change your API key but you will get to keep the kudos. however, if you did not use oauth and are logged in in the discord bot then you can use /login command to recover the key; use /login then click "Save Token" but and it'll show your API key prepopulated in the input field. There is no other way to retrieve the API key. Make sure to save it securely. 
+If you used oauth to signup, you can use oauth again and it'll change your API key but you will get to keep the kudos. however, if you did not use oauth and are logged in in the discord bot then you can use `/login` command to recover the key; use `/login` then click "Save Token" but and it'll show your API key prepopulated in the input field. There is no other way to retrieve the API key. Make sure to save it securely. 
 
 ### I want Kudos!
 
-Kudos can be earned in several ways. The best and fastest way is to [set up a worker](https://github.com/Haidra-Org/AI-Horde/blob/main/README_StableHorde.md#joining-the-horde). However, not everyone has a GPU. Instead, you can use Kaggle, as mentioned above.  
+Kudos can be earned in several ways. The best and fastest way is to [set up a worker](https://github.com/Haidra-Org/AI-Horde/blob/main/README_StableHorde.md#joining-the-horde). However, not everyone has a GPU. Kaggle, as mentioned above, can also be used to host workers for free. Runpod, Vast, and Paperspace can be options for running the [Docker](https://discord.com/channels/781145214752129095/1153279931724353606) image, although these are paid services.  
 
 You can also earn Kudos by sharing your art in the [Discord](https://discord.gg/3DxrhksKzn). People are very generous with their Kudos, and can give you lots of Kudos for a good image.   
 
-[Parties](https://discord.com/channels/781145214752129095/1190551102874198066) are another way to earn Kudos. In a party, the host pays for all generations and even gives you kudos for participating.   
+[Parties](https://discord.com/channels/781145214752129095/1190551102874198066) are another way to earn Kudos. In a party, the host pays for all generations and even gives you Kudos for participating.   
 
-Additionally, many people will give you kudos if you ask. Some have [millions or even billions](https://aqualxx.github.io/Horde-Overseer/) of kudos and oftentimes, they'll give them away.  
+Additionally, many people will give you Kudos if you simply ask. Some have [millions or even billions](https://aqualxx.github.io/Horde-Overseer/) of kudos and oftentimes, they'll give them away.  
 
 Finally, you can rate images. Some frontends have this feature, some don't. [Artbot](https://tinybots.net/artbot/rate), for example, does.   
