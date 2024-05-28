@@ -48,7 +48,7 @@ If you used oauth to signup, you can use oauth again and it'll change your API k
 
 ### I want Kudos!
 
-Kudos can be earned in several ways. The best and fastest way is to [set up a worker](https://github.com/Haidra-Org/AI-Horde/blob/main/README_StableHorde.md#joining-the-horde). However, not everyone has a GPU. Kaggle, as mentioned above, can also be used to host workers for free. Runpod, Vast, and Paperspace can be options for running the [Docker](https://discord.com/channels/781145214752129095/1153279931724353606) image, although these are paid services.  
+Kudos can be earned in several ways. The best and fastest way is to [set up a worker](https://github.com/Haidra-Org/AI-Horde/blob/main/README_StableHorde.md#joining-the-horde). However, not everyone has a GPU. Kaggle, as mentioned above, can also be used to host workers for free. Services like Runpod, Vast, and Paperspace can be options for running the [Docker](https://discord.com/channels/781145214752129095/1153279931724353606) image, although these are paid services.  
 
 You can also earn Kudos by sharing your art in the [Discord](https://discord.gg/3DxrhksKzn). People are very generous with their Kudos, and can give you lots of Kudos for a good image.   
 
