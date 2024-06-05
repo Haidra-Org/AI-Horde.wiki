@@ -2,8 +2,6 @@ Hosting a model on Horde using the excellent Aphrodite engine is the most effici
 
 These instructions are for linux. If you're on Windows, feel free to provide the necessary instructions
 
-# Install Aphrodite
-
 The installation is fairly straightforward. With a terminal open, go to a folder where you'd like Aphrodite installed, then
 
 ```bash
