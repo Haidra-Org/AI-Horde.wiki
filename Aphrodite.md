@@ -7,15 +7,21 @@ The installation is fairly straightforward. With a terminal open, go to a folder
 ```bash
 python -m venv venv
 source venv/bin/activate
-pip install aphrodite-engine
+python -m pip install -U aphrodite-engine --extra-index-url https://downloads.pygmalion.chat
 ```
 
 That's it. Aphrodite is now installed. You can run it with the relevant parameters which will automatically download the model you specify and serve it on the port expected by the KoboldAI bridge
 
-The below example will serve the Llama-3-8B instruct model
+The below example will serve the Llama-3-8B instruct model on a RTX 4090
 
 ```bash
-python -m aphrodite.endpoints.openai.api_server --model Undi95/Meta-Llama-3-8B-Instruct-hf --launch-kobold-api --served-model-name meta-llama/Meta-Llama-3-8B-Instruct --max-length 4096 --port 5000 --gpu-memory-utilization 0.85
+aphrodite run Undi95/Meta-Llama-3-8B-Instruct-hf --launch-kobold-api --served-model-name meta-llama/Meta-Llama-3-8B-Instruct --max-model-len 4096 --max-length 4096 --port 5000 --gpu-memory-utilization 0.85
+```
+
+And this will serve Codestral 
+
+```
+aphrodite run bullerwins/Codestral-22B-v0.1-exl2_6.0bpw --launch-kobold-api --served-model-name mistralai/Codestral-22B-v0.1 --max-length 4096 --max-model-len 4096 --port 5000 -gmu 0.80 --enable-chunked-prefill
 ```
 
 The next step is to install the AI Horde Worker. To do so, follow the instructions provided here: https://github.com/Haidra-Org/AI-Horde-Worker?tab=readme-ov-file#installing
