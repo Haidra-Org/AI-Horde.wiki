@@ -27,7 +27,8 @@ You may also wish to consider the below options
 * (Killed by Google) ~~[Stable Horde Flutter](https://play.google.com/store/apps/details?id=com.nicd.stable_horde_flutter)~~
 * (Not installable) [Stable UI](https://aqualxx.github.io/stable-ui/)
 * (Not installable) [AAAI UI](https://artificial-art.eu/)
-* (PWA) [Art Bot](https://tinybots.net/artbot/)
+* (PWA) [ArtBot](https://tinybots.net/artbot/)
+* (PWA) [horde-ng](https://horde-ng.org)
 
 
 <details>
@@ -35,24 +36,24 @@ You may also wish to consider the below options
 
 Device Accessibility and Setup
 
-| Feature                  | Stable UI  | Art Bot  | AAAI UI  | ~~Stable Horde Flutter~~  | AI Painter | Skaya |
+| Feature                  | Stable UI  | ArtBot  | AAAI UI  | ~~Stable Horde Flutter~~  | AI Painter | Skaya |
 |--------------------------|:----------:|:--------:|:--------:|:---------------------:|:----------:|:-----:|
 | Local Executable         |     ❌     |    ❌    |    ❌    |           ❌        |      ✔️    |    ✔️|   
 | Available in browser     |     ✔️     |    ✔️    |    ✔️    |           ❌        |      ❌    |    ❌|     
 | Free                     |     ✔️     |    ✔️    |    ✔️    |           ✔️        |      ✔️    |    ✔️|      
-| Ads (Non-Intrusive)      |     ❌     |    ✔️    |    ❌    |           ❌        |      ✔️    |    ✔️|      
+| Ads (Non-Intrusive)      |     ❌     |    ❌    |    ❌    |           ❌        |      ✔️    |    ✔️|      
 | Ads (Intrusive)          |     ❌     |    ❌    |    ❌    |           ❌        |      ❌    |    ❌|        
 | Open Sourced             |     ✔️     |    ✔️    |    ✔️    |           ✔️        |      ❌    |    ❌|        
 
 
 Main features                                                                                          
                                                                                                          
-| Feature                  | Stable UI  | Art Bot  | AAAI UI  | ~~Stable Horde Flutter~~  | AI Painter | Skaya |
+| Feature                  | Stable UI  | ArtBot  | AAAI UI  | ~~Stable Horde Flutter~~  | AI Painter | Skaya |
 |--------------------------|:----------:|:--------:|:--------:|:---------------------:|:----------:|:-----:|
 | Txt2Img                  |     ✔️     |    ✔️    |    ✔️    |          ✔️         |      ✔️    |    ✔️|
 | Img2Img                  |     ✔️     |    ✔️    |    ✔️    |          ✔️         |      ✔️    |    ⚠|
 | ControlNet               |     ✔️     |    ✔️    |    ✔️    |          ✔️         |      ✔️    |    ⚠|
-| LoRa                     |     ❌     |    ❌    |    ✔️    |          ❌         |      ❌    |    ✔️|
+| LoRa                     |     ❌     |    ✔️    |    ✔️    |          ❌         |      ❌    |    ✔️|
 | Inpainting               |     ✔️     |    ✔️    |    ✔️    |          ❌         |      ✔️    |    ✔️|
 | Outpainting              |     ❌     |    ✔️    |    ❌    |          ❌         |      ✔️    |    ✔️|
 | Model Selection          |     ✔️     |    ✔️    |    ✔️    |          ✔️         |      ✔️    |    ⚠|
@@ -89,7 +90,7 @@ Main features
 
 Device Accessibility and Setup
 
-| Feature                  | Stable UI  | Art Bot  | AAAI UI  | Ai Painter | ~~Stable Horde Flutter~~ | aislingeach |
+| Feature                  | Stable UI  | ArtBot  | AAAI UI  | Ai Painter | ~~Stable Horde Flutter~~ | aislingeach |
 |--------------------------|:----------:|:--------:|:--------:|:----------:|:--------------------:|:-----------:|       
 | Free                     |     ✔️     |    ✔️    |    ✔️   |    ❓     |            ❓         |      ❓     |  
 | Available in browser     |     ✔️     |    ✔️    |    ✔️   |    ❌    |            ❌        |      ❌     |             
@@ -100,7 +101,7 @@ Device Accessibility and Setup
 
 Main features                                                                                          
                                                                                                          
-| Feature                  | Stable UI  | Art Bot  | AAAI UI  | Ai Painter | ~~Stable Horde Flutter~~ | aislingeach |
+| Feature                  | Stable UI  | ArtBot  | AAAI UI  | Ai Painter | ~~Stable Horde Flutter~~ | aislingeach |
 |--------------------------|:----------:|:--------:|:--------:|:----------:|:--------------------:|:-----------:|  
 | Txt2Img                  |     ✔️     |    ✔️    |    ✔️   |    ✔️     |            ✔️        |      ❓     |       
 | Img2Img                  |     ✔️     |    ✔️    |    ✔️   |    ✔️     |            ✔️        |      ❓     | 
@@ -130,7 +131,7 @@ Main features
 ### Web Browser
 
 * [Stable UI](https://aqualxx.github.io/stable-ui/)
-* [Art Bot](https://tinybots.net/artbot/)
+* [ArtBot](https://tinybots.net/artbot/)
 * [AAAI UI](https://artificial-art.eu/)
 * [BreadImagine](https://imagine.breadtm.xyz/)
 * [horde-ng](https://horde-ng.org)
@@ -141,39 +142,39 @@ Main features
 
 Device Accessibility and Setup
 
-| Feature                  | Stable UI  | Art Bot  | AAAI UI  | BreadImagine |
-|--------------------------|:----------:|:--------:|:--------:|:------------:|      
-| Free                     |     ✔️     |    ✔️    |    ✔️   |     ❓     |
-| Ads (Non-Intrusive)      |     ❌     |    ✔️    |    ❌   |     ❓     |    
-| Ads (Intrusive)          |     ❌     |    ❌    |    ❌   |     ❓     |
-| Open Sourced             |     ✔️     |    ✔️    |    ✔️   |     ❓     |
+| Feature                  | Stable UI  | ArtBot  | AAAI UI  | BreadImagine | horde-ng | Aibrush |
+|--------------------------|:----------:|:--------:|:--------:|:------------:|:--------:|:--------:|      
+| Free                     |     ✔️     |    ✔️    |    ✔️   |     ✔️     |    ✔️   |    ✔️   |
+| Ads (Non-Intrusive)      |     ❌     |    ❌    |    ❌   |     ❌     |    ❌   |    ❌   |    
+| Ads (Intrusive)          |     ❌     |    ❌    |    ❌   |     ❌     |    ❌   |    ❌   |
+| Open Sourced             |     ✔️     |    ✔️    |    ✔️   |     ❓     |    ✔️    |    ❓   |
 
 
 Main features                                                                                          
                                                                                                          
-| Feature                  | Stable UI  | Art Bot  | AAAI UI  | BreadImagine |
-|--------------------------|:----------:|:--------:|:--------:|:-------------:|    
-| Txt2Img                  |     ✔️     |    ✔️    |    ✔️   |       ❓      |        
-| Img2Img                  |     ✔️     |    ✔️    |    ✔️   |       ❓      | 
-| ControlNet               |     ✔️     |    ✔️    |    ✔️   |       ❓      | 
-| LoRa                     |     ❌     |    ❌    |    ✔️   |       ❓      | 
-| Inpainting               |     ✔️     |    ✔️    |    ✔️   |       ❓      |  
-| Outpainting              |     ❌     |    ✔️    |    ❌   |       ❓      | 
-| Model Selection          |     ✔️     |    ✔️    |    ✔️   |       ❓      | 
-| Sampler Selection        |     ✔️     |    ✔️    |    ✔️   |       ❓      | 
-| Seed Specification       |     ✔️     |    ✔️    |    ✔️   |       ❓      | 
-| NSFW                     |     ✔️     |    ✔️    |    ✔️   |       ❓      | 
-| Size Customization       |     ✔️     |    ✔️    |    ✔️   |       ❓      | 
-| Post-Processor Selection |     ✔️     |    ✔️    |    ✔️   |       ❓      | 
-| Storing Images to disk   |     ✔️     |    ✔️    |    ✔️   |       ❓      | 
-| Ratings                  |     ✔️     |    ✔️    |    ✔️   |       ❓      | 
-| Image Interrogation (Img2Txt)| ✔️     |    ✔️    |    ❌   |       ❓      | 
-| Sharing links            |     ✔️     |    ✔️    |    ✔️   |       ❓      | 
-| Storing metadata to disk |     ❓     |    ❓    |    ✔️   |       ❓      | 
-| Filetype                 |     ❓     |    ❓    |    ❓   |       ❓      | 
-| Multi-Post-Processors    |     ✔️     |    ✔️    |    ✔️   |       ❓      |  
-| Sorting Images           |     ❓     |    ❓    |    ❓   |       ❓      |     
-| Image History            |     ✔️     |    ✔️    |    ✔️   |       ❓      |      
+| Feature                  | Stable UI  | ArtBot  | AAAI UI  | BreadImagine | horde-ng | Aibrush |
+|--------------------------|:----------:|:--------:|:--------:|:-------------:|:--------:|:--------:|    
+| Txt2Img                  |     ✔️     |    ✔️    |    ✔️   |       ✔️      |    ✔️   |    ✔️   |        
+| Img2Img                  |     ✔️     |    ✔️    |    ✔️   |       ❌      |    ❌   |    ✔️   | 
+| ControlNet               |     ✔️     |    ✔️    |    ✔️   |       ❌      |    ❌   |    ✔️   | 
+| LoRa                     |     ❌     |    ✔️    |    ✔️   |       ❌      |    ✔️   |    ✔️   | 
+| Inpainting               |     ✔️     |    ✔️    |    ✔️   |       ❌      |    ❌   |    ❌   |  
+| Outpainting              |     ❌     |    ✔️    |    ❌   |       ❌      |    ❌   |    ❌   | 
+| Model Selection          |     ✔️     |    ✔️    |    ✔️   |       ✔️      |    ✔️   |    ✔️   | 
+| Sampler Selection        |     ✔️     |    ✔️    |    ✔️   |       Some      |    ✔️   |    ❌   | 
+| Seed Specification       |     ✔️     |    ✔️    |    ✔️   |       ❌      |    ✔️   |    ✔️   | 
+| NSFW                     |     ✔️     |    ✔️    |    ✔️   |       ❌      |    ✔️   |    ❌   | 
+| Size Customization       |     ✔️     |    ✔️    |    ✔️   |       Some      |    ✔️   |    Some   | 
+| Post-Processor Selection |     ✔️     |    ✔️    |    ✔️   |       ❌      |    ✔️   |    Hi Res Fix Only   | 
+| Storing Images to disk   |     ✔️     |    ✔️    |    ✔️   |       ❓      |    ✔️   |    ❓   |  
+| Sharing links            |     ✔️     |    ✔️    |    ✔️   |       ❌      |    ❌   |    ❌   | 
+| Storing metadata to disk |     ❓     |    ❓    |    ✔️   |       ❌      |    ❓   |    ❌   | 
+| Filetype                 |     ❓     |    ❓    |    ❓   |       ❓      |    png, webp   |    png, webp, jpeg   | 
+| Multi-Post-Processors    |     ✔️     |    ✔️    |    ✔️   |       ❌      |    ❓   |    ❌   |  
+| Sorting Images           |     ❓     |    ❓    |    ❓   |       ❌      |    ❌   |    ❓   |     
+| Image History            |     ✔️     |    ✔️    |    ✔️   |       ❌      |    ❓   |    ✔️   | 
+| Ratings                  |     ✔️     |    ✔️    |    ✔️   |       ❌      |    ❌   |    ❌   | 
+| Image Interrogation (Img2Txt)| ✔️     |    ✔️    |    ❌   |       ❌      |    ❌   |    ❌   |     
 
 
 
@@ -216,13 +217,13 @@ Note this does not compare all clients but provides an overview of: Lucid Creati
 
 #### Device Accessibility and Setup
 
-| Feature                  | Lucid Creations | Stable UI  | Art Bot  | AAAI UI  | Stable Horde Flutter  | A1111 Client |
+| Feature                  | Lucid Creations | Stable UI  | ArtBot  | AAAI UI  | ~~Stable Horde Flutter~~  | A1111 Client |
 |--------------------------|:---------------:|:----------:|:--------:|:--------:|:---------------------:|:---------------:|
 | Local Executable         |       ✔️        |     ❌     |    ❌    |    ❌    |           ❌          |        ✔️    |
 | Available in browser     |       ✔️📼     |     ✔️     |    ✔️    |    ✔️    |           ❌          |        ❌🔻  |
 | Works on mobile          |       ❌        |     ✔️     |    ✔️    |    ✔️    |           ✔️          |        ❌️    |
 | Free                     |       ✔️        |     ✔️     |    ✔️    |    ✔️    |           ✔️          |        ✔️    |
-| Ads (Non-Intrusive)      |       ❌        |     ❌     |    ✔️    |    ❌    |           ❌          |        ❌    |
+| Ads (Non-Intrusive)      |       ❌        |     ❌     |    ❌    |    ❌    |           ❌          |        ❌    |
 | Ads (Intrusive)          |       ❌        |     ❌     |    ❌    |    ❌    |           ❌          |        ❌    |
 | Open Sourced             |       ✔️        |     ✔️     |    ✔️    |    ✔️    |           ✔️          |        ✔️    |
 
@@ -232,7 +233,7 @@ Note this does not compare all clients but provides an overview of: Lucid Creati
 
 #### Main features                                                                                          
                                                                                                          
-| Feature                  | Lucid Creations | Stable UI  | Art Bot  | AAAI UI  | Stable Horde Flutter  | A1111 Client  |
+| Feature                  | Lucid Creations | Stable UI  | ArtBot  | AAAI UI  | ~~Stable Horde Flutter~~  | A1111 Client  |
 |--------------------------|:---------------:|:----------:|:--------:|:--------:|:---------------------:|:---------------------:|
 | Img2Img                  |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️           |          ✔️           |
 | ControlNet               |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️           |          ✔️           |
