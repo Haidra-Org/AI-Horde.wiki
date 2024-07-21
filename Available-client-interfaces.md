@@ -25,7 +25,7 @@ This page outlines the available client interfaces for using stablehorde, and co
 
 You may also wish to consider the below options 
 * (Killed by Google) ~~[Stable Horde Flutter](https://play.google.com/store/apps/details?id=com.nicd.stable_horde_flutter)~~
-* (Not installable) [Stable UI](https://aqualxx.github.io/stable-ui/)
+* (Not installable) [Stable UI](https://efreak.github.io/stable-ui)
 * (Not installable) [AAAI UI](https://artificial-art.eu/)
 * (PWA) [ArtBot](https://tinybots.net/artbot/)
 * (PWA) [horde-ng](https://horde-ng.org)
@@ -130,7 +130,7 @@ Main features
 
 ### Web Browser
 
-* [Stable UI](https://aqualxx.github.io/stable-ui/)
+* [Stable UI](https://efreak.github.io/stable-ui)
 * [ArtBot](https://tinybots.net/artbot/)
 * [AAAI UI](https://artificial-art.eu/)
 * [BreadImagine](https://imagine.breadtm.xyz/)
