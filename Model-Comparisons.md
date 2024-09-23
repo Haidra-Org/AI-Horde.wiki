@@ -1,5 +1,6 @@
 Posted on behalf of TwistedShadows
 
+
 name | parameters_bn | display_name | url | baseline | description | style | tags | instruct_format | settings
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 acrastt/Marx-3B-V3 | 3 | Marx 3B V3 | https://huggingface.co/acrastt/Marx-3B-V3 | StableLM-3B-4E1T | This is StableLM 3B 4E1T finetuned on EverythingLM Data V3 for 2 epochs using QLoRA. |   |   |   | {"temperature": 0.7, "top_p": 0.1, "top_k": 40, "rep_pen":1.18}
@@ -49,10 +50,9 @@ cognitivecomputations/dolphin-2.9.4-gemma2-2b | 2 |   | https://huggingface.co/
 CohereForAI/c4ai-command-r-plus | 104 |   | https://huggingface.co/CohereForAI/c4ai-command-r-plus |   |   |   |   | Command-R |  
 CohereForAI/c4ai-command-r-v01 | 35 |   | https://huggingface.co/CohereForAI/c4ai-command-r-v01 |   |   |   |   | Command-R |  
 crestf411/daybreak-kunoichi-2dpo-7b | 7 |   | https://huggingface.co/crestf411/daybreak-kunoichi-2dpo-7b |   |   |   |   | Alpaca |  
-DavidAU/Psyonic-Cetacean-Ultra-Quality-20b | 20 |   | https://huggingface.co/DavidAU/Psyonic-Cetacean-Ultra-Quality-20b-GGUF |   |   |   |   | Alpaca |  
-digitous/GPT-R | 6 |   | https://huggingface.co/digitous/GPT-R |   |   |   |   |   |  
-digitous/Janin-R | 6 |   | https://huggingface.co/digitous/Janin-R |   |   |   |   |   |  
-digitous/Javelin-R | 6 |   | https://huggingface.co/digitous/Javelin-R |   |   |   |   |   |  
+digitous/GPT-R | 6 |   | https://huggingface.co/digitous/GPT-R |   |   |   |   | Anthropic |  
+digitous/Janin-R | 6 |   | https://huggingface.co/digitous/Janin-R |   |   |   |   | Anthropic |  
+digitous/Javelin-R | 6 |   | https://huggingface.co/digitous/Javelin-R |   |   |   |   | Anthropic |  
 dreamgen/opus-v1.4-70b-llama3 | 70 |   | https://huggingface.co/dreamgen/opus-v1.4-70b-llama3-gguf |   |   |   |   | Llama3 |  
 ehartford/Wizard-Vicuna-13B-Uncensored | 13 |   | https://huggingface.co/cognitivecomputations/Wizard-Vicuna-13B-Uncensored |   |   |   |   | Vicuna |  
 ehartford/Wizard-Vicuna-7B-Uncensored | 7 |   | https://huggingface.co/cognitivecomputations/Wizard-Vicuna-7B-Uncensored |   |   |   |   | Vicuna |  
@@ -117,7 +117,7 @@ facebook/xglm-2.9B | 2.9 |   | https://huggingface.co/facebook/xglm-2.9B |   |
 facebook/xglm-4.5B | 4.5 |   | https://huggingface.co/facebook/xglm-4.5B |   |   |   |   |   |  
 facebook/xglm-564M | 0.564 |   | https://huggingface.co/facebook/xglm-564M |   |   |   |   |   |  
 facebook/xglm-7.5B | 7.5 |   | https://huggingface.co/facebook/xglm-7.5B |   |   |   |   |   |  
-fblgit/UNA-TheBeagle-7b-v1 | 7 |   | https://huggingface.co/fblgit/UNA-TheBeagle-7b-v1 |   |   |   |   |   |  
+fblgit/UNA-TheBeagle-7b-v1 | 7 |   | https://huggingface.co/fblgit/UNA-TheBeagle-7b-v1 |   |   |   |   | ChatML |  
 froggeric/WestLake-10.7B-v2 | 11 |   | https://huggingface.co/froggeric/WestLake-10.7B-v2 |   | RP focused model that excels across many tasks. Generally fairly reliable even outside of RP | roleplay | popular | Alpaca |  
 google/gemma-2-27b-it | 27 | Gemma 2 27B IT | https://huggingface.co/google/gemma-2-27b-it |   | Big brother of the Gemma 2 9b model. Incredibly knowledgable and logical, but even more of a pain to finetune without degrading quality. Even without any finetuning Gemma 2 27b accels across a wide range of tasks. Compared to the 9b version it is not considerbly more logical, but it does have far more creative range. Users with weaker hardware will still get a good experience with the 9b options like Gemma-2 9b SPPO. | generalist | popular | Gemma |  
 gpt2 | 0.124 |   | https://huggingface.co/openai-community/gpt2 |   |   |   |   |   |  
@@ -130,25 +130,25 @@ hakurei/lotus-12B | 12 |   | https://huggingface.co/hakurei/lotus-12B |   |  
 Henk717/airochronos-33B | 33 |   | https://huggingface.co/Henk717/airochronos-33B |   |   |   |   | Alpaca |  
 Henk717/chronoboros-33B | 33 |   | https://huggingface.co/Henk717/chronoboros-33B |   |   |   |   | Alpaca |  
 Henk717/echidna-tiefigther-25 | 13 |   | https://huggingface.co/Henk717/echidna-tiefigther-25 |   |   |   |   | Alpaca |  
-Henk717/spring-dragon | 13 |   | https://huggingface.co/Henk717/spring-dragon |   |   |   |   | Alpaca, > |  
-Himitsui/Kaiju-11B | 11 |   | https://huggingface.co/Himitsui/Kaiju-11B |   |   |   |   |   |  
-HuggingFaceH4/zephyr-orpo-141b-A35b-v0.1 | 88 |   | https://huggingface.co/HuggingFaceH4/zephyr-orpo-141b-A35b-v0.1 |   |   |   |   |   |  
+Henk717/spring-dragon | 13 |   | https://huggingface.co/Henk717/spring-dragon |   |   |   |   | Alpaca, Adventure |  
+Himitsui/Kaiju-11B | 11 |   | https://huggingface.co/Himitsui/Kaiju-11B |   |   |   |   | Alpaca |  
+HuggingFaceH4/zephyr-orpo-141b-A35b-v0.1 | 88 |   | https://huggingface.co/HuggingFaceH4/zephyr-orpo-141b-A35b-v0.1 |   |   |   |   | Zephyr |  
 IndexTeam/Index-1.9B-Chat | 1.9 |   | https://huggingface.co/IndexTeam/Index-1.9B-Chat |   |   |   |   |   |  
-inflatebot/MN-12B-Mag-Mell-R1 | 12 |   |   |   |   |   |   |   |  
-intervitens/mini-magnum-12b-v1.1 | 12 |   | https://huggingface.co/intervitens/mini-magnum-12b-v1.1 |   |   |   |   |   |  
+inflatebot/MN-12B-Mag-Mell-R1 | 12 |   | https://huggingface.co/inflatebot/MN-12B-Mag-Mell-R1 |   |   |   |   | ChatML |  
+intervitens/mini-magnum-12b-v1.1 | 12 |   | https://huggingface.co/intervitens/mini-magnum-12b-v1.1 |   |   |   |   | Mistral Tekken(?) |  
 jebcarter/psyonic-cetacean-20B | 20 | Psyonic Cetacean 20B | https://huggingface.co/jebcarter/psyonic-cetacean-20B |   | Older but extremely creative model that does well across a wide range of tasks but has some drawbacks. extremely high KV context size, being near 6gb per 4k context, and below average intelegence compared to modern models that will use the same memory. Great option for 16-24gb cards. Strongest when doing story/adventure but still great at KoboldAI flagship model. Excels across a wide variety of tasks, Very verbose and suitable for storytelling and RP. a Variant exists TiefighterLR-13b that may be better for Adventure mode. Alpaca RP focused model that excels across many tasks. Generally fairly reliable even outside of RP. | story | popular | Alpaca |  
-jondurbin/airoboros-33b-gpt4-1.2 | 33 |   | https://huggingface.co/jondurbin/airoboros-33b-gpt4-1.2 |   |   |   |   |   |  
-jondurbin/airoboros-33b-gpt4-1.3 | 33 |   | https://huggingface.co/jondurbin/airoboros-33b-gpt4-1.3 |   |   |   |   |   |  
-jondurbin/airoboros-33b-gpt4-1.4 | 33 |   | https://huggingface.co/jondurbin/airoboros-33b-gpt4-1.4 |   |   |   |   |   |  
-jondurbin/airoboros-65b-gpt4-1.2 | 65 |   | https://huggingface.co/jondurbin/airoboros-65b-gpt4-1.2 |   |   |   |   |   |  
-jondurbin/airoboros-65b-gpt4-1.3 | 65 |   | https://huggingface.co/jondurbin/airoboros-65b-gpt4-1.3 |   |   |   |   |   |  
-jondurbin/airoboros-65b-gpt4-1.4 | 65 |   | https://huggingface.co/jondurbin/airoboros-65b-gpt4-1.4 |   |   |   |   |   |  
-jondurbin/airoboros-l2-13b-2.2 | 13 |   | https://huggingface.co/jondurbin/airoboros-l2-13b-2.2 |   |   |   |   |   |  
-jondurbin/airoboros-l2-7b-2.2 | 7 |   | https://huggingface.co/jondurbin/airoboros-l2-7b-2.2 |   |   |   |   |   |  
-jondurbin/airoboros-m-7b-3.0 | 7 |   | https://huggingface.co/jondurbin/airoboros-m-7b-3.0 |   |   |   |   |   |  
-jondurbin/airoboros-m-7b-3.1 | 7 |   |   |   |   |   |   |   |  
-jondurbin/airoboros-m-7b-3.1.2 | 7 |   | https://huggingface.co/jondurbin/airoboros-m-7b-3.1.2 |   |   |   |   |   |  
-jondurbin/bagel-34b-v0.2 | 34 |   | https://huggingface.co/jondurbin/bagel-34b-v0.2 |   |   |   |   |   |  
+jondurbin/airoboros-33b-gpt4-1.2 | 33 |   | https://huggingface.co/jondurbin/airoboros-33b-gpt4-1.2 |   |   |   |   | Vicuna |  
+jondurbin/airoboros-33b-gpt4-1.3 | 33 |   | https://huggingface.co/jondurbin/airoboros-33b-gpt4-1.3 |   |   |   |   | Vicuna |  
+jondurbin/airoboros-33b-gpt4-1.4 | 33 |   | https://huggingface.co/jondurbin/airoboros-33b-gpt4-1.4 |   |   |   |   | Vicuna |  
+jondurbin/airoboros-65b-gpt4-1.2 | 65 |   | https://huggingface.co/jondurbin/airoboros-65b-gpt4-1.2 |   |   |   |   | Vicuna |  
+jondurbin/airoboros-65b-gpt4-1.3 | 65 |   | https://huggingface.co/jondurbin/airoboros-65b-gpt4-1.3 |   |   |   |   | Vicuna |  
+jondurbin/airoboros-65b-gpt4-1.4 | 65 |   | https://huggingface.co/jondurbin/airoboros-65b-gpt4-1.4 |   |   |   |   | Vicuna |  
+jondurbin/airoboros-l2-13b-2.2 | 13 |   | https://huggingface.co/jondurbin/airoboros-l2-13b-2.2 |   |   |   |   | Vicuna |  
+jondurbin/airoboros-l2-7b-2.2 | 7 |   | https://huggingface.co/jondurbin/airoboros-l2-7b-2.2 |   |   |   |   | Vicuna |  
+jondurbin/airoboros-m-7b-3.0 | 7 |   | https://huggingface.co/jondurbin/airoboros-m-7b-3.0 |   |   |   |   | Llama2 |  
+jondurbin/airoboros-m-7b-3.1 | 7 |   |   |   |   |   |   | Llama2 |  
+jondurbin/airoboros-m-7b-3.1.2 | 7 |   | https://huggingface.co/jondurbin/airoboros-m-7b-3.1.2 |   |   |   |   | Llama2 |  
+jondurbin/bagel-34b-v0.2 | 34 |   | https://huggingface.co/jondurbin/bagel-34b-v0.2 |   |   |   |   | Alpaca,Vicuna,ChatML,Llama2 |  
 KatyTheCutie/EstopianMaid-13B | 13 |   | https://huggingface.co/KatyTheCutie/EstopianMaid-13B |   | Merge of Estopia (another great model), Noromaid, and a few other models. Strong adhesion to character cards. Has some training for sensory requests to improve their outputs, eg, what do i see. Alpaca RP focused model that excels across many tasks. Generally fairly reliable even outside of RP. | roleplay | popular, story | Alpaca |  
 KoboldAI/fairseq-dense-1.3B | 1.3 |   | https://huggingface.co/KoboldAI/fairseq-dense-1.3B |   |   |   |   |   |  
 KoboldAI/fairseq-dense-125M | 0.125 |   | https://huggingface.co/KoboldAI/fairseq-dense-125M |   |   |   |   |   |  
@@ -164,11 +164,11 @@ KoboldAI/fairseq-dense-355M | 0.355 |   | https://huggingface.co/KoboldAI/fairs
 KoboldAI/fairseq-dense-6.7B | 6.7 |   | https://huggingface.co/KoboldAI/fairseq-dense-6.7B |   |   |   |   |   |  
 KoboldAI/fairseq-dense-6.7B-Janeway | 6.7 |   | https://huggingface.co/KoboldAI/fairseq-dense-6.7B-Janeway |   |   |   |   |   |  
 KoboldAI/fairseq-dense-6.7B-Shinen | 6.7 |   | https://huggingface.co/KoboldAI/fairseq-dense-6.7B-Shinen |   |   |   |   |   |  
-KoboldAI/GPT-J-6B-Adventure | 6 |   | https://huggingface.co/KoboldAI/GPT-J-6B-Adventure |   |   |   |   |   |  
+KoboldAI/GPT-J-6B-Adventure | 6 |   | https://huggingface.co/KoboldAI/GPT-J-6B-Adventure |   |   |   |   | Adventure |  
 KoboldAI/GPT-J-6B-Janeway | 6 |   | https://huggingface.co/KoboldAI/GPT-J-6B-Janeway |   |   |   |   |   |  
 KoboldAI/GPT-J-6B-Shinen | 6 |   | https://huggingface.co/KoboldAI/GPT-J-6B-Shinen |   |   |   |   |   |  
 KoboldAI/GPT-J-6B-Skein | 6 |   | https://huggingface.co/KoboldAI/GPT-J-6B-Skein |   |   |   |   |   |  
-KoboldAI/GPT-Neo-1.3B-Adventure | 1.3 |   | https://huggingface.co/KoboldAI/GPT-Neo-1.3B-Adventure |   |   |   |   |   |  
+KoboldAI/GPT-Neo-1.3B-Adventure | 1.3 |   | https://huggingface.co/KoboldAI/GPT-Neo-1.3B-Adventure |   |   |   |   | Adventure |  
 KoboldAI/GPT-Neo-1.3B-Ramsay | 1.3 |   | https://huggingface.co/KoboldAI/GPT-Neo-1.3B-Ramsay |   |   |   |   |   |  
 KoboldAI/GPT-Neo-2.7B-AID | 2.7 |   | https://huggingface.co/KoboldAI/GPT-Neo-2.7B-AID |   |   |   |   |   |  
 KoboldAI/GPT-Neo-2.7B-Horni | 2.7 |   | https://huggingface.co/KoboldAI/GPT-Neo-2.7B-Horni |   |   |   |   |   |  
@@ -179,12 +179,12 @@ KoboldAI/GPT-Neo-2.7B-Shinen | 2.7 |   | https://huggingface.co/KoboldAI/GPT-Ne
 KoboldAI/GPT-NeoX-20B-Erebus | 20 |   | https://huggingface.co/KoboldAI/GPT-NeoX-20B-Erebus |   |   |   |   |   |  
 KoboldAI/GPT-NeoX-20B-Skein | 20 |   | https://huggingface.co/KoboldAI/GPT-NeoX-20B-Skein |   |   |   |   |   |  
 KoboldAI/LLaMA2-13B-Erebus-v3 | 13 |   | https://huggingface.co/KoboldAI/LLaMA2-13B-Erebus-v3 |   |   |   |   |   |  
-KoboldAI/LLaMA2-13B-Estopia | 13 |   | https://huggingface.co/KoboldAI/LLaMA2-13B-Estopia |   |   |   |   |   |  
+KoboldAI/LLaMA2-13B-Estopia | 13 |   | https://huggingface.co/KoboldAI/LLaMA2-13B-Estopia |   |   |   |   | Alpaca |  
 KoboldAI/LLAMA2-13B-Holodeck-1 | 13 |   | https://huggingface.co/KoboldAI/LLAMA2-13B-Holodeck-1 |   |   |   |   |   |  
-KoboldAI/LLaMA2-13B-Holomax | 13 |   | https://huggingface.co/KoboldAI/LLaMA2-13B-Holomax |   |   |   |   |   |  
-KoboldAI/LLaMA2-13B-Psyfighter2 | 13 |   | https://huggingface.co/KoboldAI/LLaMA2-13B-Psyfighter2 |   |   |   |   |   |  
+KoboldAI/LLaMA2-13B-Holomax | 13 |   | https://huggingface.co/KoboldAI/LLaMA2-13B-Holomax |   |   |   |   | Alpaca |  
+KoboldAI/LLaMA2-13B-Psyfighter2 | 13 |   | https://huggingface.co/KoboldAI/LLaMA2-13B-Psyfighter2 |   |   |   |   | Alpaca |  
 KoboldAI/LLaMA2-13B-Tiefighter | 13 |   | https://huggingface.co/KoboldAI/LLaMA2-13B-Tiefighter |   | KoboldAI flagship model. Excels across a wide variety of tasks, Very verbose and suitable for storytelling and RP. a Variant exists TiefighterLR-13b that may be better for Adventure mode. Alpaca RP focused model that excels across many tasks. Generally fairly reliable even outside of RP. | story | popular, roleplay | Alpaca |  
-KoboldAI/LLaMA2-13B-TiefighterLR | 13 |   | https://huggingface.co/KoboldAI/LLaMA2-13B-TiefighterLR |   |   |   |   |   |  
+KoboldAI/LLaMA2-13B-TiefighterLR | 13 |   | https://huggingface.co/KoboldAI/LLaMA2-13B-TiefighterLR |   |   |   |   | Alpaca |  
 KoboldAI/LLaMA2-13B-TieWriter | 13 |   |   |   |   |   |   |   |  
 KoboldAI/Mistral-7B-Erebus-v3 | 7 |   | https://huggingface.co/KoboldAI/Mistral-7B-Erebus-v3 |   |   |   |   |   |  
 KoboldAI/OPT-13B-Erebus | 13 |   | https://huggingface.co/KoboldAI/OPT-13B-Erebus |   |   |   |   |   |  
@@ -200,36 +200,35 @@ KoboldAI/OPT-6.7B-Erebus | 6.7 |   | https://huggingface.co/KoboldAI/OPT-6.7B-E
 KoboldAI/OPT-6.7B-Nerybus-Mix | 6.7 |   | https://huggingface.co/KoboldAI/OPT-6.7B-Nerybus-Mix |   |   |   |   |   |  
 KoboldAI/OPT-6B-nerys-v2 | 6.7 |   | https://huggingface.co/KoboldAI/OPT-6B-nerys-v2 |   |   |   |   |   |  
 KoboldAI/PPO_Pygway-6b-Mix | 6 |   | https://huggingface.co/KoboldAI/PPO_Pygway-6b-Mix |   |   |   |   |   |  
-lightblue/Karasu-Mixtral-8x22B-v0.1 | 88 |   | https://huggingface.co/lightblue/Karasu-Mixtral-8x22B-v0.1 |   |   |   |   |   |  
-lightblue/Karasu-Mixtral-8x22B-v0.1 | 88 |   | https://huggingface.co/lightblue/Karasu-Mixtral-8x22B-v0.1 |   |   |   |   |   |  
-lizpreciatior/lzlv_70b_fp16_hf | 70 |   | https://huggingface.co/lizpreciatior/lzlv_70b_fp16_hf |   |   |   |   |   |  
-MarsupialAI/Aqueducts-18B | 18 |   | https://huggingface.co/MarsupialAI/Aqueducts-18B |   |   |   |   |   |  
-MarsupialAI/HelloNurse-11b | 11 |   | https://huggingface.co/MarsupialAI/HelloNurse-11b |   |   |   |   |   |  
-MarsupialAI/IxChel-L3-12B | 12 |   | https://huggingface.co/MarsupialAI/IxChel-L3-12B |   |   |   |   |   |  
-MarsupialAI/JerseyDevil-14b | 14 |   | https://huggingface.co/MarsupialAI/JerseyDevil-14b |   |   |   |   |   |  
-MarsupialAI/KitchenSink_103b | 103 |   | https://huggingface.co/MarsupialAI/KitchenSink_103b |   |   |   |   |   |  
-MarsupialAI/SkunkApe-14b | 14 |   | https://huggingface.co/MarsupialAI/SkunkApe-14b |   |   |   |   |   |  
+lightblue/Karasu-Mixtral-8x22B-v0.1 | 88 |   | https://huggingface.co/lightblue/Karasu-Mixtral-8x22B-v0.1 |   |   |   |   | Mistral v1 |  
+lizpreciatior/lzlv_70b_fp16_hf | 70 |   | https://huggingface.co/lizpreciatior/lzlv_70b_fp16_hf |   |   |   |   | Vicuna |  
+MarsupialAI/Aqueducts-18B | 18 |   | https://huggingface.co/MarsupialAI/Aqueducts-18B |   |   |   |   | Alpaca |  
+MarsupialAI/HelloNurse-11b | 11 |   | https://huggingface.co/MarsupialAI/HelloNurse-11b |   |   |   |   | Alpaca |  
+MarsupialAI/IxChel-L3-12B | 12 |   | https://huggingface.co/MarsupialAI/IxChel-L3-12B |   |   |   |   | Llama3 |  
+MarsupialAI/JerseyDevil-14b | 14 |   | https://huggingface.co/MarsupialAI/JerseyDevil-14b |   |   |   |   | Alpaca |  
+MarsupialAI/KitchenSink_103b | 103 |   | https://huggingface.co/MarsupialAI/KitchenSink_103b |   |   |   |   | Alpaca |  
+MarsupialAI/SkunkApe-14b | 14 |   | https://huggingface.co/MarsupialAI/SkunkApe-14b |   |   |   |   | Alpaca |  
 Merry/AID-Neo-125M | 0.125 |   |   |   |   |   |   |   |  
-meta-llama/Llama-2-13b-chat-hf | 13 |   | https://huggingface.co/meta-llama/Llama-2-13b-chat-hf |   |   |   |   |   |  
+meta-llama/Llama-2-13b-chat-hf | 13 |   | https://huggingface.co/meta-llama/Llama-2-13b-chat-hf |   |   |   |   | Llama2 |  
 meta-llama/Llama-2-13b-hf | 13 |   | https://huggingface.co/meta-llama/Llama-2-13b-hf |   |   |   |   |   |  
-meta-llama/Llama-2-70b-chat-hf | 70 |   | https://huggingface.co/meta-llama/Llama-2-70b-chat-hf |   |   |   |   |   |  
+meta-llama/Llama-2-70b-chat-hf | 70 |   | https://huggingface.co/meta-llama/Llama-2-70b-chat-hf |   |   |   |   | Llama2 |  
 meta-llama/Llama-2-70b-hf | 70 |   | https://huggingface.co/meta-llama/Llama-2-70b-hf |   |   |   |   |   |  
-meta-llama/Llama-2-7b-chat-hf | 7 |   | https://huggingface.co/meta-llama/Llama-2-7b-chat-hf |   |   |   |   |   |  
+meta-llama/Llama-2-7b-chat-hf | 7 |   | https://huggingface.co/meta-llama/Llama-2-7b-chat-hf |   |   |   |   | Llama2 |  
 meta-llama/Llama-2-7b-hf | 7 |   | https://huggingface.co/meta-llama/Llama-2-7b-hf |   |   |   |   |   |  
 meta-llama/Meta-Llama-3-70B | 70 |   | https://huggingface.co/meta-llama/Meta-Llama-3-70B |   |   |   |   |   |  
-meta-llama/Meta-Llama-3-70B-Instruct | 70 |   | https://huggingface.co/meta-llama/Meta-Llama-3-70B-Instruct |   |   |   |   |   |  
+meta-llama/Meta-Llama-3-70B-Instruct | 70 |   | https://huggingface.co/meta-llama/Meta-Llama-3-70B-Instruct |   |   |   |   | Llama3 |  
 meta-llama/Meta-Llama-3-8B | 8 |   | https://huggingface.co/meta-llama/Meta-Llama-3-8B |   |   |   |   |   |  
-meta-llama/Meta-Llama-3-8B-Instruct | 8 |   | https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct |   |   |   |   |   |  
-meta-llama/Meta-Llama-3.1-8B-Instruct | 8 |   | https://huggingface.co/meta-llama/Meta-Llama-3.1-8B-Instruct |   |   |   |   |   |  
+meta-llama/Meta-Llama-3-8B-Instruct | 8 |   | https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct |   |   |   |   | Llama3 |  
+meta-llama/Meta-Llama-3.1-8B-Instruct | 8 |   | https://huggingface.co/meta-llama/Meta-Llama-3.1-8B-Instruct |   |   |   |   | Llama3 |  
 microsoft/WizardLM-2-70B | 70 |   |   |   |   |   |   |   |  
-microsoft/WizardLM-2-7B | 7 |   | https://huggingface.co/lucyknada/microsoft_WizardLM-2-7B |   |   |   |   |   |  
-microsoft/WizardLM-2-8x22B | 88 |   | https://huggingface.co/alpindale/WizardLM-2-8x22B |   |   |   |   |   |  
-mistralai/Mistral-7B-Instruct-v0.1 | 7 |   | https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.1 |   |   |   |   |   |  
+microsoft/WizardLM-2-7B | 7 |   | https://huggingface.co/lucyknada/microsoft_WizardLM-2-7B |   |   |   |   | Vicuna |  
+microsoft/WizardLM-2-8x22B | 88 |   | https://huggingface.co/alpindale/WizardLM-2-8x22B |   |   |   |   | Vicuna |  
+mistralai/Mistral-7B-Instruct-v0.1 | 7 |   | https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.1 |   |   |   |   | Mistral v1 |  
 mistralai/Mistral-7B-v0.1 | 7 |   | https://huggingface.co/mistralai/Mistral-7B-v0.1 |   |   |   |   |   |  
-mistralai/Mixtral-8x22B-Instruct-v0.1 | 88 |   | https://huggingface.co/mistralai/Mixtral-8x22B-Instruct-v0.1 |   |   |   |   |   |  
-mistralai/Mixtral-8x7B-Instruct-v0.1 | 28 |   | https://huggingface.co/mistralai/Mixtral-8x7B-Instruct-v0.1 |   | Instruct version of the initial release, still stands up as very strong as finetunes have not matured. Mistral format. | generalist | popular | Mistral |  
-mistralai/Mistral-Large-Instruct-2407 | 123 |   | https://huggingface.co/mistralai/Mistral-Large-Instruct-2407 |   |   |   |   |   |  
-mistralai/Mistral-Nemo-Instruct-2407 | 12 |   | https://huggingface.co/mistralai/Mistral-Nemo-Instruct-2407 |   |   |   |   |   |  
+mistralai/Mixtral-8x22B-Instruct-v0.1 | 88 |   | https://huggingface.co/mistralai/Mixtral-8x22B-Instruct-v0.1 |   |   |   |   | Mistral v3 |  
+mistralai/Mixtral-8x7B-Instruct-v0.1 | 28 |   | https://huggingface.co/mistralai/Mixtral-8x7B-Instruct-v0.1 |   | Instruct version of the initial release, still stands up as very strong as finetunes have not matured. Mistral format. | generalist | popular | Mistral v1 |  
+mistralai/Mistral-Large-Instruct-2407 | 123 |   | https://huggingface.co/mistralai/Mistral-Large-Instruct-2407 |   |   |   |   | Mistral v3 |  
+mistralai/Mistral-Nemo-Instruct-2407 | 12 |   | https://huggingface.co/mistralai/Mistral-Nemo-Instruct-2407 |   |   |   |   | Mistral Tekken |  
 mistralai/Mistral-Small-Instruct-2409 | 22 |   |   |   |   |   |   |   |  
 mlabonne/llama-2-7b-guanaco | 7 |   | https://huggingface.co/mlabonne/llama-2-7b-guanaco |   |   |   |   |   |  
 mlabonne/NeuralDaredevil-8B-abliterated | 8 |   | https://huggingface.co/mlabonne/NeuralDaredevil-8B-abliterated |   | Extremely potent model, arguably better than models far larger, with the caveat being that it MUST be used with it's "llama 3 instruct" format, lest you lose a huge amount of its power. First notable super-merge type model for the Llama-3 ecosystem. | roleplay | popular | Llama 3 |  
@@ -237,43 +236,43 @@ mosaicml/mpt-1b-redpajama-200b | 1 |   | https://huggingface.co/mosaicml/mpt-1b
 mosaicml/mpt-1b-redpajama-200b-dolly | 1 |   | https://huggingface.co/mosaicml/mpt-1b-redpajama-200b-dolly |   |   |   |   |   |  
 mosaicml/mpt-7b | 7 |   | https://huggingface.co/mosaicml/mpt-7b |   |   |   |   |   |  
 mosaicml/mpt-7b-chat | 7 |   | https://huggingface.co/mosaicml/mpt-7b-chat |   |   |   |   |   |  
-mosaicml/mpt-7b-instruct | 7 |   | https://huggingface.co/mosaicml/mpt-7b-instruct |   |   |   |   |   |  
+mosaicml/mpt-7b-instruct | 7 |   | https://huggingface.co/mosaicml/mpt-7b-instruct |   |   |   |   | Alpaca |  
 mosaicml/mpt-7b-storywriter | 7 |   | https://huggingface.co/mosaicml/mpt-7b-storywriter |   |   |   |   |   |  
-NeverSleep/Echidna-13b-v0.3 | 13 |   | https://huggingface.co/NeverSleep/Echidna-13b-v0.3 |   |   |   |   |   |  
-NeverSleep/Llama-3-Lumimaid-70B-v0.1 | 70 |   | https://huggingface.co/NeverSleep/Llama-3-Lumimaid-70B-v0.1 |   |   |   |   |   |  
-NeverSleep/Llama-3-Lumimaid-70B-v0.1-OAS | 70 |   | https://huggingface.co/NeverSleep/Llama-3-Lumimaid-70B-v0.1-OAS |   |   |   |   |   |  
-NeverSleep/Llama-3-Lumimaid-8B-v0.1 | 8 |   | https://huggingface.co/NeverSleep/Llama-3-Lumimaid-8B-v0.1 |   | RP focused tune that follows directions well in instruction heavy character cards, those who are familiar with the maid series will likely enjoy this model. | roleplay | popular | Llama 3 |  
-NeverSleep/Llama-3-Lumimaid-8B-v0.1-OAS | 8 |   | https://huggingface.co/NeverSleep/Llama-3-Lumimaid-8B-v0.1-OAS |   |   |   |   |   |  
-NeverSleep/Lumimaid-v0.2-8B | 8 |   | https://huggingface.co/NeverSleep/Lumimaid-v0.2-8B |   |   |   |   |   |  
+NeverSleep/Echidna-13b-v0.3 | 13 |   | https://huggingface.co/NeverSleep/Echidna-13b-v0.3 |   |   |   |   | Alpaca |  
+NeverSleep/Llama-3-Lumimaid-70B-v0.1 | 70 |   | https://huggingface.co/NeverSleep/Llama-3-Lumimaid-70B-v0.1 |   |   |   |   | Llama3 |  
+NeverSleep/Llama-3-Lumimaid-70B-v0.1-OAS | 70 |   | https://huggingface.co/NeverSleep/Llama-3-Lumimaid-70B-v0.1-OAS |   |   |   |   | Llama3 |  
+NeverSleep/Llama-3-Lumimaid-8B-v0.1 | 8 |   | https://huggingface.co/NeverSleep/Llama-3-Lumimaid-8B-v0.1 |   | RP focused tune that follows directions well in instruction heavy character cards, those who are familiar with the maid series will likely enjoy this model. | roleplay | popular | Llama3 |  
+NeverSleep/Llama-3-Lumimaid-8B-v0.1-OAS | 8 |   | https://huggingface.co/NeverSleep/Llama-3-Lumimaid-8B-v0.1-OAS |   |   |   |   | Llama3 |  
+NeverSleep/Lumimaid-v0.2-8B | 8 |   | https://huggingface.co/NeverSleep/Lumimaid-v0.2-8B |   |   |   |   | Llama3 |  
 NeverSleep/Lumimaid-v0.2-12B | 12 |   | https://huggingface.co/NeverSleep/Lumimaid-v0.2-12B |   | If Magnum is "Claude at home", Lumimaid is "CAI at home". Short but high quality conversational responses is where this model shines. | chat | popular | Mistral | {"temperature": 0.75, "min_p": 0.1}
-NeverSleep/Lumimaid-v0.2-70B | 70 |   | https://huggingface.co/NeverSleep/Lumimaid-v0.2-70B |   |   |   |   |   |  
-NeverSleep/Lumimaid-v0.2-123B | 123 |   | https://huggingface.co/NeverSleep/Lumimaid-v0.2-123B |   |   |   |   |   |  
-NeverSleep/Noromaid-13b-v0.1.1 | 13 |   | https://huggingface.co/NeverSleep/Noromaid-13b-v0.1.1 |   |   |   |   |   |  
-NeverSleep/Noromaid-13b-v0.2 | 13 |   | https://huggingface.co/NeverSleep/Noromaid-13b-v0.2 |   |   |   |   |   |  
-NeverSleep/Noromaid-13b-v0.3 | 13 |   | https://huggingface.co/NeverSleep/Noromaid-13b-v0.3 |   |   |   |   |   |  
-NeverSleep/Noromaid-20b-v0.1.1 | 20 |   | https://huggingface.co/NeverSleep/Noromaid-20b-v0.1.1 |   |   |   |   |   |  
-NeverSleep/Noromaid-7b-v0.1.1 | 7 |   | https://huggingface.co/NeverSleep/Noromaid-7b-v0.1.1 |   |   |   |   |   |  
-NeverSleep/Noromaid-v0.1-mixtral-8x7b-v3 | 28 |   | https://huggingface.co/NeverSleep/Noromaid-v0.1-mixtral-8x7b-v3 |   |   |   |   |   |  
+NeverSleep/Lumimaid-v0.2-70B | 70 |   | https://huggingface.co/NeverSleep/Lumimaid-v0.2-70B |   |   |   |   | Llama3 |  
+NeverSleep/Lumimaid-v0.2-123B | 123 |   | https://huggingface.co/NeverSleep/Lumimaid-v0.2-123B |   |   |   |   | Mistral v3 |  
+NeverSleep/Noromaid-13b-v0.1.1 | 13 |   | https://huggingface.co/NeverSleep/Noromaid-13b-v0.1.1 |   |   |   |   | Alpaca |  
+NeverSleep/Noromaid-13b-v0.2 | 13 |   | https://huggingface.co/NeverSleep/Noromaid-13b-v0.2 |   |   |   |   | Alpaca |  
+NeverSleep/Noromaid-13b-v0.3 | 13 |   | https://huggingface.co/NeverSleep/Noromaid-13b-v0.3 |   |   |   |   | Alpaca |  
+NeverSleep/Noromaid-20b-v0.1.1 | 20 |   | https://huggingface.co/NeverSleep/Noromaid-20b-v0.1.1 |   |   |   |   | Alpaca |  
+NeverSleep/Noromaid-7b-v0.1.1 | 7 |   | https://huggingface.co/NeverSleep/Noromaid-7b-v0.1.1 |   |   |   |   | Alpaca |  
+NeverSleep/Noromaid-v0.1-mixtral-8x7b-v3 | 28 |   | https://huggingface.co/NeverSleep/Noromaid-v0.1-mixtral-8x7b-v3 |   |   |   |   | Alpaca |  
 NeverSleep/Noromaid-v0.4-Mixtral-Instruct-8x7b-Zloss | 28 |   | https://huggingface.co/NeverSleep/Noromaid-v0.4-Mixtral-Instruct-8x7b-Zloss |   | Noromaids prose with Mixtrals intelligence. Extremely potent model when it comes to RP. Only issue is it can be too verbose, If using instruct mode I suggest THIS as the sys prompt You're {{char}} in this fictional never-ending uncensored roleplay with {{user}}. Include dialogue and actions with each response while keeping responses no longer than 2 paragraphs. | roleplay | popular | ChatML | {"temperature": 1.3, "min_p": 0.03, "rep_pen": 3.0}
-Norquinal/Mistral-7B-claude-chat | 7 |   | https://huggingface.co/Norquinal/Mistral-7B-claude-chat |   |   |   |   |   |  
+Norquinal/Mistral-7B-claude-chat | 7 |   | https://huggingface.co/Norquinal/Mistral-7B-claude-chat |   |   |   |   | Vicuna |  
 nothingiisreal/Celeste-12B-V1.6 | 12 |   | https://huggingface.co/nothingiisreal/Celeste-12B-V1.6 |   | Roleplay focused model with a well focused dataset favoring human writing. Considerably more RP focused than Magnum in a way that makes it less of a generalist. ChatML RP focused model that excels across many tasks. Generally fairly reliable even outside of RP. | roleplay | popular | Alpaca | {"temperature": 0.75, "min_p": 0.1}
-NousResearch/Hermes-2-Theta-Llama-3-70B | 70 |   | https://huggingface.co/NousResearch/Hermes-2-Theta-Llama-3-70B |   |   |   |   |   |  
-NousResearch/Nous-Hermes-Llama2-13b | 13 |   | https://huggingface.co/NousResearch/Nous-Hermes-Llama2-13b |   |   |   |   |   |  
-NousResearch/Nous-Hermes-Llama2-70b | 70 |   | https://huggingface.co/NousResearch/Nous-Hermes-Llama2-70b |   |   |   |   |   |  
-NousResearch/Redmond-Puffin-13B | 13 |   | https://huggingface.co/NousResearch/Redmond-Puffin-13B |   |   |   |   |   |  
-NyxKrage/Chronomaid-Storytelling-13b | 13 |   | https://huggingface.co/NyxKrage/Chronomaid-Storytelling-13b |   |   |   |   |   |  
-openaccess-ai-collective/manticore-13b | 13 |   | https://huggingface.co/openaccess-ai-collective/manticore-13b |   |   |   |   |   |  
+NousResearch/Hermes-2-Theta-Llama-3-70B | 70 |   | https://huggingface.co/NousResearch/Hermes-2-Theta-Llama-3-70B |   |   |   |   | ChatML |  
+NousResearch/Nous-Hermes-Llama2-13b | 13 |   | https://huggingface.co/NousResearch/Nous-Hermes-Llama2-13b |   |   |   |   | Alpaca |  
+NousResearch/Nous-Hermes-Llama2-70b | 70 |   | https://huggingface.co/NousResearch/Nous-Hermes-Llama2-70b |   |   |   |   | Alpaca |  
+NousResearch/Redmond-Puffin-13B | 13 |   | https://huggingface.co/NousResearch/Redmond-Puffin-13B |   |   |   |   | Vicuna |  
+NyxKrage/Chronomaid-Storytelling-13b | 13 |   | https://huggingface.co/NyxKrage/Chronomaid-Storytelling-13b |   |   |   |   | Alpaca |  
+openaccess-ai-collective/manticore-13b | 13 |   | https://huggingface.co/openaccess-ai-collective/manticore-13b |   |   |   |   | Vicuna |  
 OpenAssistant/oasst-sft-1-pythia-12b | 12 |   | https://huggingface.co/OpenAssistant/oasst-sft-1-pythia-12b |   |   |   |   |   |  
 Pirr/pythia-13b-deduped-green_devil | 13 |   | https://huggingface.co/Pirr/pythia-13b-deduped-green_devil |   |   |   |   |   |  
-PygmalionAI/mythalion-13b | 13 |   | https://huggingface.co/PygmalionAI/mythalion-13b |   |   |   |   |   |  
+PygmalionAI/mythalion-13b | 13 |   | https://huggingface.co/PygmalionAI/mythalion-13b |   |   |   |   | Alpaca, Metharme |  
 PygmalionAI/pygmalion-1.3b | 1.3 |   | https://huggingface.co/PygmalionAI/pygmalion-1.3b |   |   |   |   |   |  
-PygmalionAI/pygmalion-13b | 13 |   | https://huggingface.co/PygmalionAI/pygmalion-13b |   |   |   |   |   |  
-PygmalionAI/pygmalion-2-13b | 13 |   | https://huggingface.co/PygmalionAI/pygmalion-2-13b |   |   |   |   |   |  
-PygmalionAI/pygmalion-2-7b | 7 |   | https://huggingface.co/PygmalionAI/pygmalion-2-7b |   |   |   |   |   |  
-PygmalionAI/pygmalion-2.7b | 2.7 |   | https://huggingface.co/PygmalionAI/pygmalion-2.7b |   |   |   |   |   |  
+PygmalionAI/pygmalion-13b | 13 |   | https://huggingface.co/PygmalionAI/pygmalion-13b |   |   |   |   | Vicuna |  
+PygmalionAI/pygmalion-2-13b | 13 |   | https://huggingface.co/PygmalionAI/pygmalion-2-13b |   |   |   |   | Metharme |  
+PygmalionAI/pygmalion-2-7b | 7 |   | https://huggingface.co/PygmalionAI/pygmalion-2-7b |   |   |   |   | Metharme |  
+PygmalionAI/pygmalion-2.7b | 2.7 |   | https://huggingface.co/PygmalionAI/pygmalion-2.7b |   |   |   |   | Vicuna |  
 PygmalionAI/pygmalion-350m | 0.35 |   | https://huggingface.co/PygmalionAI/pygmalion-350m |   |   |   |   |   |  
-PygmalionAI/pygmalion-6b | 6 |   | https://huggingface.co/PygmalionAI/pygmalion-6b |   |   |   |   |   |  
-PygmalionAI/pygmalion-7b | 7 |   | https://huggingface.co/PygmalionAI/pygmalion-7b |   |   |   |   |   |  
+PygmalionAI/pygmalion-6b | 6 |   | https://huggingface.co/PygmalionAI/pygmalion-6b |   |   |   |   | Vicuna |  
+PygmalionAI/pygmalion-7b | 7 |   | https://huggingface.co/PygmalionAI/pygmalion-7b |   |   |   |   | Vicuna |  
 Qwen/Qwen1.5-0.5B | 0.5 |   | https://huggingface.co/Qwen/Qwen1.5-0.5B |   |   |   |   |   |  
 Qwen/Qwen1.5-0.5B-Chat | 0.5 |   | https://huggingface.co/Qwen/Qwen1.5-0.5B-Chat |   |   |   |   |   |  
 Qwen/Qwen1.5-1.8B | 1.8 |   | https://huggingface.co/Qwen/Qwen1.5-1.8B |   |   |   |   |   |  
@@ -294,57 +293,57 @@ Qwen/Qwen2-57B-A14B-Instruct | 29 |   | https://huggingface.co/Qwen/Qwen2-57B-A
 Qwen/Qwen2-72B-Instruct | 72 |   | https://huggingface.co/Qwen/Qwen2-72B-Instruct |   |   |   |   |   |  
 Qwen/Qwen2-7B-Instruct | 7 |   | https://huggingface.co/Qwen/Qwen2-7B-Instruct |   |   |   |   |   |  
 rexwang8/qilin-lit-6b | 6 |   | https://huggingface.co/rexwang8/qilin-lit-6b |   |   |   |   |   |  
-SanjiWatsuki/Kunoichi-7B | 7 |   | https://huggingface.co/SanjiWatsuki/Kunoichi-7B |   |   |   |   |   |  
-SanjiWatsuki/Silicon-Maid-7B | 7 |   | https://huggingface.co/SanjiWatsuki/Silicon-Maid-7B |   |   |   |   |   |  
-Sao10K/Euryale-1.3-L2-70B | 70 |   |   |   |   |   |   |   |  
+SanjiWatsuki/Kunoichi-7B | 7 |   | https://huggingface.co/SanjiWatsuki/Kunoichi-7B |   |   |   |   | Alpaca |  
+SanjiWatsuki/Silicon-Maid-7B | 7 |   | https://huggingface.co/SanjiWatsuki/Silicon-Maid-7B |   |   |   |   | Alpaca |  
+Sao10K/Euryale-1.3-L2-70B | 70 |   |   |   |   |   |   | Alpaca |  
 Sao10K/Fimbulvetr-11B-v2 | 11 |   | https://huggingface.co/Sao10K/Fimbulvetr-11B-v2 |   | Very creative model focused on RP and chat. Great at NSFW. As long as you don't mind the occasional reroll this is one of the best RP models for weaker hardware. This model is getting a little dated these days but it remians popular due to its adaptability and flavor. Alpaca RP focused model that excels across many tasks. Generally fairly reliable even outside of RP. | roleplay | popular | Alpaca |  
-Sao10K/L3-70B-Euryale-v2.1 | 70 |   | https://huggingface.co/Sao10K/L3-70B-Euryale-v2.1 |   |   |   |   |   |  
+Sao10K/L3-70B-Euryale-v2.1 | 70 |   | https://huggingface.co/Sao10K/L3-70B-Euryale-v2.1 |   |   |   |   | Llama 3 |  
 Sao10K/L3-8B-Lunaris-v1 | 8 |   | https://huggingface.co/Sao10K/L3-8B-Lunaris-v1 |   | Merge of Stheno 3.2 and serveral other models to help balance out capabilities. Overall the most reliable l3 based model when it comes to roleplay specifically. | roleplay | popular | Llama 3 |  
-Sao10K/L3-8B-Stheno-v3.1 | 8 |   |   |   |   |   |   |   |  
+Sao10K/L3-8B-Stheno-v3.1 | 8 |   |   |   |   |   |   | Llama 3 |  
 Sao10K/L3-8B-Stheno-v3.2 | 8 |   | https://huggingface.co/Sao10K/L3-8B-Stheno-v3.2 |   | Extraordinary RP model, v3.2 fixed most of the issues that v3.1 had, It's hard to find faults with this model at it's size outside of the typical dependence on correct instruct formatting for Llama 3. | roleplay | popular | Llama 3 |  
 Sao10K/L3-8B-Stheno-v3.3-32K | 8 |   | https://huggingface.co/Sao10K/L3-8B-Stheno-v3.3-32K |   | Extraordinary RP model, v3.2 fixed most of the issues that v3.1 had, It's hard to find faults with this model at it's size outside of the typical dependence on correct instruct formatting for Llama 3. | roleplay | popular | Llama 3 |  
-Sao10K/L3.1-70B-Hanami-x1 | 70 |   |   |   |   |   |   |   |  
-Sao10K/Solstice-11B-v1 | 11 |   |   |   |   |   |   |   |  
-Sao10K/Stheno-1.10-L2-13B | 13 |   |   |   |   |   |   |   |  
-Sao10K/Stheno-1.8-L2-13B | 13 |   |   |   |   |   |   |   |  
+Sao10K/L3.1-70B-Hanami-x1 | 70 |   |   |   |   |   |   | Llama 3 |  
+Sao10K/Solstice-11B-v1 | 11 |   |   |   |   |   |   | Alpaca |  
+Sao10K/Stheno-1.10-L2-13B | 13 |   |   |   |   |   |   | Alpaca |  
+Sao10K/Stheno-1.8-L2-13B | 13 |   |   |   |   |   |   | Alpaca |  
 Sao10K/SthenoWriter-L2-13B | 13 |   |   |   |   |   |   |   |  
 Sao10K/SthenoWriter2.1-L2-13B | 13 |   |   |   |   |   |   |   |  
 senseable/WestLake-7B-v2 | 7 |   | https://huggingface.co/senseable/WestLake-7B-v2 |   | RP focused model that excels across many tasks. Generally fairly reliable even outside of RP. | roleplay | popular | Alpaca |  
 SicariusSicariiStuff/2B_or_not_2B | 2.5 |   | https://huggingface.co/SicariusSicariiStuff/2B_or_not_2B |   |   |   |   |   |  
-SicariusSicariiStuff/Dusk_Rainbow | 8 |   | https://huggingface.co/SicariusSicariiStuff/Dusk_Rainbow |   |   |   |   |   |  
-SicariusSicariiStuff/Phi-3.5-mini-instruct_Uncensored | 3.8 |   | https://huggingface.co/SicariusSicariiStuff/Phi-3.5-mini-instruct_Uncensored |   |   |   |   |   |  
+SicariusSicariiStuff/Dusk_Rainbow | 8 |   | https://huggingface.co/SicariusSicariiStuff/Dusk_Rainbow |   |   |   |   | Llama 3, ChatML |  
+SicariusSicariiStuff/Phi-3.5-mini-instruct_Uncensored | 3.8 |   | https://huggingface.co/SicariusSicariiStuff/Phi-3.5-mini-instruct_Uncensored |   |   |   |   | Phi 3 |  
 SicariusSicariiStuff/Tenebra_30B_Alpha01_FP16 | 30 |   | https://huggingface.co/SicariusSicariiStuff/Tenebra_30B_Alpha01_FP16 |   |   |   |   |   |  
 SicariusSicariiStuff/Tinybra_13B | 13 |   | https://huggingface.co/SicariusSicariiStuff/Tinybra_13B |   |   |   |   |   |  
 stabilityai/StableBeluga-13B | 13 |   | https://huggingface.co/stabilityai/StableBeluga-13B |   |   |   |   |   |  
 stabilityai/StableBeluga-7B | 7 |   | https://huggingface.co/stabilityai/StableBeluga-7B |   |   |   |   |   |  
 stabilityai/StableBeluga2 | 70 |   | https://huggingface.co/stabilityai/StableBeluga2 |   |   |   |   |   |  
-Steelskull/G2-DA-Nyxora-27b-V2 | 27 |   | https://huggingface.co/Steelskull/G2-DA-Nyxora-27b-V2 |   |   |   |   |   |  
-Tap-M/Luna-AI-Llama2-Uncensored | 7 |   | https://huggingface.co/Tap-M/Luna-AI-Llama2-Uncensored |   |   |   |   |   |  
-TeeZee/DarkForest-20B-v2.0 | 20 |   | https://huggingface.co/TeeZee/DarkForest-20B-v2.0 |   |   |   |   |   |  
-TeeZee/DarkForest-20B-v3.0 | 20 |   | https://huggingface.co/TeeZee/DarkForest-20B-v3.0 |   |   |   |   |   |  
-TeeZee/NEBULA-23.8B-v1.0 | 23.8 |   | https://huggingface.co/TeeZee/NEBULA-23.8B-v1.0 |   |   |   |   |   |  
+Steelskull/G2-DA-Nyxora-27b-V2 | 27 |   | https://huggingface.co/Steelskull/G2-DA-Nyxora-27b-V2 |   |   |   |   | Gemma 2 |  
+Tap-M/Luna-AI-Llama2-Uncensored | 7 |   | https://huggingface.co/Tap-M/Luna-AI-Llama2-Uncensored |   |   |   |   | Vicuna |  
+TeeZee/DarkForest-20B-v2.0 | 20 |   | https://huggingface.co/TeeZee/DarkForest-20B-v2.0 |   |   |   |   | Alpaca |  
+TeeZee/DarkForest-20B-v3.0 | 20 |   | https://huggingface.co/TeeZee/DarkForest-20B-v3.0 |   |   |   |   | Alpaca |  
+TeeZee/NEBULA-23.8B-v1.0 | 23.8 |   | https://huggingface.co/TeeZee/NEBULA-23.8B-v1.0 |   |   |   |   | Alpaca |  
 TehVenom/MPT-7b-Apache-2.0 | 7 |   | https://huggingface.co/TehVenom/MPT-7b-Apache-2.0 |   |   |   |   |   |  
-TehVenom/MPT-7b-Chat-Instruct-LongCTX-Merge | 7 |   | https://huggingface.co/TehVenom/MPT-7b-Chat-Instruct-LongCTX-Merge |   |   |   |   |   |  
+TehVenom/MPT-7b-Chat-Instruct-LongCTX-Merge | 7 |   | https://huggingface.co/TehVenom/MPT-7b-Chat-Instruct-LongCTX-Merge |   |   |   |   | Alpaca, Vicuna |  
 TehVenom/MPT-7b-InstructAndStorywriting-50_50-Merge | 7 |   | https://huggingface.co/TehVenom/MPT-7b-InstructAndStorywriting-50_50-Merge |   |   |   |   |   |  
 TehVenom/mpt-7b-InstructAndStorywriting-75_25-Merge | 7 |   | https://huggingface.co/TehVenom/mpt-7b-InstructAndStorywriting-75_25-Merge |   |   |   |   |   |  
 TehVenom/MPT-7b-storywriter-Apache-2.0 | 7 |   | https://huggingface.co/TehVenom/MPT-7b-storywriter-Apache-2.0 |   |   |   |   |   |  
 TehVenom/PPO_Pygway-V8p4_Dev-6b | 6 |   | https://huggingface.co/TehVenom/PPO_Pygway-V8p4_Dev-6b |   |   |   |   |   |  
 TehVenom/TehVenom_PPO_Shygmalion-6b | 6 |   |   |   |   |   |   |   |  
-teknium/airoboros-mistral2.2-7b | 7 |   | https://huggingface.co/teknium/airoboros-mistral2.2-7b |   |   |   |   |   |  
-teknium/OpenHermes-2.5-Mistral-7B | 7 |   | https://huggingface.co/teknium/OpenHermes-2.5-Mistral-7B |   |   |   |   |   |  
-TheDrummer/Big-Tiger-Gemma-27B-v1 | 27 |   | https://huggingface.co/TheDrummer/Big-Tiger-Gemma-27B-v1 |   |   |   |   |   |  
-TheDrummer/Coomand-R-35B-v1 | 35 |   | https://huggingface.co/TheDrummer/Coomand-R-35B-v1 |   |   |   |   |   |  
-TheDrummer/Cydonia-22B-v1 | 22 |   |   |   |   |   |   |   |  
-TheDrummer/Gemmasutra-Mini-2B-v1 | 2.6 |   | https://huggingface.co/TheDrummer/Gemmasutra-Mini-2B-v1 |   |   |   |   |   |  
-TheDrummer/Gemmasutra-Pro-27B-v1 | 27 |   | https://huggingface.co/TheDrummer/Gemmasutra-Pro-27B-v1 |   |   |   |   |   |  
-TheDrummer/Llama-3SOME-8B-v1-BETA | 8 |   |   |   |   |   |   |   |  
-TheDrummer/Llama-3SOME-8B-v2 | 8 |   | https://huggingface.co/TheDrummer/Llama-3SOME-8B-v2 |   |   |   |   |   |  
-TheDrummer/Moistral-11B-v3 | 11 |   | https://huggingface.co/TheDrummer/Moistral-11B-v3 |   |   |   |   |   |  
-TheDrummer/Rocinante-12B-v1 | 12 |   | https://huggingface.co/TheDrummer/Rocinante-12B-v1 |   |   |   |   |   |  
-TheDrummer/Smegmma-9B-v1 | 9 |   | https://huggingface.co/TheDrummer/Smegmma-9B-v1 |   |   |   |   |   |  
-TheDrummer/Star-Command-R-32B-v1 | 32 |   | https://huggingface.co/TheDrummer/Star-Command-R-32B-v1 |   |   |   |   |   |  
-TheDrummer/Theia-21B-v2 | 21 |   | https://huggingface.co/TheDrummer/Theia-21B-v2 |   |   |   |   |   |  
-TheSkullery/llama-3-cat-8b-instruct-v1 | 8 |   | https://huggingface.co/TheSkullery/llama-3-cat-8b-instruct-v1 |   |   |   |   |   |  
+teknium/airoboros-mistral2.2-7b | 7 |   | https://huggingface.co/teknium/airoboros-mistral2.2-7b |   |   |   |   | Vicuna |  
+teknium/OpenHermes-2.5-Mistral-7B | 7 |   | https://huggingface.co/teknium/OpenHermes-2.5-Mistral-7B |   |   |   |   | ChatML |  
+TheDrummer/Big-Tiger-Gemma-27B-v1 | 27 |   | https://huggingface.co/TheDrummer/Big-Tiger-Gemma-27B-v1 |   |   |   |   | Gemma 2 |  
+TheDrummer/Coomand-R-35B-v1 | 35 |   | https://huggingface.co/TheDrummer/Coomand-R-35B-v1 |   |   |   |   | Command R |  
+TheDrummer/Cydonia-22B-v1 | 22 |   | https://huggingface.co/TheDrummer/Cydonia-22B-v1 |   |   |   |   | Mistral v3, Metharme |  
+TheDrummer/Gemmasutra-Mini-2B-v1 | 2.6 |   | https://huggingface.co/TheDrummer/Gemmasutra-Mini-2B-v1 |   |   |   |   | Gemma 2 |  
+TheDrummer/Gemmasutra-Pro-27B-v1 | 27 |   | https://huggingface.co/TheDrummer/Gemmasutra-Pro-27B-v1 |   |   |   |   | Gemma 2 |  
+TheDrummer/Llama-3SOME-8B-v1-BETA | 8 |   |   |   |   |   |   | Llama 3 |  
+TheDrummer/Llama-3SOME-8B-v2 | 8 |   | https://huggingface.co/TheDrummer/Llama-3SOME-8B-v2 |   |   |   |   | Llama 3 |  
+TheDrummer/Moistral-11B-v3 | 11 |   | https://huggingface.co/TheDrummer/Moistral-11B-v3 |   |   |   |   | Alpaca |  
+TheDrummer/Rocinante-12B-v1 | 12 |   | https://huggingface.co/TheDrummer/Rocinante-12B-v1 |   |   |   |   | Mistral Tekken |  
+TheDrummer/Smegmma-9B-v1 | 9 |   | https://huggingface.co/TheDrummer/Smegmma-9B-v1 |   |   |   |   | Gemma 2 |  
+TheDrummer/Star-Command-R-32B-v1 | 32 |   | https://huggingface.co/TheDrummer/Star-Command-R-32B-v1 |   |   |   |   | Command R |  
+TheDrummer/Theia-21B-v2 | 21 |   | https://huggingface.co/TheDrummer/Theia-21B-v2 |   |   |   |   | Mistral Tekken, ChatML |  
+TheSkullery/llama-3-cat-8b-instruct-v1 | 8 |   | https://huggingface.co/TheSkullery/llama-3-cat-8b-instruct-v1 |   |   |   |   | Llama 3 |  
 tiiuae/falcon-180B | 180 |   | https://huggingface.co/tiiuae/falcon-180B |   |   |   |   |   |  
 tiiuae/falcon-180B-chat | 180 |   | https://huggingface.co/tiiuae/falcon-180B-chat |   |   |   |   |   |  
 tiiuae/falcon-40b | 40 |   | https://huggingface.co/tiiuae/falcon-40b |   |   |   |   |   |  
@@ -359,30 +358,29 @@ togethercomputer/RedPajama-INCITE-Chat-3B-v1 | 3 |   | https://huggingface.co/t
 togethercomputer/RedPajama-INCITE-Chat-7B-v0.1 | 7 |   |   |   |   |   |   |   |  
 togethercomputer/RedPajama-INCITE-Instruct-3B-v1 | 3 |   | https://huggingface.co/togethercomputer/RedPajama-INCITE-Instruct-3B-v1 |   |   |   |   |   |  
 togethercomputer/RedPajama-INCITE-Instruct-7B-v0.1 | 7 |   |   |   |   |   |   |   |  
-turboderp/Cat-Llama-3-70B-instruct | 70 |   | https://huggingface.co/turboderp/Cat-Llama-3-70B-instruct |   |   |   |   |   |  
-turboderp/llama3-turbcat-instruct-8b | 8 |   | https://huggingface.co/turboderp/llama3-turbcat-instruct-8b |   |   |   |   |   |  
-turboderp/turbcat-instruct-72b | 72 |   | https://huggingface.co/turboderp/turbcat-instruct-72b |   |   |   |   |   |  
+turboderp/Cat-Llama-3-70B-instruct | 70 |   | https://huggingface.co/turboderp/Cat-Llama-3-70B-instruct |   |   |   |   | ChatML |  
+turboderp/llama3-turbcat-instruct-8b | 8 |   | https://huggingface.co/turboderp/llama3-turbcat-instruct-8b |   |   |   |   | Llama 3 |  
+turboderp/turbcat-instruct-72b | 72 |   | https://huggingface.co/turboderp/turbcat-instruct-72b |   |   |   |   | ChatML |  
 Undi95/Amethyst-13B-Mistral | 13 |   |   |   |   |   |   |   |  
-Undi95/Emerhyst-13B | 13 |   | https://huggingface.co/Undi95/Emerhyst-13B |   |   |   |   |   |  
-Undi95/Emerhyst-20B | 20 |   | https://huggingface.co/Undi95/Emerhyst-20B |   |   |   |   |   |  
-Undi95/MG-FinalMix-72B | 72 |   | https://huggingface.co/Undi95/MG-FinalMix-72B |   |   |   |   |   |  
-Undi95/MLewd-ReMM-L2-Chat-20B | 20 |   | https://huggingface.co/Undi95/MLewd-ReMM-L2-Chat-20B |   |   |   |   |   |  
-Undi95/MLewd-ReMM-L2-Chat-20B-Inverted | 20 |   | https://huggingface.co/Undi95/MLewd-ReMM-L2-Chat-20B-Inverted |   |   |   |   |   |  
-Undi95/MXLewd-L2-20B | 20 |   | https://huggingface.co/Undi95/MXLewd-L2-20B |   |   |   |   |   |  
-Undi95/MXLewdMini-L2-13B | 13 |   | https://huggingface.co/Undi95/MXLewdMini-L2-13B |   |   |   |   |   |  
-Undi95/ReMM-SLERP-L2-13B | 13 |   | https://huggingface.co/Undi95/ReMM-SLERP-L2-13B |   |   |   |   |   |  
-Undi95/Toppy-M-7B | 7 |   | https://huggingface.co/Undi95/Toppy-M-7B |   |   |   |   |   |  
-Undi95/Xwin-MLewd-13B-V0.2 | 13 |   | https://huggingface.co/Undi95/Xwin-MLewd-13B-V0.2 |   |   |   |   |   |  
-v000000/L3-8B-Poppy-Sunspice | 8 |   | https://huggingface.co/v000000/L3-8B-Poppy-Sunspice |   |   |   |   |   |  
-Walmart-the-bag/Misted-7B | 7 |   | https://huggingface.co/Walmart-the-bag/Misted-7B |   |   |   |   |   |  
-Walmart-the-bag/MysticFusion-13B | 13 |   | https://huggingface.co/Walmart-the-bag/MysticFusion-13B |   |   |   |   |   |  
-Xwin-LM/Xwin-LM-13B-V0.1 | 13 |   | https://huggingface.co/Xwin-LM/Xwin-LM-13B-V0.1 |   |   |   |   |   |  
-Xwin-LM/Xwin-LM-13B-V0.2 | 13 |   | https://huggingface.co/Xwin-LM/Xwin-LM-13B-V0.2 |   |   |   |   |   |  
-Xwin-LM/Xwin-LM-70B-V0.1 | 70 |   | https://huggingface.co/Xwin-LM/Xwin-LM-70B-V0.1 |   |   |   |   |   |  
-Xwin-LM/Xwin-LM-70B-V0.2 | 70 |   |   |   |   |   |   |   |  
-Xwin-LM/Xwin-LM-7B-V0.1 | 7 |   | https://huggingface.co/Xwin-LM/Xwin-LM-7B-V0.1 |   |   |   |   |   |  
-Xwin-LM/Xwin-LM-7B-V0.2 | 7 |   | https://huggingface.co/Xwin-LM/Xwin-LM-7B-V0.2 |   |   |   |   |   |  
+Undi95/Emerhyst-13B | 13 |   | https://huggingface.co/Undi95/Emerhyst-13B |   |   |   |   | Alpaca |  
+Undi95/Emerhyst-20B | 20 |   | https://huggingface.co/Undi95/Emerhyst-20B |   |   |   |   | Alpaca |  
+Undi95/MG-FinalMix-72B | 72 |   | https://huggingface.co/Undi95/MG-FinalMix-72B |   |   |   |   | ChatML |  
+Undi95/MLewd-ReMM-L2-Chat-20B | 20 |   | https://huggingface.co/Undi95/MLewd-ReMM-L2-Chat-20B |   |   |   |   | Alpaca |  
+Undi95/MLewd-ReMM-L2-Chat-20B-Inverted | 20 |   | https://huggingface.co/Undi95/MLewd-ReMM-L2-Chat-20B-Inverted |   |   |   |   | Alpaca |  
+Undi95/MXLewd-L2-20B | 20 |   | https://huggingface.co/Undi95/MXLewd-L2-20B |   |   |   |   | Alpaca |  
+Undi95/MXLewdMini-L2-13B | 13 |   | https://huggingface.co/Undi95/MXLewdMini-L2-13B |   |   |   |   | Alpaca |  
+Undi95/ReMM-SLERP-L2-13B | 13 |   | https://huggingface.co/Undi95/ReMM-SLERP-L2-13B |   |   |   |   | Alpaca |  
+Undi95/Toppy-M-7B | 7 |   | https://huggingface.co/Undi95/Toppy-M-7B |   |   |   |   | Alpaca |  
+Undi95/Xwin-MLewd-13B-V0.2 | 13 |   | https://huggingface.co/Undi95/Xwin-MLewd-13B-V0.2 |   |   |   |   | Alpaca |  
+v000000/L3-8B-Poppy-Sunspice | 8 |   | https://huggingface.co/v000000/L3-8B-Poppy-Sunspice |   |   |   |   | Llama 3 |  
+Walmart-the-bag/Misted-7B | 7 |   | https://huggingface.co/Walmart-the-bag/Misted-7B |   |   |   |   | Alpaca |  
+Walmart-the-bag/MysticFusion-13B | 13 |   | https://huggingface.co/Walmart-the-bag/MysticFusion-13B |   |   |   |   | Alpaca |  
+Xwin-LM/Xwin-LM-13B-V0.1 | 13 |   | https://huggingface.co/Xwin-LM/Xwin-LM-13B-V0.1 |   |   |   |   | Vicuna |  
+Xwin-LM/Xwin-LM-13B-V0.2 | 13 |   | https://huggingface.co/Xwin-LM/Xwin-LM-13B-V0.2 |   |   |   |   | Vicuna |  
+Xwin-LM/Xwin-LM-70B-V0.1 | 70 |   | https://huggingface.co/Xwin-LM/Xwin-LM-70B-V0.1 |   |   |   |   | Vicuna |  
+Xwin-LM/Xwin-LM-70B-V0.2 | 70 |   |   |   |   |   |   | Vicuna |  
+Xwin-LM/Xwin-LM-7B-V0.1 | 7 |   | https://huggingface.co/Xwin-LM/Xwin-LM-7B-V0.1 |   |   |   |   | Vicuna |  
+Xwin-LM/Xwin-LM-7B-V0.2 | 7 |   | https://huggingface.co/Xwin-LM/Xwin-LM-7B-V0.2 |   |   |   |   | Vicuna |  
 xxx777xxxASD/ChaoticSoliloquy-4x8B | 16 |   | https://huggingface.co/xxx777xxxASD/ChaoticSoliloquy-4x8B |   |   |   |   |   |  
 xxx777xxxASD/L3_SnowStorm_4x8B | 16 |   | https://huggingface.co/xxx777xxxASD/L3_SnowStorm_4x8B |   |   |   |   |   |  
 Nitral-AI/Hathor_Stable-v0.2-L3-8B | 8 |   | https://huggingface.co/Nitral-AI/Hathor_Stable-v0.2-L3-8B |   |   |   |   |   |  
-
