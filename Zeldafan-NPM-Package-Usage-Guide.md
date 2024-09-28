@@ -55,6 +55,8 @@ Key points about the payload:
 - You can use any of the models found on https://tinybots.net/artbot/info/models. Just copy and paste the name of the model, like "AlbedoBase XL (SDXL)".
 - The `width` and `height` should be divisible by 64 for optimal results.
 - `n` is the number of images to generate. For Discord bots, you can generate up to 4 images at a time.
+- You can check what other parameters you can include from the [aihorde.net api docs](https://aihorde.net/api/) 
+
 
 ### Posting the Generation Request
 
