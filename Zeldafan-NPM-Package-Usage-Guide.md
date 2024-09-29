@@ -131,7 +131,7 @@ The main difference between `getImageGenerationCheck` and `getImageGenerationSta
     const genImageData = finishedData.generations[0];  // on the status page it will say in the parent options 'generations' then the first image will be under [0], its formatted like an array
     const metadataItem = genImageData.gen_metadata[0];  // you'll see this nestled under generations > [0] > gen_metadata > [0] as an array of options, it will say if an image was censored or not in 'type'
 
-    if (metadataItem && metadataItem.type.includes('censored')) {
+    if (metadataItem && metadataItem.type.includes('censorship')) {
       console.log("The generated image was censored.");
     } 
 
@@ -191,7 +191,7 @@ async function generateAndRetrieveImage() {
     const genImageData = finishedData.generations[0]; 
     const metadataItem = genImageData.gen_metadata[0];
 
-    if (metadataItem && metadataItem.type.includes('censored')) {
+    if (metadataItem && metadataItem.type.includes('censorship')) {
       console.log("The generated image was censored.");
     } 
 
