@@ -121,6 +121,22 @@ The main difference between `getImageGenerationCheck` and `getImageGenerationSta
 > Important: The `status` endpoint has a much more strict rate limit than the `check` endpoint. You should wait for the generation to be complete (or at least one image complete, in the case of multiple images requested) before you begin polling the status endpoint.
 
 
+### Data Options We Can Get From `getImageGenerationStatus`
+
+   If you want to see information such as the image result, or meta data, such as weather or not the image was censored, there are a lot of options on the status page to choose from.
+   You can check with the link `https://aihorde.net/api/v2/generate/status/[generationId]` for the names of the options you can get data from.
+   Here is an example of getting the meta data to see if an image was censored for nsfw
+
+```js
+    const genImageData = finishedData.generations[0];  // on the status page it will say in the parent options 'generations' then the first image will be under [0], its formatted like an array
+    const metadataItem = genImageData.gen_metadata[0];  // you'll see this nestled under generations > [0] > gen_metadata > [0] as an array of options, it will say if an image was censored or not in 'type'
+
+    if (metadataItem && metadataItem.type.includes('censored')) {
+      console.log("The generated image was censored.");
+    } 
+
+```
+
 ### Putting It All Together
 
 Now, let's see how all these pieces fit together in a complete example:
@@ -173,9 +189,9 @@ async function generateAndRetrieveImage() {
 
     // Process the results
     const genImageData = finishedData.generations[0]; 
-    const metadataItem = genImageData.gen_metadata;
+    const metadataItem = genImageData.gen_metadata[0];
 
-    if (metadataItem && metadataItem.includes('censored')) {
+    if (metadataItem && metadataItem.type.includes('censored')) {
       console.log("The generated image was censored.");
     } 
 
