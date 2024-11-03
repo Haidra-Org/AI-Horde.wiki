@@ -4,9 +4,9 @@ The horde also adds collections, which allow anyone (not only those with the `cu
 
 # Styles
 
-Each style will provide a prompt as a template with a `{p}` and for image also an '{np}' replacement string. The actual of the user will be inserted in the place of the `{p}` whereas any negative prompt during image generation will be inserted into `{np}`. 
+Each style will provide a prompt as a template with a `{p}` and for image also an '{np}' replacement string. The actual prompt of the user will be inserted in the place of the `{p}` whereas any negative prompt during image generation will be inserted into `{np}`. 
 
-Furthermore each style will provide full parameters for how to generate the image. For example specifying the generated image width*height and steps, or pre-specifying LoRas and TIs to use. Likewise in text generations one could specify as well temperature, or all the the sampler order etc.
+Furthermore each style will provide full parameters for how to generate the image. For example specifying the generated image width*height and steps, or pre-specifying LoRas and TIs to use. Likewise in text generations one could specify as well temperature, or all the sampler order etc.
 
 Each style needs to select pre-specified models to use, to ensure that the author has created something that matches the specific model type.
 
@@ -59,7 +59,7 @@ If you know a style name, you can retrieve it in `/v2/styles/image_by_name/{styl
 
 **Only users with the `customizer` role can create styles!**
 
-To create a style, you can send a `POST` to `/v2/styles/image` or `/v2/styles/text`. When doing so, you must pass a prompt, a list of models and the parameters you want the style to have. Any missing mandatory parameters will have the AI Horde defaults for that type (e.g. 512x512 size for images). So make sure you set every parameter you want. Because a style allow you to provide any and all parameter, you can go wild with pre-selecting LoRas and TIs to use, which can make life easier for people trying to use this style. Check the API doc for the exact parameters you can pass and the validation they have, but they are exactly the same as the `async` endpoints.
+To create a style, you can send a `POST` to `/v2/styles/image` or `/v2/styles/text`. When doing so, you must pass a prompt, a list of models and the parameters you want the style to have. Any missing mandatory parameters will have the AI Horde defaults for that type (e.g. 512x512 size for images). So make sure you set every parameter you want. Because a style allow you to provide any and all parameters, you can go wild with pre-selecting LoRas and TIs to use, which can make life easier for people trying to use this style. Check the API doc for the exact parameters you can pass and the validation they have, but they are exactly the same as the `async` endpoints.
 
 When creating a style, consider passing a number of `tags`, which can be used by others to lookup said style. Likewise you should also add a long-form `info` with details on what the style is attempting to achieve. Finally you can also add example images for image styles, which will be explained later.
 
