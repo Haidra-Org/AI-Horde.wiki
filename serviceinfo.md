@@ -48,7 +48,7 @@ The reason why we decided to support relative url is because some software serve
 
 # Improving/Extensing the standard
 
-If you think this standard should be improved/extended, please contact the people behind it and we'll be happy to workshop it with you. You can find all us typically [in this discord channel](https://discord.com/channels/849937185893384223/1015282045703954517) or you can also use the following contact info
+If you think this standard should be improved/extended, please contact the people behind it and we'll be happy to workshop it with you. You can find all us typically [in this discord channel](https://discord.gg/Nw2SGjuRmq) or you can also use the following contact info
 
 * db0
    * [github](https://github.com/db0)
