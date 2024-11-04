@@ -41,3 +41,7 @@ The result should be a json document like in the below example
    * `"base_url"`: **(Optional)** The absolute url to the API base. This is for information purposes.
    * `"rel_url"`: **(Mandatory)** A relative url to the API base. This is for information purposes.
    * `"documentation"`: **(Mandatory)** A relative or absolute url to the API documentation. This is to help the developers know where to find information on how the API works. This can link to external sites if the API is not self-documenting.
+
+## Why both `base_url` and `rel_url`. 
+
+The reason why we decided to support relative url is because some software serves their endpoint from a user's PC behind reverse proxy such as cloudflare. by only allowing `base_url` it might cause the user's IP to leak to the people with whom their shared their reverse proxy domain. By making only `rel_url` optional, it allows such software to provide a link to the API in the `serviceinfo` without risking such leaks.
