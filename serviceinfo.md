@@ -36,8 +36,8 @@ The result should be a json document like in the below example
    * `"homepage"`: **(Mandatory)** A url to the homepage for this software. This can be the same as url if nothing else exists.
    * `"logo"`: **(Optional)** A url to an image with the software logo. 
 * `"api"`: This dictionary contains the list of APIs served by this software. Each API should use a standardized stub of the API name as the key. For example `aihorde`, `openai` and `koboldai`. This is to allow developers to seek and know which API they're interacting with
-   * `"name"`: The name of the software API. This is just for information.
-   * `"version"`: The version of that API which the software implements. This can inform the developers of which endpoints exists and how they work
+   * `"name"`: **(Mandatory)** The name of the software API. This is just for information.
+   * `"version"`: **(Mandatory)** The version of that API which the software implements. This can inform the developers of which endpoints exists and how they work
    * `"base_url"`: **(Optional)** The absolute url to the API base. This is for information purposes.
    * `"rel_url"`: **(Mandatory)** A relative url to the API base. This is for information purposes.
    * `"documentation"`: **(Mandatory)** A relative or absolute url to the API documentation. This is to help the developers know where to find information on how the API works. This can link to external sites if the API is not self-documenting.
