@@ -4,6 +4,8 @@ This page will details the latest version of the standard.
 
 # serviceinfo 0.2 
 
+You can find an OpenAPI specification [here](https://raw.githubusercontent.com/Haidra-Org/haidra-assets/refs/heads/main/schemas/serviceinfo/openapi.json)
+
 The result should be a json document like in the below example
 
 ```
