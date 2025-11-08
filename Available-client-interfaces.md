@@ -14,20 +14,20 @@ This page outlines the available client interfaces for using stablehorde, and co
 
 * [Lucid Creations](https://dbzer0.itch.io/lucid-creations/)
 * [CLI](https://github.com/db0/AI-Horde-CLI)
-* [Stable Diffusion Deluxe](https://stablediffusiondeluxe.com)
+* [AEIONic Diffusion Deluxe](https://aeionic.com/)
+* [HordeQT](https://github.com/Unit1208/HordeQT)
 
 #### Mobile (Android)
 
 * [Ai Painter](https://play.google.com/store/apps/details?id=wkygame.ai.all.in.one)
-* [Skaya - AI Art Generator](https://play.google.com/store/apps/details?id=com.skyfoster.skaya)
 * [OpenStableDiffusion](https://play.google.com/store/apps/details?id=com.openstablediffusion)
-* [AIRIS](https://play.google.com/store/apps/details?id=org.omnesia.horde)
+* [AI Wallpaper Changer](https://play.google.com/store/apps/details?id=cz.chrastecky.aiwallpaperchanger)
 
-You may also wish to consider the below options 
-* (Killed by Google) ~~[Stable Horde Flutter](https://play.google.com/store/apps/details?id=com.nicd.stable_horde_flutter)~~
+You may also wish to consider the following options:
 * (Not installable) [Stable UI](https://efreak.github.io/stable-ui)
 * (Not installable) [AAAI UI](https://artificial-art.eu/)
-* (PWA) [ArtBot](https://tinybots.net/artbot/)
+* (PWA) [ArtBot v1](https://tinybots.net/artbot/)
+* (PWA) [ArtBot v2](https://artbot.site/)
 * (PWA) [horde-ng](https://horde-ng.org)
 
 
@@ -82,7 +82,6 @@ Main features
 #### Mobile (Ios)
 
 * [Ai Painter](https://apps.apple.com/hk/app/%E6%A9%9F%E7%95%AB%E5%B8%AB-%E5%B0%88%E6%A5%AD%E7%9A%84ai%E7%B9%AA%E7%95%ABapp/id1644645946)
-* (currently not working) ~~[Stable Horde Flutter](https://apps.apple.com/us/app/stable-horde/id1661019639)~~
 * [aislingeach](https://github.com/amiantos/aislingeach)
 
 <details>
@@ -131,28 +130,30 @@ Main features
 ### Web Browser
 
 * [Stable UI](https://efreak.github.io/stable-ui)
-* [ArtBot](https://tinybots.net/artbot/)
+* [ArtBot v1](https://tinybots.net/artbot/)
+* [ArtBot v2](https://artbot.site/)
 * [AAAI UI](https://artificial-art.eu/)
 * [BreadImagine](https://imagine.breadtm.xyz/)
 * [horde-ng](https://horde-ng.org)
-* [Aibrush](https://aibrush.art)
+* [AI Scribbles](https://www.aiscribbles.com/generate/)
+* [Just Another AI App](https://justaaa.fyrean.com/)
 
 <details>
 <summary>Compare</summary>
 
 Device Accessibility and Setup
 
-| Feature                  | Stable UI  | ArtBot  | AAAI UI  | BreadImagine | horde-ng | Aibrush |
+| Feature                  | Stable UI  | ArtBot (v1 & v2) | AAAI UI  | BreadImagine | horde-ng | AI Scribbles |
 |--------------------------|:----------:|:--------:|:--------:|:------------:|:--------:|:--------:|      
 | Free                     |     ✔️     |    ✔️    |    ✔️   |     ✔️     |    ✔️   |    ✔️   |
-| Ads (Non-Intrusive)      |     ❌     |    ❌    |    ❌   |     ❌     |    ❌   |    ❌   |    
+| Ads (Non-Intrusive)      |     ❌     |    ❌    |    ❌   |     ❌     |    ❌   |    ✔️   |    
 | Ads (Intrusive)          |     ❌     |    ❌    |    ❌   |     ❌     |    ❌   |    ❌   |
 | Open Sourced             |     ✔️     |    ✔️    |    ✔️   |     ❓     |    ✔️    |    ❓   |
 
 
 Main features                                                                                          
                                                                                                          
-| Feature                  | Stable UI  | ArtBot  | AAAI UI  | BreadImagine | horde-ng | Aibrush |
+| Feature                  | Stable UI  | ArtBot v1 | AAAI UI  | BreadImagine | horde-ng | ~~Aibrush~~ |
 |--------------------------|:----------:|:--------:|:--------:|:-------------:|:--------:|:--------:|    
 | Txt2Img                  |     ✔️     |    ✔️    |    ✔️   |       ✔️      |    ✔️   |    ✔️   |        
 | Img2Img                  |     ✔️     |    ✔️    |    ✔️   |       ❌      |    ❌   |    ✔️   | 
@@ -217,7 +218,7 @@ Note this does not compare all clients but provides an overview of: Lucid Creati
 
 #### Device Accessibility and Setup
 
-| Feature                  | Lucid Creations | Stable UI  | ArtBot  | AAAI UI  | ~~Stable Horde Flutter~~  | A1111 Client |
+| Feature                  | Lucid Creations | Stable UI  | ArtBot  | AAAI UI  | ~~Stable Horde Flutter~~  | ~~A1111 Client~~ |
 |--------------------------|:---------------:|:----------:|:--------:|:--------:|:---------------------:|:---------------:|
 | Local Executable         |       ✔️        |     ❌     |    ❌    |    ❌    |           ❌          |        ✔️    |
 | Available in browser     |       ✔️📼     |     ✔️     |    ✔️    |    ✔️    |           ❌          |        ❌🔻  |
@@ -233,7 +234,7 @@ Note this does not compare all clients but provides an overview of: Lucid Creati
 
 #### Main features                                                                                          
                                                                                                          
-| Feature                  | Lucid Creations | Stable UI  | ArtBot  | AAAI UI  | ~~Stable Horde Flutter~~  | A1111 Client  |
+| Feature                  | Lucid Creations | Stable UI  | ArtBot  | AAAI UI  | ~~Stable Horde Flutter~~  | ~~A1111 Client~~  |
 |--------------------------|:---------------:|:----------:|:--------:|:--------:|:---------------------:|:---------------------:|
 | Img2Img                  |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️           |          ✔️           |
 | ControlNet               |       ✔️        |     ✔️     |    ✔️    |    ✔️    |          ✔️           |          ✔️           |
