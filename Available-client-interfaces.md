@@ -1,4 +1,6 @@
 
+![1000085207](https://github.com/user-attachments/assets/ae5daaf2-305e-4e01-b498-302b6f3caa6f)
+
 ## Preface 
 
 This page outlines the available client interfaces for using stablehorde, and consists of Image Generation (with Stable Diffusion), and Text Generation
